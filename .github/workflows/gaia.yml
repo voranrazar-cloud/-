@@ -1,0 +1,21 @@
+name: Gaia QA
+'on':
+  push:
+    branches:
+      - main
+      - 'research/**'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: bash tools/gaia_geography/ci_check.sh
