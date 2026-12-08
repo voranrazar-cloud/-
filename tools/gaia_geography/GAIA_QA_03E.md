@@ -37,19 +37,19 @@ A negative TPD is a valid instability witness for the selected reference root. A
 
 ## Independent numerical reference
 
-The nitrogen/methane case at 115 K and 1 MPa with x=(0.5,0.5), k12=0, uses the published thermo 0.6.1 PRMIX example values for liquid and vapour molar volumes and component fugacities. The implementation uses the same standard PR mixture equations and the high-precision PR constants; the comparison is recorded as a regression fixture in test_pr_mixture.py. The reference is an independently maintained implementation example, not experimental data and not NIST REFPROP validation.
+The nitrogen/methane case at 115 K and 1 MPa with x=(0.5,0.5), k12=0, uses the published thermo 0.6.1 PRMIX example values for liquid and vapour molar volumes and component fugacities. The implementation uses the same standard PR mixture equations and the high-precision PR constants; the comparison is recorded as a regression fixture in test_pr_mixture.py. The reference is an independently maintained implementation example, not experimental data and not NIST REFPROP validation. The fixture follows the published example at https://thermo.readthedocs.io/thermo.eos_mix.html (PRMIX nitrogen/methane at 115 K and 1 MPa).
 
-NIST TDE documents the quadratic attraction mixing rule, symmetric binary interaction parameter, and linear co-volume mixing rule. NIST's evaluated air-mixture Helmholtz formulation is a distinct, more detailed model and is not interchangeable with PR78. Published phase-equilibrium literature also demonstrates that mixture phase envelopes may be topologically complex; a simple one-direction sweep or a root count is not a universal phase classifier.
+NIST TDE documents the quadratic attraction mixing rule, symmetric binary interaction parameter, and linear co-volume mixing rule: https://trc.nist.gov/TDE/Help/TDE103a/Model_Fitting_Control_Center/Activity_Coefficient_Model_Fitting/BinaryEOS-Peng-Robinson.htm. The PRMIX fugacity-coefficient expression is independently documented at https://thermo.readthedocs.io/thermo.eos_mix.html. The tangent-plane stability approach follows the criterion introduced by Michelsen (1982), https://doi.org/10.1016/0378-3812(82)85001-2. NIST's evaluated air-mixture Helmholtz reference is Lemmon et al. (2000): https://www.nist.gov/publications/thermodynamic-properties-air-and-mixtures-nitrogen-argon-and-oxygen-60-2000-k-pressures. NIST's evaluated air-mixture Helmholtz formulation is a distinct, more detailed model and is not interchangeable with PR78. Published phase-equilibrium literature also demonstrates that mixture phase envelopes may be topologically complex; a simple one-direction sweep or a root count is not a universal phase classifier.
 
 ## Acceptance
 
-test_pr_mixture.py adds 11 tests for the independent nitrogen/methane benchmark, cubic root reconstruction, mechanical root classification, nonzero binary interaction sensitivity, symmetric pair keys, explicit interaction coverage, invalid inputs, pure-component limit, stability-screen boundaries, and fugacity consistency.
+test_pr_mixture.py adds 12 tests for the independent nitrogen/methane benchmark, cubic root reconstruction, mechanical root classification, nonzero binary interaction sensitivity, symmetric pair keys, explicit interaction coverage, invalid inputs, pure-component limit, stability-screen boundaries, and fugacity consistency.
 
-The 215-test GAIA-QA-03D baseline is retained. The required GitHub Actions run must pass all 226 tests and the existing original-data/map baseline verifier. No new dependency is introduced.
+The 215-test GAIA-QA-03D baseline is retained. The required GitHub Actions run must pass all 227 tests and the existing original-data/map baseline verifier. No new dependency is introduced.
 
 ## Known limitations and next work
 
-- The TPD routine is a multistart stationary-point screen, not a mathematically exhaustive global minimizer.
+- The TPD routine is a multistart stationary-point screen, not a mathematically exhaustive global minimizer. A deliberately strong synthetic binary interaction test verifies that a negative-TPD instability witness is surfaced.
 - A negative TPD witness identifies instability of the selected reference root, but does not calculate the final phase split.
 - A full isothermal flash still needs a robust K-value/phase-composition solver, component material balance, and equality of component fugacities in all phases.
 - Experimental binary kij(T) values and uncertainty must be sourced per real substance pair; no generic pair values are assumed.
