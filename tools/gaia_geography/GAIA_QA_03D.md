@@ -19,7 +19,8 @@ The returned \`vaporization_energy_required_j\` is a bookkeeping requirement rel
 - Uses normalized overall mole fractions and a bracketed 100-iteration Rachford–Rice solve; no unbounded Newton iteration.
 - Checks finite positive T/P and explicit component-model coverage.
 - Rejects unrepresentable equilibrium ratios and non-finite phase inventories as \`outside_numeric_scope\`.
-- Verifies each component independently: vapour moles + liquid moles = supplied total moles within a numerical tolerance.
+- Verifies each component independently: vapour moles + liquid moles = supplied total moles within a relative tolerance; a positive inventory that underflows during normalization is rejected.
+- Checks external energy flows against the representable change in each typed stock; a small flow hidden by a huge float inventory is rejected.
 - Does not reinterpret a failed solve as an empty inventory or a single phase.
 
 The tolerance is a software acceptance threshold, not a physical uncertainty estimate. No new dependency is introduced.
@@ -32,9 +33,9 @@ This supports bookkeeping and exposes missing flows; it does not assert that eve
 
 ## Acceptance
 
-\`test_qa03d.py\` adds 15 tests covering two-phase, liquid-only, vapour-only, empty and degenerate states; component-wise mass conservation; missing properties; numerical scope; invalid inputs; physical and metaphysical account transfers; cross-domain rejection; and independent balance residuals.
+\`test_qa03d.py\` adds 17 tests covering two-phase, liquid-only, vapour-only, empty and degenerate states; component-wise mass conservation; missing properties; numerical scope; invalid inputs; physical and metaphysical account transfers; cross-domain rejection; and independent balance residuals.
 
-The existing 197 tests remain unchanged. The required acceptance is GitHub Actions \`Gaia QA\` on this branch, with all 212 tests passing. The original source data and map are not modified. Runtime and canonical lore are not modified.
+The existing 197 tests remain unchanged. The required acceptance is GitHub Actions \`Gaia QA\` on this branch, with all 214 tests passing. The original source data and map are not modified. Runtime and canonical lore are not modified.
 
 ## Remaining work
 
