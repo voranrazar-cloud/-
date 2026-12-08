@@ -5,6 +5,7 @@ component's saturation pressure and latent heat are supplied explicitly.
 No default chemistry, EOS mixing rule, solid phase, or metaphysical conversion.
 """
 from dataclasses import dataclass
+from fractions import Fraction
 import math
 from typing import Mapping
 from mixture_reference import Amount
@@ -163,15 +164,15 @@ def audit_energy(accounts_before: tuple[EnergyAccount, ...],
                  accounts_after: tuple[EnergyAccount, ...],
                  external_in: Mapping[tuple[str, str], float] | None = None,
                  external_out: Mapping[tuple[str, str], float] | None = None) -> dict:
-    """Audit each (nature, unit) independently; no cross-domain summation."""
+    """Audit each (nature, unit) with exact sums of the supplied float values."""
     external_in, external_out = external_in or {}, external_out or {}
 
     def totals(items):
         grouped = {}
         for item in items:
             key = (item.nature, item.unit)
-            grouped.setdefault(key, []).append(item.amount)
-        return {key: math.fsum(values) for key, values in grouped.items()}
+            grouped.setdefault(key, []).append(Fraction.from_float(item.amount))
+        return {key: sum(values, Fraction(0)) for key, values in grouped.items()}
 
     before, after = totals(accounts_before), totals(accounts_after)
     keys = set(before) | set(after) | set(external_in) | set(external_out)
@@ -180,19 +181,11 @@ def audit_energy(accounts_before: tuple[EnergyAccount, ...],
         incoming, outgoing = external_in.get(key, 0.0), external_out.get(key, 0.0)
         if not math.isfinite(incoming) or incoming < 0 or not math.isfinite(outgoing) or outgoing < 0:
             raise ValueError("invalid external energy flow")
-        initial = before.get(key, 0.0)
-        expected = initial
-        try:
-            if incoming:
-                expected = checked_delta(expected, incoming)
-            if outgoing:
-                expected = checked_delta(expected, -outgoing)
-        except ArithmeticError as exc:
-            raise ArithmeticError("energy flow below inventory precision or exceeds stock") from exc
-        actual_delta = math.fsum((after.get(key, 0.0), -initial))
-        expected_delta = math.fsum((incoming, -outgoing))
-        if not math.isclose(actual_delta, expected_delta, rel_tol=TRANSFER_RTOL, abs_tol=0.0):
+        actual_delta = after.get(key, Fraction(0)) - before.get(key, Fraction(0))
+        expected_delta = Fraction.from_float(incoming) - Fraction.from_float(outgoing)
+        residual = actual_delta - expected_delta
+        if residual:
             raise ArithmeticError("energy balance or unrepresentable flow")
-        residuals[key] = math.fsum((actual_delta, -expected_delta))
+        residuals[key] = 0.0
     return {"balanced": True, "residual_by_nature_and_unit": residuals,
             "cross_domain_conversion": "not_permitted_without_explicit_rule"}
