@@ -90,6 +90,17 @@ class PengRobinsonMixtureTests(unittest.TestCase):
         if result["status"] == "no_negative_tpd_in_multistart_screen":
             self.assertGreaterEqual(result["minimum_tpd_rt"], -1e-9)
 
+    def test_negative_tpd_is_reported_as_instability_witness(self):
+        methane = PRComponent("methane", 190.555, 4.595e6, 0.011)
+        ethane = PRComponent("ethane", 305.4, 4.88e6, 0.099)
+        strongly_nonideal = PengRobinsonMixture(
+            (methane, ethane), {("methane", "ethane"): 0.9})
+        result = strongly_nonideal.stability_screen(
+            130., 1e6, {"methane": .5, "ethane": .5}, reference_phase="liquid")
+        self.assertEqual(result["status"], "unstable_negative_tpd_found")
+        self.assertLess(result["minimum_tpd_rt"], -1e-4)
+        self.assertFalse(result["global_stability_proven"])
+
     def test_log_fugacity_and_fugacity_consistency(self):
         model = self.binary(.02)
         state = model.state(180., 3e6, {"nitrogen": .4, "methane": .6})
