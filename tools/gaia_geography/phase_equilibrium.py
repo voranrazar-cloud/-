@@ -8,7 +8,7 @@ from dataclasses import dataclass
 import math
 from typing import Mapping
 from mixture_reference import Amount
-from stock_math import checked_delta
+from stock_math import checked_delta, TRANSFER_RTOL
 
 
 @dataclass(frozen=True)
@@ -49,7 +49,12 @@ class PhaseMixture:
                         vapor_moles={}, liquid_moles={}, vapor_composition={},
                         liquid_composition={}, phase_equilibrium_solved=True,
                         phase_model="ideal_raoult_trial")
-        z = {a.component.id: a.moles / total for a in self.amounts}
+        z = {}
+        for a in self.amounts:
+            fraction = a.moles / total
+            if a.moles > 0 and fraction == 0:
+                return self._unresolved("outside_numeric_scope")
+            z[a.component.id] = fraction
         k = {}
         for cid, props in self.volatility.items():
             logk = math.log(props.saturation_pressure_pa) - math.log(pressure_pa)
@@ -105,8 +110,9 @@ class PhaseMixture:
             return self._unresolved("outside_numeric_scope")
         balances = {cid: math.fsum((vapor[cid], liquid[cid], -a.moles))
                     for cid, a in ((a.component.id, a) for a in self.amounts)}
-        if any(not math.isclose(balances[cid], 0.0, rel_tol=0.0,
-                                abs_tol=max(1e-14, 1e-12 * total)) for cid in balances):
+        original = {a.component.id: a.moles for a in self.amounts}
+        if any(not math.isclose(math.fsum((vapor[cid], liquid[cid])), original[cid],
+                                rel_tol=1e-10, abs_tol=0.0) for cid in balances):
             raise ArithmeticError("component balance")
         latent = None
         if all(self.volatility[cid].latent_heat_j_mol is not None for cid in z):
@@ -174,10 +180,19 @@ def audit_energy(accounts_before: tuple[EnergyAccount, ...],
         incoming, outgoing = external_in.get(key, 0.0), external_out.get(key, 0.0)
         if not math.isfinite(incoming) or incoming < 0 or not math.isfinite(outgoing) or outgoing < 0:
             raise ValueError("invalid external energy flow")
-        residual = math.fsum((after.get(key, 0.0), -before.get(key, 0.0), -incoming, outgoing))
-        scale = max(1.0, before.get(key, 0.0), after.get(key, 0.0), incoming, outgoing)
-        if abs(residual) > 1e-12 * scale:
-            raise ArithmeticError("energy balance")
-        residuals[key] = residual
+        initial = before.get(key, 0.0)
+        expected = initial
+        try:
+            if incoming:
+                expected = checked_delta(expected, incoming)
+            if outgoing:
+                expected = checked_delta(expected, -outgoing)
+        except ArithmeticError as exc:
+            raise ArithmeticError("energy flow below inventory precision or exceeds stock") from exc
+        actual_delta = math.fsum((after.get(key, 0.0), -initial))
+        expected_delta = math.fsum((incoming, -outgoing))
+        if not math.isclose(actual_delta, expected_delta, rel_tol=TRANSFER_RTOL, abs_tol=0.0):
+            raise ArithmeticError("energy balance or unrepresentable flow")
+        residuals[key] = math.fsum((actual_delta, -expected_delta))
     return {"balanced": True, "residual_by_nature_and_unit": residuals,
             "cross_domain_conversion": "not_permitted_without_explicit_rule"}
