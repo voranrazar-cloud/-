@@ -65,7 +65,7 @@ def _real_cubic_roots(c2: float, c1: float, c0: float) -> tuple[float, ...]:
     half_q = q * 0.5
     third_p = p / 3.0
     discriminant = half_q * half_q + third_p * third_p * third_p
-    scale = max(1.0, abs(half_q * half_q), abs(third_p * third_p * third_p))
+    scale = max(abs(half_q * half_q), abs(third_p * third_p * third_p))
     tolerance = 64.0 * math.ulp(scale)
     shift = c2 / 3.0
     if discriminant > tolerance:
