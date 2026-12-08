@@ -106,3 +106,9 @@ class EnergyAcceptance(unittest.TestCase):
             audit_energy((EnergyAccount("physical", "J", 1e20),),
                          (EnergyAccount("physical", "J", 1e20),),
                          {("physical", "J"): 1.})
+
+    def test_small_account_loss_is_not_hidden_by_large_pool(self):
+        before = (EnergyAccount("physical", "J", 1e20), EnergyAccount("physical", "J", 1.))
+        after = (EnergyAccount("physical", "J", 1e20),)
+        with self.assertRaises(ArithmeticError):
+            audit_energy(before, after)
