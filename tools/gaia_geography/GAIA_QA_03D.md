@@ -27,15 +27,15 @@ The tolerance is a software acceptance threshold, not a physical uncertainty est
 
 ## Physical and metaphysical energy
 
-\`EnergyAccount\` and \`audit_energy\` keep energy inventories partitioned by exact \`(nature, unit)\`. Physical energy uses joules. Ether or other metaphysical stores retain their own explicitly named units; they are not added to joules or converted by an assumed coefficient. Transfers between unlike natures or units are rejected until a separately specified conversion mechanism exists. External input/output is recorded per typed account, and the residual is checked independently for each domain.
+\`EnergyAccount\` and \`audit_energy\` keep energy inventories partitioned by exact \`(nature, unit)\`. Physical energy uses joules. Ether or other metaphysical stores retain their own explicitly named units; they are not added to joules or converted by an assumed coefficient. Transfers between unlike natures or units are rejected until a separately specified conversion mechanism exists. External input/output is recorded per typed account, and the residual is checked independently for each domain using exact rational sums of the supplied binary floating-point values; small parallel reserves cannot disappear inside a large aggregate.
 
 This supports bookkeeping and exposes missing flows; it does not assert that every metaphysical quantity is conserved, that ether/ЖС/некрос share a common unit, or that a canonical conversion coefficient exists. No new metaphysical law, source, sink, or cross-domain equivalence is introduced.
 
 ## Acceptance
 
-\`test_qa03d.py\` adds 17 tests covering two-phase, liquid-only, vapour-only, empty and degenerate states; component-wise mass conservation; missing properties; numerical scope; invalid inputs; physical and metaphysical account transfers; cross-domain rejection; and independent balance residuals.
+\`test_qa03d.py\` adds 18 tests covering two-phase, liquid-only, vapour-only, empty and degenerate states; component-wise mass conservation; missing properties; numerical scope; invalid inputs; physical and metaphysical account transfers; cross-domain rejection; and independent balance residuals.
 
-The existing 197 tests remain unchanged. The required acceptance is GitHub Actions \`Gaia QA\` on this branch, with all 214 tests passing. The original source data and map are not modified. Runtime and canonical lore are not modified.
+The existing 197 tests remain unchanged. The required acceptance is GitHub Actions \`Gaia QA\` on this branch, with all 215 tests passing. The original source data and map are not modified. Runtime and canonical lore are not modified.
 
 ## Remaining work
 
