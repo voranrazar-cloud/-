@@ -57,6 +57,11 @@ class PhaseAcceptance(unittest.TestCase):
         self.assertEqual(r["status"], "outside_numeric_scope")
         self.assertIsNone(r["vapor_moles"])
 
+    def test_component_fraction_underflow_is_not_empty(self):
+        r = self.mix(na=1e308, nb=1e-320).flash(300., 1e5)
+        self.assertEqual(r["status"], "outside_numeric_scope")
+        self.assertIsNone(r["liquid_moles"])
+
     def test_invalid_inputs(self):
         with self.assertRaises(ValueError):
             self.mix().flash(0., 1e5)
@@ -95,3 +100,9 @@ class EnergyAcceptance(unittest.TestCase):
     def test_invalid_external_flow(self):
         with self.assertRaises(ValueError):
             audit_energy((), (), {("ether", "ether-unit"): -1.})
+
+    def test_unrepresentable_small_flow_is_rejected(self):
+        with self.assertRaises(ArithmeticError):
+            audit_energy((EnergyAccount("physical", "J", 1e20),),
+                         (EnergyAccount("physical", "J", 1e20),),
+                         {("physical", "J"): 1.})
