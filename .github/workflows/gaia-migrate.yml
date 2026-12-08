@@ -1,5 +1,5 @@
 name: Complete Gaia migration
-on:
+'on':
   push:
     branches: ['research/gaia-import-run']
     paths: ['.migration/READY']
@@ -23,7 +23,7 @@ jobs:
           set -euo pipefail
           test "$(find .migration -maxdepth 1 -name 'part-*.bin' | wc -l)" = 29
           cat .migration/part-*.bin > "$RUNNER_TEMP/Gaia_v28_data_world.zip"
-          echo '95ed992bc7033559ec3a8adba7ca4ed9daa7281981bb4116c9e5984ed20c6e19  '${RUNNER_TEMP}'/Gaia_v28_data_world.zip' | sha256sum -c -
+          printf '%s  %s\n' '95ed992bc7033559ec3a8adba7ca4ed9daa7281981bb4116c9e5984ed20c6e19' "$RUNNER_TEMP/Gaia_v28_data_world.zip" | sha256sum -c -
           python tools/rebuild_gaia.py "$RUNNER_TEMP/Gaia_v28_data_world.zip"
       - name: Run existing 188 tests
         working-directory: tools/gaia_geography

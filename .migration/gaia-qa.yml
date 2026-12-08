@@ -1,5 +1,5 @@
 name: Gaia QA
-on:
+'on':
   push:
     branches: [main, 'research/gaia-complete']
   pull_request:
