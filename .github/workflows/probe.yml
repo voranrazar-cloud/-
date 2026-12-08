@@ -1,0 +1,12 @@
+name: Gaia runner probe
+'on':
+  push:
+    branches:
+      - research/gaia-actions-probe
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo GAIA_ACTIONS_READY
