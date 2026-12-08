@@ -1,0 +1,25 @@
+{
+  "seed": 24062026,
+  "formation_year": 0,
+  "scales": [
+    {"id":"local", "xy":0.03125, "occupancy":0.65},
+    {"id":"regional", "xy":0.25, "occupancy":0.65}
+  ],
+  "rules": [
+    {"id":"deep_basin", "channels":["space_distortion_potential","mineral_transformation_potential","water_sink_potential","crystallization"], "minimum":0.12, "medium":"land", "offset_km":[-2,0], "vertical_radius_km":[10,25], "effect":"relief", "magnitude":[10,20]},
+    {"id":"gravity_distortion", "channels":["space_distortion_potential"], "minimum":0.20, "medium":"any", "offset_km":[-5,15], "vertical_radius_km":[2,20], "effect":"gravity_trial", "magnitude":[0.5,4]},
+    {"id":"floating_mass", "channels":["space_distortion_potential","structural_reinforcement"], "minimum":0.20, "medium":"any", "offset_km":[8,60], "vertical_radius_km":[0.2,5], "effect":"support_unresolved", "magnitude":[0,0]},
+    {"id":"air_crystal", "channels":["crystallization"], "minimum":0.10, "medium":"any", "offset_km":[0,5], "vertical_radius_km":[1,8], "effect":"material_candidate", "magnitude":[0,0]},
+    {"id":"mineral_reaction", "channels":["mineral_transformation_potential","structural_reinforcement","phase_conversion"], "minimum":0.10, "medium":"any", "offset_km":[-15,-1], "vertical_radius_km":[1,12], "effect":"material_candidate", "magnitude":[0,0]},
+    {"id":"gas_basin_supply", "channels":["gas_source_potential","gas_sink_potential"], "minimum":0.08, "medium":"any", "offset_km":[-5,5], "vertical_radius_km":[2,15], "effect":"flux_potential", "magnitude":[0,0]},
+    {"id":"water_exchange", "channels":["water_source_potential","water_sink_potential"], "minimum":0.08, "medium":"any", "offset_km":[-5,5], "vertical_radius_km":[2,15], "effect":"flux_potential", "magnitude":[0,0]},
+    {"id":"vital_environment", "channels":["life_support","vegetation_support_potential","vital_supply_potential"], "minimum":0.08, "medium":"any", "offset_km":[-2,4], "vertical_radius_km":[1,8], "effect":"ecology_potential", "magnitude":[0,0]},
+    {"id":"necrotic_environment", "channels":["necros","life_suppression_potential"], "minimum":0.08, "medium":"any", "offset_km":[-5,5], "vertical_radius_km":[2,10], "effect":"ecology_potential", "magnitude":[0,0]},
+    {"id":"thermal_environment", "channels":["thermal_exchange","cooling_potential","combustion_potential"], "minimum":0.08, "medium":"any", "offset_km":[-10,15], "vertical_radius_km":[2,20], "effect":"thermal_potential", "magnitude":[0,0]},
+    {"id":"electrical_environment", "channels":["electromagnetic_potential","ionization_potential"], "minimum":0.08, "medium":"any", "offset_km":[-2,20], "vertical_radius_km":[2,20], "effect":"field_potential", "magnitude":[0,0]},
+    {"id":"mirror_shadow", "channels":["mirror_connection_potential","shadow_connection_potential"], "minimum":0.08, "medium":"any", "offset_km":[-5,10], "vertical_radius_km":[1,15], "effect":"topology_potential", "magnitude":[0,0]},
+    {"id":"dream_environment", "channels":["dream_connection_potential"], "minimum":0.08, "medium":"any", "offset_km":[-2,10], "vertical_radius_km":[1,10], "effect":"mind_potential", "magnitude":[0,0]},
+    {"id":"time_environment", "channels":["time_distortion_potential"], "minimum":0.08, "medium":"any", "offset_km":[-10,20], "vertical_radius_km":[2,25], "effect":"time_potential", "magnitude":[0,0]},
+    {"id":"light_environment", "channels":["light_potential","light_absorption_potential"], "minimum":0.08, "medium":"any", "offset_km":[0,20], "vertical_radius_km":[2,20], "effect":"radiation_potential", "magnitude":[0,0]}
+  ]
+}

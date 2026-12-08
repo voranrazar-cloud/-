@@ -1,0 +1,71 @@
+{
+  "catalog_entries": 36,
+  "channel_count": 36,
+  "examples": [
+    {
+      "channels": {
+        "combustion_potential": 0.9,
+        "mirror_connection_potential": 0.6,
+        "shadow_connection_potential": 0.8,
+        "space_distortion_potential": 0.4
+      },
+      "direct_heaven_active": false,
+      "local_x_km": 0,
+      "sources": [
+        "shadow",
+        "mirror",
+        "violet_fire"
+      ],
+      "year": 1199
+    },
+    {
+      "channels": {
+        "combustion_potential": 0.9,
+        "dream_connection_potential": 0.7,
+        "electromagnetic_potential": 1.0,
+        "mirror_connection_potential": 0.6,
+        "shadow_connection_potential": 0.8,
+        "space_distortion_potential": 0.4
+      },
+      "direct_heaven_active": true,
+      "local_x_km": 0,
+      "sources": [
+        "shadow",
+        "mirror",
+        "dream",
+        "violet_fire",
+        "electromagnetic_heaven"
+      ],
+      "year": 1200
+    },
+    {
+      "channels": {
+        "combustion_potential": 0.9,
+        "mirror_connection_potential": 0.6,
+        "shadow_connection_potential": 0.8,
+        "space_distortion_potential": 0.4
+      },
+      "direct_heaven_active": false,
+      "local_x_km": 0,
+      "sources": [
+        "shadow",
+        "mirror",
+        "violet_fire"
+      ],
+      "year": 1200.5
+    },
+    {
+      "channels": {},
+      "direct_heaven_active": false,
+      "local_x_km": 13,
+      "sources": [],
+      "year": 1200
+    }
+  ],
+  "implementation_counts": {
+    "candidate_gate_only": 6,
+    "descriptor_only": 30
+  },
+  "status": "synthetic_local_example_not_canon",
+  "unplaced_manifestations": 0
+}

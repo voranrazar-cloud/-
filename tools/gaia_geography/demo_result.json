@@ -1,0 +1,170 @@
+{
+  "status": "synthetic, no geographic placement",
+  "basin": {
+    "environment": {
+      "active": [],
+      "channels_trial_dimensionless": {},
+      "material_candidates": [],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon"
+    },
+    "xyz_km": [
+      0,
+      0,
+      -11.99
+    ],
+    "surface_km": -12.0,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "medium": "gas",
+    "rock_candidate": null,
+    "procedural_layer_index": null,
+    "floating_body": null,
+    "atmosphere": {
+      "log_pressure_pa": 15.777560174299769,
+      "ideal_pressure_pa": 7113892.883951305,
+      "ideal_pressure_status": "legacy_diagnostic_only",
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 7405138.555864194,
+        "density_kg_m3": 92.41450085192855,
+        "compressibility_z": 0.9687546288282698,
+        "phase_candidate": "supercritical_fluid_candidate",
+        "status": "approximate_fluid_reference",
+        "gravitational_work_j_kg": 352745.20050000004,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "temperature_k": 288.15,
+      "molar_mass_kg": 0.028965,
+      "regime": "high_pressure_EOS_required",
+      "scale_height_km": 2.8114951964748682,
+      "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+    },
+    "water_state": "confirmed_dry_scenario"
+  },
+  "basin_rim": {
+    "environment": {
+      "active": [],
+      "channels_trial_dimensionless": {},
+      "material_candidates": [],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon"
+    },
+    "xyz_km": [
+      34,
+      0,
+      0.01
+    ],
+    "surface_km": 0.0,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "medium": "gas",
+    "rock_candidate": null,
+    "procedural_layer_index": null,
+    "floating_body": null,
+    "atmosphere": {
+      "log_pressure_pa": 11.509368638690555,
+      "ideal_pressure_pa": 99644.94917340063,
+      "ideal_pressure_status": "legacy_diagnostic_only",
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 99644.70925781965,
+        "density_kg_m3": 1.2055031059557306,
+        "compressibility_z": 0.9993247291070546,
+        "phase_candidate": "gas_candidate",
+        "status": "approximate_fluid_reference",
+        "gravitational_work_j_kg": -294.1995,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "temperature_k": 288.15,
+      "molar_mass_kg": 0.028965,
+      "regime": "ideal_reference_only",
+      "scale_height_km": 2.8114951964748682,
+      "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+    },
+    "water_state": "confirmed_dry_scenario"
+  },
+  "floating_solid": {
+    "environment": {
+      "active": [],
+      "channels_trial_dimensionless": {},
+      "material_candidates": [],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon"
+    },
+    "xyz_km": [
+      0,
+      0,
+      25
+    ],
+    "surface_km": 0.0,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "medium": "solid",
+    "rock_candidate": 3,
+    "procedural_layer_index": null,
+    "floating_body": "island",
+    "atmosphere": null,
+    "water_state": "unknown"
+  },
+  "floating_below": {
+    "environment": {
+      "active": [],
+      "channels_trial_dimensionless": {},
+      "material_candidates": [],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon"
+    },
+    "xyz_km": [
+      0,
+      0,
+      23
+    ],
+    "surface_km": 0.0,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      0.8432
+    ],
+    "medium": "gas_or_unresolved_liquid",
+    "rock_candidate": null,
+    "procedural_layer_index": null,
+    "floating_body": null,
+    "atmosphere": {
+      "log_pressure_pa": 9.588925892665104,
+      "ideal_pressure_pa": 14602.176802802933,
+      "ideal_pressure_status": "legacy_diagnostic_only",
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 14593.709297689335,
+        "density_kg_m3": 0.17645320739951037,
+        "compressibility_z": 0.9999006665483738,
+        "phase_candidate": "gas_candidate",
+        "status": "approximate_fluid_reference",
+        "gravitational_work_j_kg": -159141.79317866667,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "temperature_k": 288.15,
+      "molar_mass_kg": 0.028965,
+      "regime": "ideal_reference_only",
+      "scale_height_km": 10.002947805294838,
+      "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+    },
+    "water_state": "unknown"
+  }
+}

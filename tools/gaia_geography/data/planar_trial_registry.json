@@ -1,0 +1,550 @@
+{
+  "sources": [
+    {
+      "id": "trial_heaven",
+      "kind": "heaven",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_green_like",
+      "kind": "plane",
+      "affiliations": [
+        "trial_heaven"
+      ],
+      "status": "trial"
+    },
+    {
+      "id": "trial_mineral",
+      "kind": "plane",
+      "affiliations": [],
+      "status": "trial"
+    },
+    {
+      "id": "trial_other_origin",
+      "kind": "other",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_necros",
+      "kind": "plane",
+      "affiliations": [
+        "trial_other_origin"
+      ],
+      "status": "trial"
+    },
+    {
+      "id": "trial_unknown",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_fluid_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_gravity_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_water_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_gas_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_ether_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_radiance_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_electromagnetic_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_ontological_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    },
+    {
+      "id": "trial_time_source",
+      "kind": "plane",
+      "affiliations": null,
+      "status": "trial"
+    }
+  ],
+  "manifestations": [
+    {
+      "field": {
+        "id": "green_influence",
+        "center_km": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          13.0,
+          13.0,
+          8.0
+        ],
+        "channels": [
+          [
+            "life_support",
+            1.0
+          ],
+          [
+            "ether_binding",
+            0.6
+          ],
+          [
+            "water_source_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      "source_id": "trial_green_like",
+      "period": null
+    },
+    {
+      "field": {
+        "id": "mineral_influence",
+        "center_km": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          13.0,
+          13.0,
+          8.0
+        ],
+        "channels": [
+          [
+            "crystallization",
+            0.8
+          ],
+          [
+            "structural_reinforcement",
+            0.9
+          ]
+        ],
+        "material_candidates": [
+          "reinforced_lattice",
+          "air_crystal"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      "source_id": "trial_mineral",
+      "period": null
+    },
+    {
+      "field": {
+        "id": "necros_pulse",
+        "center_km": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          13.0,
+          13.0,
+          8.0
+        ],
+        "channels": [
+          [
+            "necros",
+            0.8
+          ],
+          [
+            "gas_sink_potential",
+            0.2
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      "source_id": "trial_necros",
+      "period": {
+        "period_years": 10.0,
+        "active_years": 2.0,
+        "origin_year": 0.0
+      }
+    },
+    {
+      "field": {
+        "id": "heaven_event",
+        "center_km": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          13.0,
+          13.0,
+          8.0
+        ],
+        "channels": [
+          [
+            "thermal_exchange",
+            0.9
+          ],
+          [
+            "light_potential",
+            1.0
+          ],
+          [
+            "time_distortion_potential",
+            0.4
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": 1200.0,
+        "end_year": 1200.1
+      },
+      "source_id": "trial_heaven",
+      "period": null
+    },
+    {
+      "field": {
+        "id": "unknown_influence",
+        "center_km": [
+          21.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "space_distortion_potential",
+            0.3
+          ],
+          [
+            "chemical_activity",
+            0.6
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      "source_id": "trial_unknown",
+      "period": null
+    },
+    {
+      "source_id": "trial_fluid_source",
+      "period": null,
+      "field": {
+        "id": "fluid_influence",
+        "center_km": [
+          40.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "phase_conversion",
+            0.8
+          ],
+          [
+            "chemical_activity",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_gravity_source",
+      "period": null,
+      "field": {
+        "id": "gravity_influence",
+        "center_km": [
+          61.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "gravity_coupling",
+            0.8
+          ],
+          [
+            "gravity_distortion_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_water_source",
+      "period": null,
+      "field": {
+        "id": "water_influence",
+        "center_km": [
+          82.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "water_source_potential",
+            0.8
+          ],
+          [
+            "water_sink_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_gas_source",
+      "period": null,
+      "field": {
+        "id": "gas_influence",
+        "center_km": [
+          103.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "gas_source_potential",
+            0.8
+          ],
+          [
+            "gas_sink_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_ether_source",
+      "period": null,
+      "field": {
+        "id": "ether_influence",
+        "center_km": [
+          124.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "ether_binding",
+            0.8
+          ],
+          [
+            "ether_supply_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_radiance_source",
+      "period": null,
+      "field": {
+        "id": "radiance_influence",
+        "center_km": [
+          145.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "light_potential",
+            0.8
+          ],
+          [
+            "thermal_exchange",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_electromagnetic_source",
+      "period": null,
+      "field": {
+        "id": "electromagnetic_influence",
+        "center_km": [
+          166.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "electromagnetic_potential",
+            0.8
+          ],
+          [
+            "ionization_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_ontological_source",
+      "period": null,
+      "field": {
+        "id": "ontological_influence",
+        "center_km": [
+          187.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "ontological_influence_potential",
+            0.8
+          ],
+          [
+            "space_distortion_potential",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    },
+    {
+      "source_id": "trial_time_source",
+      "period": null,
+      "field": {
+        "id": "time_influence",
+        "center_km": [
+          208.0,
+          0.0,
+          1.0
+        ],
+        "radii_km": [
+          8.0,
+          8.0,
+          5.0
+        ],
+        "channels": [
+          [
+            "time_distortion_potential",
+            0.8
+          ],
+          [
+            "thermal_exchange",
+            0.3
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    }
+  ],
+  "status": "synthetic_scenarios_not_canon"
+}

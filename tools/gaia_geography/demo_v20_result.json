@@ -1,0 +1,207 @@
+{
+  "area_m2": 1,
+  "depth_km": 20,
+  "explicit_replenishment": {
+    "after": {
+      "bottom_density_kg_m3": 24.478719325101466,
+      "bottom_pressure_pa": 1999999.9999999998,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 67926.45963572255,
+      "rim_pressure_pa": 1606.953840024096,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "before": {
+      "bottom_density_kg_m3": 42.80852135543369,
+      "bottom_pressure_pa": 3472156.449765803,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 117926.45963572255,
+      "rim_pressure_pa": 2765.9036058272873,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "conversion": {
+      "condition_status": "candidate_requirements_met",
+      "converted_kg": 50000,
+      "energy_budget_remaining_j": 0.0,
+      "energy_budget_used_j": 100000000,
+      "energy_conservation_solved": false,
+      "inventory_kg": {
+        "air_crystal": 82073.54036427745,
+        "atmospheric_fluid": 67926.45963572255
+      },
+      "mass_balance_kg": 0.0,
+      "rule": "air_crystal_trial",
+      "status": "explicit_trial_conversion_not_equilibrium"
+    },
+    "effective_pressure_threshold_pa": 2000000.0,
+    "incoming_gas_kg": 50000,
+    "mass_balance_with_input_kg": 0.0,
+    "min_gas_mass_kg": 67926.45963572255,
+    "pressure_limited_capacity_kg": 50000.0,
+    "requested_kg": 50000,
+    "state": {
+      "deposit_kg": 82073.54036427745,
+      "gas_kg": 67926.45963572255
+    },
+    "status": "finite_column_trial_not_phase_equilibrium"
+  },
+  "full_reference_stock": {
+    "after": {
+      "bottom_density_kg_m3": 689.896086753225,
+      "bottom_pressure_pa": 94251666.65996574,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 3200267.7885123375,
+      "rim_pressure_pa": 99948.33532220818,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "before": {
+      "bottom_density_kg_m3": 689.9893837145086,
+      "bottom_pressure_pa": 94281138.27464354,
+      "boundary": "matches_outside_reference",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 3201267.7885123375,
+      "rim_pressure_pa": 100000.0000000002,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "conversion": {
+      "condition_status": "candidate_requirements_met",
+      "converted_kg": 1000,
+      "energy_budget_remaining_j": 0.0,
+      "energy_budget_used_j": 2000000,
+      "energy_conservation_solved": false,
+      "inventory_kg": {
+        "air_crystal": 1000.0,
+        "atmospheric_fluid": 3200267.7885123375
+      },
+      "mass_balance_kg": 0.0,
+      "rule": "air_crystal_trial",
+      "status": "explicit_trial_conversion_not_equilibrium"
+    },
+    "effective_pressure_threshold_pa": 2000000.0,
+    "incoming_gas_kg": 0.0,
+    "mass_balance_with_input_kg": 0.0,
+    "min_gas_mass_kg": 67926.45963572255,
+    "pressure_limited_capacity_kg": 3133341.328876615,
+    "requested_kg": 1000,
+    "state": {
+      "deposit_kg": 1000.0,
+      "gas_kg": 3200267.7885123375
+    },
+    "status": "finite_column_trial_not_phase_equilibrium"
+  },
+  "gravity_g": 3,
+  "limited_stock_fixed_threshold": {
+    "after": {
+      "bottom_density_kg_m3": 36.212419631955285,
+      "bottom_pressure_pa": 2944347.491053779,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 100000.0,
+      "rim_pressure_pa": 2352.4910537790743,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "before": {
+      "bottom_density_kg_m3": 36.212419631955285,
+      "bottom_pressure_pa": 2944347.491053779,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 100000.0,
+      "rim_pressure_pa": 2352.4910537790743,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "conversion": {
+      "condition_status": "requirements_not_met",
+      "converted_kg": 0.0,
+      "energy_budget_remaining_j": 100000000.0,
+      "energy_budget_used_j": 0.0,
+      "energy_conservation_solved": false,
+      "inventory_kg": {
+        "air_crystal": 0.0,
+        "atmospheric_fluid": 100000.0
+      },
+      "mass_balance_kg": 0.0,
+      "rule": "air_crystal_trial",
+      "status": "explicit_trial_conversion_not_equilibrium"
+    },
+    "effective_pressure_threshold_pa": 10000000.0,
+    "incoming_gas_kg": 0.0,
+    "mass_balance_with_input_kg": 0.0,
+    "min_gas_mass_kg": 339642.39035817084,
+    "pressure_limited_capacity_kg": 0.0,
+    "requested_kg": 50000,
+    "state": {
+      "deposit_kg": 0.0,
+      "gas_kg": 100000.0
+    },
+    "status": "finite_column_trial_not_phase_equilibrium"
+  },
+  "limited_stock_planar_threshold": {
+    "after": {
+      "bottom_density_kg_m3": 24.478719325101466,
+      "bottom_pressure_pa": 1999999.9999999998,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 67926.45963572255,
+      "rim_pressure_pa": 1606.953840024096,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "before": {
+      "bottom_density_kg_m3": 36.212419631955285,
+      "bottom_pressure_pa": 2944347.491053779,
+      "boundary": "outside_inflow_possible",
+      "hydrostatic_residual_pa": 0.0,
+      "mass_kg": 100000.0,
+      "rim_pressure_pa": 2352.4910537790743,
+      "solid_phase_solved": false,
+      "status": "approximate_fluid_reference"
+    },
+    "conversion": {
+      "condition_status": "candidate_requirements_met",
+      "converted_kg": 32073.540364277447,
+      "energy_budget_remaining_j": 35852919.2714451,
+      "energy_budget_used_j": 64147080.7285549,
+      "energy_conservation_solved": false,
+      "inventory_kg": {
+        "air_crystal": 32073.540364277447,
+        "atmospheric_fluid": 67926.45963572255
+      },
+      "mass_balance_kg": 0.0,
+      "rule": "air_crystal_trial",
+      "status": "explicit_trial_conversion_not_equilibrium"
+    },
+    "effective_pressure_threshold_pa": 2000000.0,
+    "incoming_gas_kg": 0.0,
+    "mass_balance_with_input_kg": 0.0,
+    "min_gas_mass_kg": 67926.45963572255,
+    "pressure_limited_capacity_kg": 32073.540364277447,
+    "requested_kg": 50000,
+    "state": {
+      "deposit_kg": 32073.540364277447,
+      "gas_kg": 67926.45963572255
+    },
+    "status": "finite_column_trial_not_phase_equilibrium"
+  },
+  "outside_reference": {
+    "compressibility_z": 1.6519737132533914,
+    "density_kg_m3": 689.9893837145086,
+    "fluid_id": "dry_air_pseudopure",
+    "global_mass_balance_solved": false,
+    "gravitational_work_j_kg": 588399.0,
+    "mass_kg": 3201267.7885123375,
+    "model": "Peng-Robinson_pseudopure_isothermal",
+    "phase_candidate": "supercritical_fluid_candidate",
+    "pressure_pa": 94281138.27464354,
+    "solid_phase_solved": false,
+    "status": "approximate_fluid_reference"
+  },
+  "status": "synthetic_local_example_not_canon"
+}

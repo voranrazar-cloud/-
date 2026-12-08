@@ -1,0 +1,913 @@
+{
+  "status": "explicit_stock_and_geometry_trials_not_canon",
+  "geometry": {
+    "floor_km": -12.972913323242562,
+    "rim_km": 0.12194770491047506,
+    "area_m2": 1,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -3.880128986244815
+    ],
+    "temperature_k": 288.15,
+    "outside_pressure_pa": 100000.0,
+    "liquid_density": 1000.0
+  },
+  "generation_context": {
+    "map_xy": [
+      1895.989240130748,
+      329.0435650714443
+    ],
+    "year": 0,
+    "projection": null,
+    "gravity_samples_g": [
+      [
+        0.0,
+        0.0,
+        -3.880128986244815
+      ],
+      [
+        0.0,
+        0.0,
+        -3.880128986244815
+      ],
+      [
+        0.0,
+        0.0,
+        -3.880128986244815
+      ]
+    ],
+    "area_and_rim": "explicit_trial_not_inferred",
+    "legacy_precipitation_v10": 1043.879220271111,
+    "legacy_precipitation_v11": 28.821658084274723,
+    "legacy_pet_v11": 1057.46725283027,
+    "planar_at_floor": {
+      "map_xy_z_km": [
+        1895.989240130748,
+        329.0435650714443,
+        -12.972913323242562
+      ],
+      "year": 0,
+      "seed": 23062026,
+      "profile_sha256": "a0edbe1f6e05ee643b4551a1eda433ab4d0415a1b812a5b755ee2397fc63e1c1",
+      "manifestations": [
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:macro:59:10:-1",
+          "source_id": "space_depth",
+          "scale": "macro",
+          "center_map_xy_z_km": [
+            1900.0274516883878,
+            326.65936747332256,
+            -82.87884722356299
+          ],
+          "radii_map_xy_z_km": [
+            18.72298697635941,
+            18.71659851270534,
+            123.42516635126003
+          ],
+          "weight": 0.38002870794333,
+          "exchange": {
+            "intensity": 0.1987594061045788,
+            "strength": 0.9823782643271575,
+            "proximity": 0.7709491803430046,
+            "permeability": 0.6905685398247746,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.8911920385317366,
+                "channels": {
+                  "space_distortion_potential": 0.08856640015184843
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "space_distortion_potential": 0.08856640015184844
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:macro:59:10:0",
+          "source_id": "memory",
+          "scale": "macro",
+          "center_map_xy_z_km": [
+            1907.1700025563841,
+            323.05097518513384,
+            5.260877819094482
+          ],
+          "radii_map_xy_z_km": [
+            27.119179778201737,
+            24.886845120229818,
+            139.3029199662419
+          ],
+          "weight": 0.5698870910495213,
+          "exchange": {
+            "intensity": 0.5722487969617149,
+            "strength": 1.7272743722812658,
+            "proximity": 0.7705775101680457,
+            "permeability": 0.7544290616900584,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 1.0,
+                "channels": {
+                  "memory_interaction_potential": 0.28612439848085747
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "memory_interaction_potential": 0.28612439848085747
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:regional:473:81:-1",
+          "source_id": "decay",
+          "scale": "regional",
+          "center_map_xy_z_km": [
+            1895.8825126612803,
+            327.49490138175645,
+            -4.867141814439302
+          ],
+          "radii_map_xy_z_km": [
+            2.3522443717015733,
+            2.2317032466007176,
+            26.44100686333177
+          ],
+          "weight": 0.17843186567598346,
+          "exchange": {
+            "intensity": 0.21323007122314921,
+            "strength": 2.123508786634393,
+            "proximity": 0.6502433378260419,
+            "permeability": 0.8654581298212043,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.9414660591999913,
+                "channels": {
+                  "material_decay_potential": 0.10037443742869588
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "material_decay_potential": 0.10037443742869588
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:regional:474:82:-1",
+          "source_id": "ontology",
+          "scale": "regional",
+          "center_map_xy_z_km": [
+            1898.816209799136,
+            329.95153542077685,
+            -16.452558431141846
+          ],
+          "radii_map_xy_z_km": [
+            3.236806962870366,
+            2.9038514638267525,
+            22.161825524567792
+          ],
+          "weight": 0.013175275502480691,
+          "exchange": {
+            "intensity": 0.015451729634755352,
+            "strength": 1.7264138476265467,
+            "proximity": 0.7755867374244241,
+            "permeability": 0.8758749593231137,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.01098806891475241,
+                "channels": {
+                  "ontological_influence_potential": 8.489233503940694e-05
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "ontological_influence_potential": 8.489233503940693e-05
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:regional:474:82:0",
+          "source_id": "mirror",
+          "scale": "regional",
+          "center_map_xy_z_km": [
+            1896.9162853312118,
+            329.9264686892393,
+            4.131694626959021
+          ],
+          "radii_map_xy_z_km": [
+            1.8622417059805534,
+            2.595964337325329,
+            22.09202942120479
+          ],
+          "weight": 0.0013733473741604698,
+          "exchange": {
+            "intensity": 0.0020792468128979663,
+            "strength": 1.6305812906997352,
+            "proximity": 0.9660827865248216,
+            "permeability": 0.9611005904617385,
+            "active_modes": [
+              {
+                "id": "reflection",
+                "nature": "information_exchange",
+                "direction": "bidirectional",
+                "activation": 0.0005711087435493311,
+                "channels": {
+                  "mirror_connection_potential": 7.124856209058652e-07
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "mirror_connection_potential": 7.124856209058653e-07
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        }
+      ],
+      "channels_trial_dimensionless": {
+        "space_distortion_potential": 0.08856640015184844,
+        "memory_interaction_potential": 0.28612439848085747,
+        "material_decay_potential": 0.10037443742869588,
+        "ontological_influence_potential": 8.489233503940693e-05,
+        "mirror_connection_potential": 7.124856209058653e-07
+      },
+      "candidates_checked": 81,
+      "direct_heaven_active": false,
+      "direct_heaven_scheduling": "not_evaluated",
+      "physical_flux_solved": false,
+      "projection": null,
+      "status": "procedural_prior_not_canon"
+    },
+    "anomaly_ids": [
+      "anomaly:81fa09ad19158adf3d0e:regional:7583:1316"
+    ]
+  },
+  "stock_scenarios": {
+    "unknown": {
+      "status": "unknown_inventory",
+      "medium": "unknown",
+      "water_level_km": null,
+      "gas_height_km": null,
+      "rim_pressure_pa": null,
+      "gas_interface_pressure_pa": null,
+      "floor_pressure_pa": null,
+      "gas_density_kg_m3": null,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": null,
+        "water_kg": null,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      }
+    },
+    "dry": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "gas_or_dense_fluid",
+      "water_level_km": null,
+      "gas_height_km": 13.094861028153037,
+      "rim_pressure_pa": 9016.520127800975,
+      "gas_interface_pressure_pa": 3814123.2124235723,
+      "floor_pressure_pa": 3814123.2124235723,
+      "gas_density_kg_m3": 47.094386066311806,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 100000,
+        "water_kg": 0,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 0.0,
+      "high_pressure_caution": false,
+      "liquid_phase_assumed_not_verified": false
+    },
+    "water_1km": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "liquid_stock_and_gas",
+      "water_level_km": -11.972913323242562,
+      "gas_height_km": 12.094861028153037,
+      "rim_pressure_pa": 14303.18382789481,
+      "gas_interface_pressure_pa": 3819409.8761236663,
+      "floor_pressure_pa": 41870476.799081385,
+      "gas_density_kg_m3": 47.160712578672694,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 100000,
+        "water_kg": 1000000,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 38051066.92295772,
+      "high_pressure_caution": false,
+      "liquid_phase_assumed_not_verified": true
+    },
+    "water_10km": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "liquid_stock_and_gas",
+      "water_level_km": -2.9729133232425617,
+      "gas_height_km": 3.0948610281530358,
+      "rim_pressure_pa": 1172927.1226200317,
+      "gas_interface_pressure_pa": 4978033.814915803,
+      "floor_pressure_pa": 385488703.0444929,
+      "gas_density_kg_m3": 61.73870189200407,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 100000,
+        "water_kg": 10000000,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 380510669.2295771,
+      "high_pressure_caution": true,
+      "liquid_phase_assumed_not_verified": true
+    }
+  },
+  "gas_inflow": {
+    "before": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "gas_or_dense_fluid",
+      "water_level_km": null,
+      "gas_height_km": 13.094861028153037,
+      "rim_pressure_pa": 9016.520127800975,
+      "gas_interface_pressure_pa": 3814123.2124235723,
+      "floor_pressure_pa": 3814123.2124235723,
+      "gas_density_kg_m3": 47.094386066311806,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 100000,
+        "water_kg": 0,
+        "ambient_gas_kg": 500000,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 0.0,
+      "high_pressure_caution": false,
+      "liquid_phase_assumed_not_verified": false
+    },
+    "after": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "gas_or_dense_fluid",
+      "water_level_km": null,
+      "gas_height_km": 13.094861028153037,
+      "rim_pressure_pa": 51697.98715846471,
+      "gas_interface_pressure_pa": 22882338.140933096,
+      "floor_pressure_pa": 22882338.140933096,
+      "gas_density_kg_m3": 274.8694672423745,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 600000,
+        "water_kg": 0.0,
+        "ambient_gas_kg": 0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 0.0,
+      "high_pressure_caution": false,
+      "liquid_phase_assumed_not_verified": false
+    },
+    "stock": {
+      "gas_kg": 600000,
+      "water_kg": 0.0,
+      "ambient_gas_kg": 0,
+      "atmospheric_water_kg": 0.0,
+      "runoff_kg": 0.0
+    },
+    "status": "finite_ordered_batch_not_dynamic_equilibrium",
+    "planar_transfers": [],
+    "rain_kg": 0.0,
+    "evaporation_kg": 0.0,
+    "spill_kg": 0.0,
+    "gas_displaced_kg": 0.0,
+    "ambient_gas_exchange_kg": 500000,
+    "mass_balance_kg": {
+      "gas": 0.0,
+      "water": 0.0
+    }
+  },
+  "climate_scenarios": {
+    "v10": {
+      "before": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "gas_or_dense_fluid",
+        "water_level_km": null,
+        "gas_height_km": 13.094861028153037,
+        "rim_pressure_pa": 9016.520127800975,
+        "gas_interface_pressure_pa": 3814123.2124235723,
+        "floor_pressure_pa": 3814123.2124235723,
+        "gas_density_kg_m3": 47.094386066311806,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 100000,
+          "water_kg": 0,
+          "ambient_gas_kg": 500000,
+          "atmospheric_water_kg": 2000,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 0.0,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": false
+      },
+      "after": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "liquid_stock_and_gas",
+        "water_level_km": -12.971975190747573,
+        "gas_height_km": 13.093922895658048,
+        "rim_pressure_pa": 51720.362060955034,
+        "gas_interface_pressure_pa": 22882360.515835587,
+        "floor_pressure_pa": 22918057.45818498,
+        "gas_density_kg_m3": 274.8697018571303,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 600000,
+          "water_kg": 938.1324949880841,
+          "ambient_gas_kg": 0,
+          "atmospheric_water_kg": 1061.867505011916,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 35696.94234939292,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": true
+      },
+      "stock": {
+        "gas_kg": 600000,
+        "water_kg": 938.1324949880841,
+        "ambient_gas_kg": 0,
+        "atmospheric_water_kg": 1061.867505011916,
+        "runoff_kg": 0.0
+      },
+      "status": "finite_ordered_batch_not_dynamic_equilibrium",
+      "planar_transfers": [],
+      "rain_kg": 1043.879220271111,
+      "evaporation_kg": 105.74672528302699,
+      "spill_kg": 0.0,
+      "gas_displaced_kg": 0.0,
+      "ambient_gas_exchange_kg": 500000,
+      "mass_balance_kg": {
+        "gas": 0.0,
+        "water": 0.0
+      }
+    },
+    "v11": {
+      "before": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "gas_or_dense_fluid",
+        "water_level_km": null,
+        "gas_height_km": 13.094861028153037,
+        "rim_pressure_pa": 9016.520127800975,
+        "gas_interface_pressure_pa": 3814123.2124235723,
+        "floor_pressure_pa": 3814123.2124235723,
+        "gas_density_kg_m3": 47.094386066311806,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 100000,
+          "water_kg": 0,
+          "ambient_gas_kg": 500000,
+          "atmospheric_water_kg": 2000,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 0.0,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": false
+      },
+      "after": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "gas_or_dense_fluid",
+        "water_level_km": null,
+        "gas_height_km": 13.094861028153037,
+        "rim_pressure_pa": 51697.98715846471,
+        "gas_interface_pressure_pa": 22882338.140933096,
+        "floor_pressure_pa": 22882338.140933096,
+        "gas_density_kg_m3": 274.8694672423745,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 600000,
+          "water_kg": 0.0,
+          "ambient_gas_kg": 0,
+          "atmospheric_water_kg": 2000.0,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 0.0,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": false
+      },
+      "stock": {
+        "gas_kg": 600000,
+        "water_kg": 0.0,
+        "ambient_gas_kg": 0,
+        "atmospheric_water_kg": 2000.0,
+        "runoff_kg": 0.0
+      },
+      "status": "finite_ordered_batch_not_dynamic_equilibrium",
+      "planar_transfers": [],
+      "rain_kg": 28.821658084274723,
+      "evaporation_kg": 28.821658084274723,
+      "spill_kg": 0.0,
+      "gas_displaced_kg": 0.0,
+      "ambient_gas_exchange_kg": 500000,
+      "mass_balance_kg": {
+        "gas": 0.0,
+        "water": 0.0
+      }
+    }
+  },
+  "material_assessment": {
+    "status": "eligibility_only",
+    "gas_z_km": -11.97291332324256,
+    "gas_pressure_pa": 3819409.8761236663,
+    "assessment": {
+      "active": [],
+      "channels_trial_dimensionless": {},
+      "material_candidates": [],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon",
+      "medium": "gas",
+      "pressure_threshold_overrides_pa": {},
+      "mass_created_kg": 0.0
+    }
+  },
+  "second_generated_basin": {
+    "geometry": {
+      "floor_km": -19.27581590427949,
+      "rim_km": 0.23398951382803393,
+      "area_m2": 1,
+      "gravity_vector_g": [
+        0.0,
+        0.0,
+        -1.027153407874072
+      ],
+      "temperature_k": 288.15,
+      "outside_pressure_pa": 100000.0,
+      "liquid_density": 1000.0
+    },
+    "generation_context": {
+      "map_xy": [
+        1133.151392193867,
+        854.9233000822732
+      ],
+      "year": 0,
+      "projection": null,
+      "gravity_samples_g": [
+        [
+          0.0,
+          0.0,
+          -1.027153407874072
+        ],
+        [
+          0.0,
+          0.0,
+          -1.027153407874072
+        ],
+        [
+          0.0,
+          0.0,
+          -1.027153407874072
+        ]
+      ],
+      "area_and_rim": "explicit_trial_not_inferred",
+      "legacy_precipitation_v10": 574.006456285388,
+      "legacy_precipitation_v11": 0.004501216279308058,
+      "legacy_pet_v11": 1419.9940583565767,
+      "planar_at_floor": {
+        "map_xy_z_km": [
+          1133.151392193867,
+          854.9233000822732,
+          -19.27581590427949
+        ],
+        "year": 0,
+        "seed": 23062026,
+        "profile_sha256": "a0edbe1f6e05ee643b4551a1eda433ab4d0415a1b812a5b755ee2397fc63e1c1",
+        "manifestations": [
+          {
+            "id": "proc:a0edbe1f6e05ee64:23062026:macro:35:26:-1",
+            "source_id": "water",
+            "scale": "macro",
+            "center_map_xy_z_km": [
+              1132.4482532255909,
+              850.8647996815444,
+              -7.772634126128821
+            ],
+            "radii_map_xy_z_km": [
+              20.21358879478289,
+              24.28995373273533,
+              98.977165669332
+            ],
+            "weight": 0.9165480691092702,
+            "exchange": {
+              "intensity": 0.7679090526472098,
+              "strength": 1.5996213337622842,
+              "proximity": 0.6514935625076007,
+              "permeability": 0.8039466395658771,
+              "active_modes": [
+                {
+                  "id": "influence",
+                  "nature": "environmental_influence",
+                  "direction": "into_gaia",
+                  "activation": 1.0,
+                  "channels": {}
+                },
+                {
+                  "id": "water_input",
+                  "nature": "matter_transfer",
+                  "direction": "into_gaia",
+                  "activation": 1.0,
+                  "channels": {
+                    "water_source_potential": 0.6143272421177679
+                  }
+                },
+                {
+                  "id": "water_return",
+                  "nature": "matter_transfer",
+                  "direction": "out_of_gaia",
+                  "activation": 0.632881883584684,
+                  "channels": {
+                    "water_sink_potential": 0.2429978638305482
+                  }
+                }
+              ],
+              "flux_solved": false,
+              "status": "trial_capabilities_not_transfer"
+            },
+            "channels": {
+              "water_sink_potential": 0.24299786383054817,
+              "water_source_potential": 0.6143272421177678
+            },
+            "temporal_mode": "persistent",
+            "affiliations": null,
+            "source_connection_status": "unknown"
+          },
+          {
+            "id": "proc:a0edbe1f6e05ee64:23062026:regional:283:213:-1",
+            "source_id": "water",
+            "scale": "regional",
+            "center_map_xy_z_km": [
+              1134.1156532345651,
+              855.394094484805,
+              -30.720803840646237
+            ],
+            "radii_map_xy_z_km": [
+              3.4520972227522453,
+              2.1458577353182227,
+              29.40756080949212
+            ],
+            "weight": 0.5218282322791997,
+            "exchange": {
+              "intensity": 0.8983162678897307,
+              "strength": 2.2420332944034107,
+              "proximity": 0.8957697582657274,
+              "permeability": 0.8571626497770629,
+              "active_modes": [
+                {
+                  "id": "influence",
+                  "nature": "environmental_influence",
+                  "direction": "into_gaia",
+                  "activation": 1.0,
+                  "channels": {}
+                },
+                {
+                  "id": "water_input",
+                  "nature": "matter_transfer",
+                  "direction": "into_gaia",
+                  "activation": 1.0,
+                  "channels": {
+                    "water_source_potential": 0.7186530143117846
+                  }
+                },
+                {
+                  "id": "water_return",
+                  "nature": "matter_transfer",
+                  "direction": "out_of_gaia",
+                  "activation": 1.0,
+                  "channels": {
+                    "water_sink_potential": 0.44915813394486537
+                  }
+                }
+              ],
+              "flux_solved": false,
+              "status": "trial_capabilities_not_transfer"
+            },
+            "channels": {
+              "water_sink_potential": 0.44915813394486537,
+              "water_source_potential": 0.7186530143117846
+            },
+            "temporal_mode": "persistent",
+            "affiliations": null,
+            "source_connection_status": "unknown"
+          }
+        ],
+        "channels_trial_dimensionless": {
+          "water_sink_potential": 0.6921559977754135,
+          "water_source_potential": 1.3329802564295523
+        },
+        "candidates_checked": 81,
+        "direct_heaven_active": false,
+        "direct_heaven_scheduling": "not_evaluated",
+        "physical_flux_solved": false,
+        "projection": null,
+        "status": "procedural_prior_not_canon"
+      },
+      "anomaly_ids": [
+        "anomaly:81fa09ad19158adf3d0e:local:36261:27357",
+        "anomaly:81fa09ad19158adf3d0e:regional:4532:3419"
+      ]
+    },
+    "planar_in": {
+      "before": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "gas_or_dense_fluid",
+        "water_level_km": null,
+        "gas_height_km": 19.509805418107526,
+        "rim_pressure_pa": 102444.80708730752,
+        "gas_interface_pressure_pa": 1109738.2038201343,
+        "floor_pressure_pa": 1109738.2038201343,
+        "gas_density_kg_m3": 13.51286238209803,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 100000,
+          "water_kg": 0,
+          "ambient_gas_kg": 0.0,
+          "atmospheric_water_kg": 0.0,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 0.0,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": false
+      },
+      "after": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "liquid_stock_and_gas",
+        "water_level_km": -19.275754471555278,
+        "gas_height_km": 19.509743985383313,
+        "rim_pressure_pa": 102445.65149132613,
+        "gas_interface_pressure_pa": 1109739.048224153,
+        "floor_pressure_pa": 1110357.8559985713,
+        "gas_density_kg_m3": 13.512872733396128,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 100000.0,
+          "water_kg": 61.43272421177679,
+          "ambient_gas_kg": 0.0,
+          "atmospheric_water_kg": 0.0,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 618.8077744182665,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": true
+      },
+      "stock": {
+        "gas_kg": 100000.0,
+        "water_kg": 61.43272421177679,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "status": "finite_ordered_batch_not_dynamic_equilibrium",
+      "planar_transfers": [
+        {
+          "link_id": "proc:a0edbe1f6e05ee64:23062026:macro:35:26:-1",
+          "medium": "water",
+          "direction": "into_gaia",
+          "requested_kg": 500,
+          "external_kg": 1000,
+          "rate_kg_s_per_channel": 1,
+          "mode_id": "water_input",
+          "moved_kg": 61.43272421177679,
+          "external_after_kg": 938.5672757882232
+        }
+      ],
+      "rain_kg": 0.0,
+      "evaporation_kg": 0.0,
+      "spill_kg": 0.0,
+      "gas_displaced_kg": 0.0,
+      "ambient_gas_exchange_kg": -0.0,
+      "mass_balance_kg": {
+        "gas": 0.0,
+        "water": 2.842170943040401e-14
+      }
+    },
+    "planar_out": {
+      "before": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "liquid_stock_and_gas",
+        "water_level_km": -19.275754471555278,
+        "gas_height_km": 19.509743985383313,
+        "rim_pressure_pa": 102445.65149132613,
+        "gas_interface_pressure_pa": 1109739.048224153,
+        "floor_pressure_pa": 1110357.8559985713,
+        "gas_density_kg_m3": 13.512872733396128,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 100000.0,
+          "water_kg": 61.43272421177679,
+          "ambient_gas_kg": 0.0,
+          "atmospheric_water_kg": 0.0,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 618.8077744182665,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": true
+      },
+      "after": {
+        "status": "conditional_hydrostatic_trial",
+        "medium": "liquid_stock_and_gas",
+        "water_level_km": -19.27577877134166,
+        "gas_height_km": 19.509768285169695,
+        "rim_pressure_pa": 102445.31748541324,
+        "gas_interface_pressure_pa": 1109738.71421824,
+        "floor_pressure_pa": 1110112.7518490015,
+        "gas_density_kg_m3": 13.512868638916812,
+        "phase_equilibrium_solved": false,
+        "water_density_assumed_kg_m3": 1000.0,
+        "stock": {
+          "gas_kg": 100000.0,
+          "water_kg": 37.132937828721964,
+          "ambient_gas_kg": 0.0,
+          "atmospheric_water_kg": 0.0,
+          "runoff_kg": 0.0
+        },
+        "water_pressure_increment_pa": 374.0376307615079,
+        "high_pressure_caution": false,
+        "liquid_phase_assumed_not_verified": true
+      },
+      "stock": {
+        "gas_kg": 100000.0,
+        "water_kg": 37.132937828721964,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "status": "finite_ordered_batch_not_dynamic_equilibrium",
+      "planar_transfers": [
+        {
+          "link_id": "proc:a0edbe1f6e05ee64:23062026:macro:35:26:-1",
+          "medium": "water",
+          "direction": "out_of_gaia",
+          "requested_kg": 500,
+          "external_kg": 938.5672757882232,
+          "rate_kg_s_per_channel": 1,
+          "mode_id": "water_return",
+          "moved_kg": 24.29978638305482,
+          "external_after_kg": 962.867062171278
+        }
+      ],
+      "rain_kg": 0.0,
+      "evaporation_kg": 0.0,
+      "spill_kg": 0.0,
+      "gas_displaced_kg": 0.0,
+      "ambient_gas_exchange_kg": -0.0,
+      "mass_balance_kg": {
+        "gas": 0.0,
+        "water": -5.684341886080802e-14
+      }
+    }
+  },
+  "note": "1 m² idealized columns, not physical sizes of basins; 525 Earth days used as illustrative scenario duration, not inferred calendar; 10% PET trial only"
+}

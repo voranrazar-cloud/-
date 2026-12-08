@@ -1,0 +1,117 @@
+{
+  "status": "synthetic_local_example_not_canon",
+  "placements": [
+    {
+      "id": "water_gradient",
+      "source_id": "water",
+      "center_km": [
+        0,
+        0,
+        1
+      ],
+      "radii_km": [
+        10,
+        10,
+        3
+      ],
+      "channels": [],
+      "exchange": {
+        "strength": 1,
+        "proximity": 1,
+        "permeability": 1,
+        "modes": [
+          {
+            "id": "influence",
+            "nature": "environmental_influence",
+            "direction": "into_gaia",
+            "onset": 0,
+            "full_at": 0.2,
+            "channels": []
+          },
+          {
+            "id": "water_input",
+            "nature": "matter_transfer",
+            "direction": "into_gaia",
+            "onset": 0.25,
+            "full_at": 0.5,
+            "channels": [
+              [
+                "water_source_potential",
+                0.8
+              ]
+            ]
+          },
+          {
+            "id": "water_return",
+            "nature": "matter_transfer",
+            "direction": "out_of_gaia",
+            "onset": 0.65,
+            "full_at": 0.85,
+            "channels": [
+              [
+                "water_sink_potential",
+                0.5
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mirror_gradient",
+      "source_id": "mirror",
+      "center_km": [
+        0,
+        0,
+        1
+      ],
+      "radii_km": [
+        10,
+        10,
+        3
+      ],
+      "channels": [],
+      "exchange": {
+        "strength": 1,
+        "proximity": 1,
+        "permeability": 1,
+        "modes": [
+          {
+            "id": "reflection",
+            "nature": "information_exchange",
+            "direction": "bidirectional",
+            "onset": 0,
+            "full_at": 0.15,
+            "channels": [
+              [
+                "mirror_connection_potential",
+                0.6
+              ]
+            ]
+          },
+          {
+            "id": "distortion",
+            "nature": "spatial_influence",
+            "direction": "into_gaia",
+            "onset": 0.35,
+            "full_at": 0.55,
+            "channels": [
+              [
+                "space_distortion_potential",
+                0.6
+              ]
+            ]
+          },
+          {
+            "id": "passage",
+            "nature": "topological_connection",
+            "direction": "bidirectional",
+            "onset": 0.75,
+            "full_at": 0.95,
+            "channels": []
+          }
+        ]
+      }
+    }
+  ]
+}

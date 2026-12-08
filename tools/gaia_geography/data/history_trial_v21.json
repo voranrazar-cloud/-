@@ -1,0 +1,12 @@
+{
+  "status": "synthetic_history_not_canon",
+  "initial_year": 0,
+  "initial": {"gas_kg": 100000},
+  "manifestation_end_year": 100,
+  "events": [
+    {"id":"first_crystallization","year":10,"requested_kg":50000,"energy_j":100000000,"source":"trial_planar_influence"},
+    {"id":"replenishment","year":50,"incoming_gas_kg":50000,"requested_kg":50000,"energy_j":100000000,"source":"explicit_atmospheric_supply"},
+    {"id":"after_manifestation","year":150,"incoming_gas_kg":1000,"requested_kg":1000,"energy_j":2000000,"source":"explicit_atmospheric_supply"}
+  ],
+  "query_years": [0,10,50,100,150,20000]
+}

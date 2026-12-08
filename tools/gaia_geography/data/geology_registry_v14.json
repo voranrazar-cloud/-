@@ -1,0 +1,198 @@
+{
+  "global_grid": {
+    "shape_xy": [
+      2048,
+      1065
+    ],
+    "projection": null,
+    "area_km2_preliminary": 18246000000000,
+    "mean_pixel_area_km2_illustrative": 8365426.936619719,
+    "resolution_note": "Mean only; not local scale."
+  },
+  "levels": [
+    "sphere",
+    "continental",
+    "regional",
+    "local"
+  ],
+  "regions": [
+    {
+      "id": "kaelio",
+      "parent": "gaia",
+      "level": "regional",
+      "global_anchor": "candidate A, exact coordinates unset"
+    },
+    {
+      "id": "trimorye",
+      "parent": "kaelio",
+      "level": "regional",
+      "geometry": "existing author map, not embedded in global raster"
+    }
+  ],
+  "known_water_objects": [
+    {
+      "id": "trimorye.sea1",
+      "level": "regional",
+      "geometry": "existing regional map",
+      "connection": "closed; no surface link to sea2/sea3"
+    },
+    {
+      "id": "trimorye.sea2",
+      "level": "regional",
+      "geometry": "existing regional map",
+      "connection": "ocean and sea3"
+    },
+    {
+      "id": "trimorye.sea3",
+      "level": "regional",
+      "geometry": "existing regional map",
+      "connection": "strait to sea2 plus rivers"
+    }
+  ],
+  "rule": "Preserve authoritative geometry; resolve subgrid water and detailed drainage on child maps, not by painting global cells. Cross-scale flow links require georeferencing; none invented.",
+  "generation_policy": {
+    "author_regions": "partial, preserve exact supplied geometry and constraints",
+    "unassigned_regions": "generate at child resolution from parent fields and local inputs",
+    "population": "not assigned by climate alone",
+    "subgrid_water": "unknown until child resolution; never assume absent"
+  },
+  "planar_influences": [
+    {
+      "id": "trimorye.green_influence",
+      "scope": "regional",
+      "anchor": null,
+      "status": "author concept; not rasterised",
+      "known_effect": "enhanced vegetation and population/productivity; no numeric coefficients assigned"
+    }
+  ],
+  "known_anomalies": [
+    {
+      "id": "gaia.seal",
+      "scope": "global",
+      "mask": "seal_mask.png",
+      "status": "existing physical anomaly; no additional numerical effect",
+      "known_effect": "anti-gravity mountains and floating islands, central island 10g, five 100g cells"
+    }
+  ],
+  "unassigned_planar_channels": [
+    "ether_density",
+    "material_properties",
+    "life_support",
+    "ontological_conditions",
+    "atmosphere",
+    "gravity_vector",
+    "water_exchange",
+    "heat_exchange"
+  ],
+  "numeric_planar_layers_active": [],
+  "geology_v13": {
+    "status": "procedural scenario, noncanonical",
+    "seed": 13062026,
+    "scales_pixels": [
+      13,
+      34,
+      89
+    ],
+    "ordinary_lithology_families": {
+      "0": "unknown",
+      "1": "crystalline/felsic candidate",
+      "2": "mafic igneous candidate",
+      "3": "sedimentary candidate",
+      "4": "metamorphic candidate"
+    },
+    "unresolved_archipelagos": "not assigned rock family",
+    "known_deposits": [],
+    "resource_policy": "host and terrain clues only; no ore abundance, grade or confirmed presence; child geology and history required",
+    "missing": [
+      "tectonic history",
+      "stratigraphy",
+      "material composition and strength",
+      "groundwater",
+      "salinity",
+      "atmosphere pressure and composition",
+      "ether field",
+      "planar material effects",
+      "species-specific requirements"
+    ]
+  },
+  "ecology_v13": {
+    "status": "generic requirement evaluator implemented; no actual species assigned",
+    "water": "not universal; unknown availability on land, mapped water is not guaranteed usable water",
+    "numeric_requirements": "explicit inclusive min/max per field; 0 fail, 1 passes specified criteria, 2 unknown; fail dominates unknown",
+    "example_fields": [
+      "gravity_g",
+      "cold_season_temperature_c",
+      "warm_season_temperature_c",
+      "usable_water",
+      "material_availability",
+      "ether_density",
+      "ambient_pressure",
+      "planar_support"
+    ],
+    "occupancy": "not inferred from eligibility",
+    "generation": "child regions use inherited parent scenario plus canonical constraints and local geology; mechanism not yet implemented"
+  },
+  "geodiversity_v14": {
+    "status": "procedural scenario; no confirmed deposits or new canonical anomalies",
+    "lithotypes": {
+      "0": "unknown",
+      "1": "granite",
+      "2": "granodiorite",
+      "3": "rhyolite",
+      "4": "felsic tuff",
+      "5": "pegmatitic province",
+      "6": "basalt",
+      "7": "gabbro",
+      "8": "andesite",
+      "9": "ultramafic rocks",
+      "10": "mafic volcanic breccia",
+      "11": "sandstone",
+      "12": "shale",
+      "13": "carbonate rocks",
+      "14": "evaporitic rocks",
+      "15": "conglomerate",
+      "16": "gneiss",
+      "17": "schist",
+      "18": "quartzite",
+      "19": "marble",
+      "20": "amphibolite"
+    },
+    "parent_mapping": "1+(id-1)//5; ordinary parent family unchanged; non-felsic igneous family includes intermediate and ultramafic candidates",
+    "secondary": "alternative candidate within parent family, not measured mixture",
+    "scales_pixels": [
+      2,
+      5,
+      13,
+      34
+    ],
+    "marine_substrate_types": {
+      "0": "unknown",
+      "1": "mixed clastic sediment",
+      "2": "carbonate-rich sediment",
+      "3": "fine pelagic sediment",
+      "4": "volcanic substrate",
+      "5": "exposed crystalline substrate",
+      "6": "unconsolidated sediment, unspecified composition"
+    },
+    "process_bits": {
+      "1": "magmatic activity potential",
+      "2": "deformation/recrystallization potential",
+      "4": "sediment accumulation evidence",
+      "8": "evaporative concentration candidate",
+      "16": "weathering potential",
+      "32": "marine sediment accumulation scenario",
+      "64": "hydrothermal potential scenario",
+      "128": "high pressure water regime evidence"
+    },
+    "trial_profiles": {
+      "0": "none selected",
+      "1": "effective weight alteration",
+      "2": "structural reinforcement",
+      "3": "ether binding or exchange",
+      "4": "phase/property transformation"
+    },
+    "trial_policy": "top 1% of eligible cell scores, hypothetical exploration mask only, not a probability or confirmed phenomenon. Effects disabled until author or future validated generation defines material, source, energy, duration, and context. Seal untouched.",
+    "active_material_effects": [],
+    "mass_ledger": "explicit imports and exports, output + residue + export = feed + import; unknown inputs remain unknown; no energy calculation yet"
+  }
+}

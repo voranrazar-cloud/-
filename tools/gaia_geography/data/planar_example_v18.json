@@ -1,0 +1,10 @@
+{
+  "status": "local_synthetic_test_not_canon",
+  "placements": [
+    {"id":"shadow_example","source_id":"shadow","center_km":[0,0,1],"radii_km":[8,8,3],"channels":[["shadow_connection_potential",0.8]]},
+    {"id":"mirror_example","source_id":"mirror","center_km":[0,0,1],"radii_km":[5,5,2],"channels":[["mirror_connection_potential",0.6],["space_distortion_potential",0.4]]},
+    {"id":"dream_example","source_id":"dream","center_km":[0,0,1],"radii_km":[3,3,2],"channels":[["dream_connection_potential",0.7]],"period":{"period_years":2,"active_years":0.5}},
+    {"id":"fire_example","source_id":"violet_fire","center_km":[0,0,1],"radii_km":[5,5,2],"channels":[["combustion_potential",0.9]]},
+    {"id":"electromagnetic_event","source_id":"electromagnetic_heaven","center_km":[0,0,1],"radii_km":[13,13,5],"channels":[["electromagnetic_potential",1.0]],"start_year":1200,"end_year":1200.1}
+  ]
+}

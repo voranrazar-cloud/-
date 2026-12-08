@@ -1,0 +1,84 @@
+{
+  "status": "experimental_not_canon; all retention rules unknown by default; energy coefficient explicit trial",
+  "profiles": [
+    {
+      "id": "air_crystal",
+      "feed": "dry_gas",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "hot_fluid_precipitate",
+      "feed": "dry_gas",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "ether_binding_rock",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "gravity_coupled_mineral",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "reinforced_lattice",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "vital_mineral",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "necrotic_mineral",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "thermal_exchange_mineral",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    },
+    {
+      "id": "reactive_sediment",
+      "feed": "host_rock",
+      "energy_j_per_kg": 2000,
+      "stability": "unknown"
+    }
+  ],
+  "family_materials": {
+    "air_crystal": [
+      "air_crystal"
+    ],
+    "mineral_reaction": [
+      "reinforced_lattice",
+      "hot_fluid_precipitate",
+      "ether_binding_rock",
+      "gravity_coupled_mineral",
+      "reactive_sediment"
+    ],
+    "gravity_distortion": [
+      "gravity_coupled_mineral"
+    ],
+    "vital_environment": [
+      "vital_mineral"
+    ],
+    "necrotic_environment": [
+      "necrotic_mineral"
+    ],
+    "thermal_environment": [
+      "thermal_exchange_mineral",
+      "hot_fluid_precipitate"
+    ]
+  }
+}

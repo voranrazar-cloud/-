@@ -1,0 +1,399 @@
+{
+  "status": "synthetic_test_not_canon",
+  "timeline": [
+    {
+      "year": 0.0,
+      "planar": {
+        "manifestations": [
+          {
+            "id": "green_influence",
+            "source_id": "trial_green_like",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_heaven"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "life_support": 1.0,
+              "ether_binding": 0.6,
+              "water_source_potential": 0.3
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "mineral_influence",
+            "source_id": "trial_mineral",
+            "source_kind": "plane",
+            "affiliations": [],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "crystallization": 0.8,
+              "structural_reinforcement": 0.9
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "necros_pulse",
+            "source_id": "trial_necros",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_other_origin"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "necros": 0.8,
+              "gas_sink_potential": 0.2
+            },
+            "temporal_mode": "periodic"
+          }
+        ],
+        "direct_heaven_active": false,
+        "affiliation_implies_effect": false,
+        "status": "local_manifestation_scenario"
+      },
+      "channels": {
+        "life_support": 1.0,
+        "ether_binding": 0.6,
+        "water_source_potential": 0.3,
+        "crystallization": 0.8,
+        "structural_reinforcement": 0.9,
+        "necros": 0.8,
+        "gas_sink_potential": 0.2
+      }
+    },
+    {
+      "year": 5.0,
+      "planar": {
+        "manifestations": [
+          {
+            "id": "green_influence",
+            "source_id": "trial_green_like",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_heaven"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "life_support": 1.0,
+              "ether_binding": 0.6,
+              "water_source_potential": 0.3
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "mineral_influence",
+            "source_id": "trial_mineral",
+            "source_kind": "plane",
+            "affiliations": [],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "crystallization": 0.8,
+              "structural_reinforcement": 0.9
+            },
+            "temporal_mode": "persistent"
+          }
+        ],
+        "direct_heaven_active": false,
+        "affiliation_implies_effect": false,
+        "status": "local_manifestation_scenario"
+      },
+      "channels": {
+        "life_support": 1.0,
+        "ether_binding": 0.6,
+        "water_source_potential": 0.3,
+        "crystallization": 0.8,
+        "structural_reinforcement": 0.9
+      }
+    },
+    {
+      "year": 1199.0,
+      "planar": {
+        "manifestations": [
+          {
+            "id": "green_influence",
+            "source_id": "trial_green_like",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_heaven"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "life_support": 1.0,
+              "ether_binding": 0.6,
+              "water_source_potential": 0.3
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "mineral_influence",
+            "source_id": "trial_mineral",
+            "source_kind": "plane",
+            "affiliations": [],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "crystallization": 0.8,
+              "structural_reinforcement": 0.9
+            },
+            "temporal_mode": "persistent"
+          }
+        ],
+        "direct_heaven_active": false,
+        "affiliation_implies_effect": false,
+        "status": "local_manifestation_scenario"
+      },
+      "channels": {
+        "life_support": 1.0,
+        "ether_binding": 0.6,
+        "water_source_potential": 0.3,
+        "crystallization": 0.8,
+        "structural_reinforcement": 0.9
+      }
+    },
+    {
+      "year": 1200.0,
+      "planar": {
+        "manifestations": [
+          {
+            "id": "green_influence",
+            "source_id": "trial_green_like",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_heaven"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "life_support": 1.0,
+              "ether_binding": 0.6,
+              "water_source_potential": 0.3
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "mineral_influence",
+            "source_id": "trial_mineral",
+            "source_kind": "plane",
+            "affiliations": [],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "crystallization": 0.8,
+              "structural_reinforcement": 0.9
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "necros_pulse",
+            "source_id": "trial_necros",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_other_origin"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "necros": 0.8,
+              "gas_sink_potential": 0.2
+            },
+            "temporal_mode": "periodic"
+          },
+          {
+            "id": "heaven_event",
+            "source_id": "trial_heaven",
+            "source_kind": "heaven",
+            "affiliations": null,
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "thermal_exchange": 0.9,
+              "light_potential": 1.0,
+              "time_distortion_potential": 0.4
+            },
+            "temporal_mode": "bounded"
+          }
+        ],
+        "direct_heaven_active": true,
+        "affiliation_implies_effect": false,
+        "status": "local_manifestation_scenario"
+      },
+      "channels": {
+        "life_support": 1.0,
+        "ether_binding": 0.6,
+        "water_source_potential": 0.3,
+        "crystallization": 0.8,
+        "structural_reinforcement": 0.9,
+        "necros": 0.8,
+        "gas_sink_potential": 0.2,
+        "thermal_exchange": 0.9,
+        "light_potential": 1.0,
+        "time_distortion_potential": 0.4
+      }
+    },
+    {
+      "year": 1200.2,
+      "planar": {
+        "manifestations": [
+          {
+            "id": "green_influence",
+            "source_id": "trial_green_like",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_heaven"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "life_support": 1.0,
+              "ether_binding": 0.6,
+              "water_source_potential": 0.3
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "mineral_influence",
+            "source_id": "trial_mineral",
+            "source_kind": "plane",
+            "affiliations": [],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "crystallization": 0.8,
+              "structural_reinforcement": 0.9
+            },
+            "temporal_mode": "persistent"
+          },
+          {
+            "id": "necros_pulse",
+            "source_id": "trial_necros",
+            "source_kind": "plane",
+            "affiliations": [
+              "trial_other_origin"
+            ],
+            "source_status": "trial",
+            "weight": 1.0,
+            "channels": {
+              "necros": 0.8,
+              "gas_sink_potential": 0.2
+            },
+            "temporal_mode": "periodic"
+          }
+        ],
+        "direct_heaven_active": false,
+        "affiliation_implies_effect": false,
+        "status": "local_manifestation_scenario"
+      },
+      "channels": {
+        "life_support": 1.0,
+        "ether_binding": 0.6,
+        "water_source_potential": 0.3,
+        "crystallization": 0.8,
+        "structural_reinforcement": 0.9,
+        "necros": 0.8,
+        "gas_sink_potential": 0.2
+      }
+    }
+  ],
+  "unaffiliated_or_unknown_at_other_location": {
+    "manifestations": [
+      {
+        "id": "unknown_influence",
+        "source_id": "trial_unknown",
+        "source_kind": "plane",
+        "affiliations": null,
+        "source_status": "trial",
+        "weight": 1.0,
+        "channels": {
+          "space_distortion_potential": 0.3,
+          "chemical_activity": 0.6
+        },
+        "temporal_mode": "persistent"
+      }
+    ],
+    "direct_heaven_active": false,
+    "affiliation_implies_effect": false,
+    "status": "local_manifestation_scenario"
+  },
+  "basin_environment": {
+    "active": [
+      {
+        "id": "crystal_trial",
+        "source": "procedural_trial",
+        "weight": 1.0
+      },
+      {
+        "id": "hot_trial",
+        "source": "procedural_trial",
+        "weight": 1.0
+      },
+      {
+        "id": "plane_crystal",
+        "source": "trial_crystallization_plane",
+        "weight": 1.0
+      }
+    ],
+    "channels_trial_dimensionless": {
+      "crystallization": 1.7,
+      "ether_binding": 0.6,
+      "phase_conversion": 1.0,
+      "chemical_activity": 0.6
+    },
+    "material_candidates": [
+      {
+        "id": "air_crystal",
+        "status": "candidate_requirements_met",
+        "matter_created": false
+      },
+      {
+        "id": "hot_fluid_precipitate",
+        "status": "requirements_not_met",
+        "matter_created": false
+      }
+    ],
+    "mass_transfer_solved": false,
+    "status": "local_trial_effects_not_canon",
+    "planar": {
+      "manifestations": [
+        {
+          "id": "plane_crystal",
+          "source_id": "trial_crystallization_plane",
+          "source_kind": "plane",
+          "affiliations": [],
+          "source_status": "trial",
+          "weight": 1.0,
+          "channels": {
+            "crystallization": 0.7
+          },
+          "temporal_mode": "persistent"
+        }
+      ],
+      "direct_heaven_active": false,
+      "affiliation_implies_effect": false,
+      "status": "local_manifestation_scenario"
+    }
+  },
+  "conversion": {
+    "rule": "air_crystal_trial",
+    "condition_status": "candidate_requirements_met",
+    "converted_kg": 20.0,
+    "inventory_kg": {
+      "atmospheric_material": 80.0,
+      "air_crystal": 20.0
+    },
+    "energy_budget_used_j": 40000.0,
+    "energy_budget_remaining_j": 0.0,
+    "mass_balance_kg": 0.0,
+    "energy_conservation_solved": false,
+    "status": "explicit_trial_conversion_not_equilibrium"
+  },
+  "original_inventory_unchanged": {
+    "atmospheric_material": 100.0,
+    "air_crystal": 0.0
+  }
+}

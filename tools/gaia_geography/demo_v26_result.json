@@ -1,0 +1,228 @@
+{
+  "status": "trial_explicit_stocks_not_canon",
+  "solid_context": {
+    "map_xy_z_km": [
+      732.422221431694,
+      106.04618580012834,
+      -12.248219254910797
+    ],
+    "year": 0,
+    "projection": null,
+    "medium_prior": "solid",
+    "land_host_candidate": 11,
+    "marine_host_candidate": null,
+    "selected_solid_host": 11,
+    "host_provenance_bits": 1,
+    "process_prior_bits": 0,
+    "available_mass_kg": null,
+    "ore_grade": null,
+    "assessment": {
+      "active": [
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:regional:182:26:-1",
+          "source": "procedural_trial",
+          "weight": 1.0
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:subcell:2929:424:-2",
+          "source": "procedural_trial",
+          "weight": 1.0
+        }
+      ],
+      "channels_trial_dimensionless": {
+        "mineral_transformation_potential": 1.1024469930819476,
+        "structural_reinforcement": 1.4733412153197643
+      },
+      "material_candidates": [
+        {
+          "id": "ether_binding_rock",
+          "status": "requirements_not_met",
+          "matter_created": false
+        },
+        {
+          "id": "gravity_coupled_mineral",
+          "status": "requirements_not_met",
+          "matter_created": false
+        },
+        {
+          "id": "hot_fluid_precipitate",
+          "status": "requirements_not_met",
+          "matter_created": false
+        },
+        {
+          "id": "reactive_sediment",
+          "status": "requirements_not_met",
+          "matter_created": false
+        },
+        {
+          "id": "reinforced_lattice",
+          "status": "candidate_requirements_met",
+          "matter_created": false
+        }
+      ],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon",
+      "medium": "solid",
+      "pressure_threshold_overrides_pa": {},
+      "mass_created_kg": 0.0
+    },
+    "status": "host_and_process_priors_not_deposits"
+  },
+  "solid_formation": {
+    "status": "candidate_requirements_met",
+    "deposit": {
+      "id": "trial-solid-1",
+      "material": "reinforced_lattice",
+      "feed": "host_rock",
+      "mass_kg": 50.0,
+      "origin": "anomaly:81fa09ad19158adf3d0e:regional:2929:424",
+      "location": "formation_site",
+      "formed_year": 0
+    },
+    "feed_remaining_kg": 50.0,
+    "converted_kg": 50.0,
+    "energy_remaining_j": 0.0,
+    "energy_used_j": 100000.0,
+    "mass_balance_kg": 0.0
+  },
+  "moved": {
+    "id": "trial-solid-1",
+    "material": "reinforced_lattice",
+    "feed": "host_rock",
+    "mass_kg": 50.0,
+    "origin": "anomaly:81fa09ad19158adf3d0e:regional:2929:424",
+    "location": "outside_influence_trial",
+    "formed_year": 0
+  },
+  "unknown_stability": "unknown",
+  "persistent_trial": "retained_by_trial_rule",
+  "conditional_trial": {
+    "status": "reversal_allowed",
+    "deposit": {
+      "id": "trial-solid-1",
+      "material": "reinforced_lattice",
+      "feed": "host_rock",
+      "mass_kg": 38.0,
+      "origin": "anomaly:81fa09ad19158adf3d0e:regional:2929:424",
+      "location": "outside_influence_trial",
+      "formed_year": 0
+    },
+    "released_material": "host_rock",
+    "released_kg": 12.0,
+    "energy_used_j": 12000.0,
+    "energy_remaining_j": 0.0,
+    "mass_balance_kg": 0.0
+  },
+  "gas_context_note": "column explicitly supplied at generated planar sample; no claim about local terrain/water or physical area; deposit extracted outside column",
+  "gas_geometry": {
+    "floor_km": -5.401267197384079,
+    "rim_km": 14.59873280261592,
+    "area_m2": 1,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -3.0
+    ],
+    "temperature_k": 288.15,
+    "outside_pressure_pa": 100000.0,
+    "liquid_density": 1000.0
+  },
+  "gas_formation": {
+    "status": "candidate_requirements_met",
+    "deposit": {
+      "id": "trial-gas-1",
+      "material": "air_crystal",
+      "feed": "dry_gas",
+      "mass_kg": 840659.1543572176,
+      "origin": "anomaly:81fa09ad19158adf3d0e:local:44371:14772",
+      "location": "external_test_column",
+      "formed_year": 0
+    },
+    "feed_remaining_kg": 159340.8456427824,
+    "converted_kg": 840659.1543572176,
+    "energy_remaining_j": 998318681691.2855,
+    "energy_used_j": 1681318308.714435,
+    "mass_balance_kg": 0.0,
+    "stock": {
+      "gas_kg": 159340.8456427824,
+      "water_kg": 0,
+      "ambient_gas_kg": 0.0,
+      "atmospheric_water_kg": 0.0,
+      "runoff_kg": 0.0
+    },
+    "before": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "gas_or_dense_fluid",
+      "water_level_km": null,
+      "gas_height_km": 20.0,
+      "rim_pressure_pa": 22515.14496427199,
+      "gas_interface_pressure_pa": 29442465.14496427,
+      "floor_pressure_pa": 29442465.14496427,
+      "gas_density_kg_m3": 339.4709858858684,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 1000000.0,
+        "water_kg": 0,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 0.0,
+      "high_pressure_caution": false,
+      "liquid_phase_assumed_not_verified": false
+    },
+    "after": {
+      "status": "conditional_hydrostatic_trial",
+      "medium": "gas_or_dense_fluid",
+      "water_level_km": null,
+      "gas_height_km": 20.0,
+      "rim_pressure_pa": 3712.850739645594,
+      "gas_interface_pressure_pa": 4691512.5625080215,
+      "floor_pressure_pa": 4691512.5625080215,
+      "gas_density_kg_m3": 58.12682193611704,
+      "phase_equilibrium_solved": false,
+      "water_density_assumed_kg_m3": 1000.0,
+      "stock": {
+        "gas_kg": 159340.8456427824,
+        "water_kg": 0,
+        "ambient_gas_kg": 0.0,
+        "atmospheric_water_kg": 0.0,
+        "runoff_kg": 0.0
+      },
+      "water_pressure_increment_pa": 0.0,
+      "high_pressure_caution": false,
+      "liquid_phase_assumed_not_verified": false
+    },
+    "pressure_threshold_pa": 4691512.562508021,
+    "pressure_capacity_kg": 840659.1543572176,
+    "assessment": {
+      "active": [
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:macro:43:14:-1",
+          "source": "procedural_trial",
+          "weight": 1.0
+        }
+      ],
+      "channels_trial_dimensionless": {
+        "crystallization": 0.7190125114846396,
+        "structural_reinforcement": 1.1504200183754236
+      },
+      "material_candidates": [
+        {
+          "id": "air_crystal",
+          "status": "candidate_requirements_met",
+          "matter_created": false
+        }
+      ],
+      "mass_transfer_solved": false,
+      "status": "local_trial_effects_not_canon",
+      "medium": "gas",
+      "pressure_threshold_overrides_pa": {
+        "air_crystal": 4691512.562508021
+      },
+      "mass_created_kg": 0.0
+    },
+    "deposit_storage": "outside_column_trial"
+  }
+}

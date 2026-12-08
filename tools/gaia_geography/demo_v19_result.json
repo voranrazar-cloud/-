@@ -1,0 +1,350 @@
+{
+  "samples": [
+    {
+      "channels": {
+        "mirror_connection_potential": 0.0031598104607644386
+      },
+      "connections": [
+        {
+          "active_modes": [
+            {
+              "activation": 0.08597927974999989,
+              "channels": {},
+              "direction": "into_gaia",
+              "id": "influence",
+              "nature": "environmental_influence"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.03609999999999998,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "water",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        },
+        {
+          "active_modes": [
+            {
+              "activation": 0.14588229274074058,
+              "channels": {
+                "mirror_connection_potential": 0.003159810460764439
+              },
+              "direction": "bidirectional",
+              "id": "reflection",
+              "nature": "information_exchange"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.03609999999999998,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "mirror",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        }
+      ],
+      "mass_transfer_solved": false,
+      "x_km": 9
+    },
+    {
+      "channels": {
+        "mirror_connection_potential": 0.15606,
+        "water_source_potential": 0.0009914182742937596
+      },
+      "connections": [
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {},
+              "direction": "into_gaia",
+              "id": "influence",
+              "nature": "environmental_influence"
+            },
+            {
+              "activation": 0.0047646014719999975,
+              "channels": {
+                "water_source_potential": 0.0009914182742937596
+              },
+              "direction": "into_gaia",
+              "id": "water_input",
+              "nature": "matter_transfer"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.2601,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "water",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        },
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {
+                "mirror_connection_potential": 0.15606
+              },
+              "direction": "bidirectional",
+              "id": "reflection",
+              "nature": "information_exchange"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.2601,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "mirror",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        }
+      ],
+      "mass_transfer_solved": false,
+      "x_km": 7
+    },
+    {
+      "channels": {
+        "mirror_connection_potential": 0.33749999999999997,
+        "space_distortion_potential": 0.33749999999999997,
+        "water_source_potential": 0.45
+      },
+      "connections": [
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {},
+              "direction": "into_gaia",
+              "id": "influence",
+              "nature": "environmental_influence"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "water_source_potential": 0.45
+              },
+              "direction": "into_gaia",
+              "id": "water_input",
+              "nature": "matter_transfer"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.5625,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "water",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        },
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {
+                "mirror_connection_potential": 0.33749999999999997
+              },
+              "direction": "bidirectional",
+              "id": "reflection",
+              "nature": "information_exchange"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "space_distortion_potential": 0.33749999999999997
+              },
+              "direction": "into_gaia",
+              "id": "distortion",
+              "nature": "spatial_influence"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.5625,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "mirror",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        }
+      ],
+      "mass_transfer_solved": false,
+      "x_km": 5
+    },
+    {
+      "channels": {
+        "mirror_connection_potential": 0.49686,
+        "space_distortion_potential": 0.49686,
+        "water_sink_potential": 0.4002435502622376,
+        "water_source_potential": 0.6624800000000001
+      },
+      "connections": [
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {},
+              "direction": "into_gaia",
+              "id": "influence",
+              "nature": "environmental_influence"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "water_source_potential": 0.6624800000000001
+              },
+              "direction": "into_gaia",
+              "id": "water_input",
+              "nature": "matter_transfer"
+            },
+            {
+              "activation": 0.9666551147500002,
+              "channels": {
+                "water_sink_potential": 0.4002435502622376
+              },
+              "direction": "out_of_gaia",
+              "id": "water_return",
+              "nature": "matter_transfer"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.8281000000000001,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "water",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        },
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {
+                "mirror_connection_potential": 0.49686
+              },
+              "direction": "bidirectional",
+              "id": "reflection",
+              "nature": "information_exchange"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "space_distortion_potential": 0.49686
+              },
+              "direction": "into_gaia",
+              "id": "distortion",
+              "nature": "spatial_influence"
+            },
+            {
+              "activation": 0.33837586475000064,
+              "channels": {},
+              "direction": "bidirectional",
+              "id": "passage",
+              "nature": "topological_connection"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 0.8281000000000001,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "mirror",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        }
+      ],
+      "mass_transfer_solved": false,
+      "x_km": 3
+    },
+    {
+      "channels": {
+        "mirror_connection_potential": 0.6,
+        "space_distortion_potential": 0.6,
+        "water_sink_potential": 0.5,
+        "water_source_potential": 0.8
+      },
+      "connections": [
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {},
+              "direction": "into_gaia",
+              "id": "influence",
+              "nature": "environmental_influence"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "water_source_potential": 0.8
+              },
+              "direction": "into_gaia",
+              "id": "water_input",
+              "nature": "matter_transfer"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "water_sink_potential": 0.5
+              },
+              "direction": "out_of_gaia",
+              "id": "water_return",
+              "nature": "matter_transfer"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 1.0,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "water",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        },
+        {
+          "active_modes": [
+            {
+              "activation": 1.0,
+              "channels": {
+                "mirror_connection_potential": 0.6
+              },
+              "direction": "bidirectional",
+              "id": "reflection",
+              "nature": "information_exchange"
+            },
+            {
+              "activation": 1.0,
+              "channels": {
+                "space_distortion_potential": 0.6
+              },
+              "direction": "into_gaia",
+              "id": "distortion",
+              "nature": "spatial_influence"
+            },
+            {
+              "activation": 1.0,
+              "channels": {},
+              "direction": "bidirectional",
+              "id": "passage",
+              "nature": "topological_connection"
+            }
+          ],
+          "flux_solved": false,
+          "intensity": 1.0,
+          "permeability": 1,
+          "proximity": 1,
+          "source_id": "mirror",
+          "status": "trial_capabilities_not_transfer",
+          "strength": 1
+        }
+      ],
+      "mass_transfer_solved": false,
+      "x_km": 0
+    },
+    {
+      "channels": {},
+      "connections": [],
+      "mass_transfer_solved": false,
+      "x_km": 10
+    }
+  ],
+  "status": "synthetic_local_example_not_canon"
+}

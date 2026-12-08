@@ -1,0 +1,2653 @@
+{
+  "finite_resource_trials": {
+    "actual_formed_deposit": {
+      "id": "trial-solid-1",
+      "material": "reinforced_lattice",
+      "feed": "host_rock",
+      "mass_kg": 50.0,
+      "origin": "anomaly:81fa09ad19158adf3d0e:regional:2929:424",
+      "location": "formation_site",
+      "formed_year": 0
+    },
+    "deposit_budget": {
+      "resource": "accessible_mineral_rate",
+      "unit": "kg/s",
+      "available": 0.0025,
+      "source": "v26 deposit:trial-solid-1; finite reserve over 10000 s"
+    },
+    "gas_budget": {
+      "resource": "accessible_gas_rate",
+      "unit": "kg/s",
+      "available": 0.01,
+      "source": "v25 explicit gas stock; finite reserve over 100000 s"
+    }
+  },
+  "status": "trial_profiles_not_species_or_population",
+  "basin_geometry": {
+    "floor_km": -12.972913323242562,
+    "rim_km": 0.12194770491047506,
+    "area_m2": 1,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -3.880128986244815
+    ],
+    "temperature_k": 288.15,
+    "outside_pressure_pa": 100000.0,
+    "liquid_density": 1000.0
+  },
+  "basin_scenarios": {
+    "unknown": {
+      "facts": {
+        "gravity_g": {
+          "value": 3.880128986244815,
+          "source": "explicit column vector"
+        },
+        "medium": {
+          "value": null,
+          "source": "v25 stock geometry, phase not verified"
+        },
+        "temperature_k": {
+          "value": 288.15,
+          "source": "explicit isothermal column scenario"
+        },
+        "pressure_pa": {
+          "value": null,
+          "source": "v25 conditional hydrostatics"
+        },
+        "fluid_phase": {
+          "value": null,
+          "source": "phase equilibrium unresolved"
+        },
+        "water_activity": {
+          "value": null,
+          "source": "water chemical availability unresolved"
+        },
+        "oxygen_partial_pressure_pa": {
+          "value": null,
+          "source": "gas composition unresolved"
+        },
+        "ether_density": {
+          "value": null,
+          "source": "actual ether stock unresolved"
+        },
+        "land_host_candidate": {
+          "value": "3",
+          "source": "v14/v15 geological prior"
+        },
+        "surface_temperature_mean_k_prior": {
+          "value": 290.6326185323118,
+          "source": "v10 climate scenario, not local temperature"
+        },
+        "precipitation_mm_v10_prior": {
+          "value": 1043.879220271111,
+          "source": "v10 climate scenario"
+        },
+        "precipitation_mm_v11_prior": {
+          "value": 28.821658084274723,
+          "source": "v11 climate scenario"
+        },
+        "planar:thermal_exchange": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:combustion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:water_source_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:water_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:gas_source_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:gas_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:airflow_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:mineral_transformation_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:structural_reinforcement": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:cooling_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:phase_conversion": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:electrical_conductivity_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:electromagnetic_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:ionization_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:life_support": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:vital_supply_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:vegetation_support_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:necros": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:life_suppression_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:light_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:light_absorption_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:shadow_connection_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:mirror_connection_potential": {
+          "value": 7.124856209058653e-07,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:space_distortion_potential": {
+          "value": 0.08856640015184844,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:dream_connection_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:memory_interaction_potential": {
+          "value": 0.28612439848085747,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:emotion_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:crystallization": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:material_decay_potential": {
+          "value": 0.10037443742869588,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:soul_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:will_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:ontological_influence_potential": {
+          "value": 8.489233503940693e-05,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:fate_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:explosion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:time_distortion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:heat_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "water_stock_kg": {
+          "value": null,
+          "source": "explicit local column stock; not accessible resource budget"
+        },
+        "gas_stock_kg": {
+          "value": null,
+          "source": "explicit local column stock; not accessible resource budget"
+        },
+        "gas_density_kg_m3": {
+          "value": null,
+          "source": "v25 conditional gas EOS"
+        }
+      },
+      "assessments": {
+        "terrestrial_trial": {
+          "profile": "terrestrial_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 273,
+                "maximum": 315,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0.4,
+                "maximum": 1.5,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 50000,
+                "maximum": 200000,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "oxygen_partial_pressure_pa",
+              "requirement": {
+                "key": "oxygen_partial_pressure_pa",
+                "minimum": 15000,
+                "maximum": 35000,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "gas composition unresolved"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "water_activity",
+              "requirement": {
+                "key": "water_activity",
+                "minimum": 0.8,
+                "maximum": 1,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "water chemical availability unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_water_rate",
+                "unit": "kg/s",
+                "per_individual": 2e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "food_rate",
+                "unit": "kg/s",
+                "per_individual": 1e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "aquatic_trial": {
+          "profile": "aquatic_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "water_stock"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "fluid_phase",
+              "requirement": {
+                "key": "fluid_phase",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "liquid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "phase equilibrium unresolved"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 270,
+                "maximum": 320,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 10000,
+                "maximum": 100000000.0,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "dissolved_oxygen_kg_m3",
+              "requirement": {
+                "key": "dissolved_oxygen_kg_m3",
+                "minimum": 0.001,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "food_rate",
+                "unit": "kg/s",
+                "per_individual": 1e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "dense_atmosphere_trial": {
+          "profile": "dense_atmosphere_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "gas_density_kg_m3",
+              "requirement": {
+                "key": "gas_density_kg_m3",
+                "minimum": 20,
+                "maximum": 1300,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 conditional gas EOS"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 1000000.0,
+                "maximum": 2000000000.0,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 10,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 180,
+                "maximum": 450,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_gas_rate",
+                "unit": "kg/s",
+                "per_individual": 0.002
+              },
+              "budget": {
+                "resource": "accessible_gas_rate",
+                "unit": "kg/s",
+                "available": 0.02,
+                "source": "explicit hypothetical replenishment"
+              },
+              "individual_upper_bound": 10
+            },
+            {
+              "demand": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "per_individual": 100
+              },
+              "budget": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "available": 600,
+                "source": "explicit hypothetical power"
+              },
+              "individual_upper_bound": 6
+            }
+          ],
+          "known_resource_upper_bound": 6,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "mineral_trial": {
+          "profile": "mineral_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "solid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 100,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "planar:structural_reinforcement",
+              "requirement": {
+                "key": "planar:structural_reinforcement",
+                "minimum": 0.1,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": 0.0,
+                "source": "v23 active scenario descriptor; not material or energy flux"
+              },
+              "status": "not_met"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_mineral_rate",
+                "unit": "kg/s",
+                "per_individual": 0.0001
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "per_individual": 50
+              },
+              "budget": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "available": 600,
+                "source": "explicit hypothetical power"
+              },
+              "individual_upper_bound": 12
+            }
+          ],
+          "known_resource_upper_bound": 12,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "ether_trial": {
+          "profile": "ether_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "ether_density",
+              "requirement": {
+                "key": "ether_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "actual ether stock unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "ether_supply_rate",
+                "unit": "trial_ether_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "vital_pseudomatter_trial": {
+          "profile": "vital_pseudomatter_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "vital_energy_density",
+              "requirement": {
+                "key": "vital_energy_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "vital_supply_rate",
+                "unit": "trial_vital_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "necrotic_pseudomatter_trial": {
+          "profile": "necrotic_pseudomatter_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "necros_density",
+              "requirement": {
+                "key": "necros_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "necros_supply_rate",
+                "unit": "trial_necros_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "dream_planar_trial": {
+          "profile": "dream_planar_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "planar:dream_connection_potential",
+              "requirement": {
+                "key": "planar:dream_connection_potential",
+                "minimum": 0.1,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": 0.0,
+                "source": "v23 active scenario descriptor; not material or energy flux"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "dream_access",
+              "requirement": {
+                "key": "dream_access",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "available"
+                ]
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "planar_support_rate",
+                "unit": "trial_support_unit/s",
+                "per_individual": 0.1
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "mixed_trial": {
+          "profile": "mixed_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid",
+                  "solid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 10,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "ether_density",
+              "requirement": {
+                "key": "ether_density",
+                "minimum": 0.2,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "actual ether stock unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_mineral_rate",
+                "unit": "kg/s",
+                "per_individual": 0.0001
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "ether_supply_rate",
+                "unit": "trial_ether_unit/s",
+                "per_individual": 0.1
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        }
+      }
+    },
+    "dry": {
+      "facts": {
+        "gravity_g": {
+          "value": 3.880128986244815,
+          "source": "explicit column vector"
+        },
+        "medium": {
+          "value": "gas_or_dense_fluid",
+          "source": "v25 stock geometry, phase not verified"
+        },
+        "temperature_k": {
+          "value": 288.15,
+          "source": "explicit isothermal column scenario"
+        },
+        "pressure_pa": {
+          "value": 3814123.2124235723,
+          "source": "v25 conditional hydrostatics"
+        },
+        "fluid_phase": {
+          "value": null,
+          "source": "phase equilibrium unresolved"
+        },
+        "water_activity": {
+          "value": null,
+          "source": "water chemical availability unresolved"
+        },
+        "oxygen_partial_pressure_pa": {
+          "value": null,
+          "source": "gas composition unresolved"
+        },
+        "ether_density": {
+          "value": null,
+          "source": "actual ether stock unresolved"
+        },
+        "land_host_candidate": {
+          "value": "3",
+          "source": "v14/v15 geological prior"
+        },
+        "surface_temperature_mean_k_prior": {
+          "value": 290.6326185323118,
+          "source": "v10 climate scenario, not local temperature"
+        },
+        "precipitation_mm_v10_prior": {
+          "value": 1043.879220271111,
+          "source": "v10 climate scenario"
+        },
+        "precipitation_mm_v11_prior": {
+          "value": 28.821658084274723,
+          "source": "v11 climate scenario"
+        },
+        "planar:thermal_exchange": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:combustion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:water_source_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:water_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:gas_source_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:gas_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:airflow_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:mineral_transformation_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:structural_reinforcement": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:cooling_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:phase_conversion": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:electrical_conductivity_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:electromagnetic_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:ionization_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:life_support": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:vital_supply_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:vegetation_support_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:necros": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:life_suppression_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:light_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:light_absorption_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:shadow_connection_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:mirror_connection_potential": {
+          "value": 7.124856209058653e-07,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:space_distortion_potential": {
+          "value": 0.08856640015184844,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:dream_connection_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:memory_interaction_potential": {
+          "value": 0.28612439848085747,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:emotion_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:crystallization": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:material_decay_potential": {
+          "value": 0.10037443742869588,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:soul_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:will_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:ontological_influence_potential": {
+          "value": 8.489233503940693e-05,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:fate_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:explosion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:time_distortion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:heat_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "water_stock_kg": {
+          "value": 0,
+          "source": "explicit local column stock; not accessible resource budget"
+        },
+        "gas_stock_kg": {
+          "value": 100000,
+          "source": "explicit local column stock; not accessible resource budget"
+        },
+        "gas_density_kg_m3": {
+          "value": 47.094386066311806,
+          "source": "v25 conditional gas EOS"
+        }
+      },
+      "assessments": {
+        "terrestrial_trial": {
+          "profile": "terrestrial_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid"
+                ]
+              },
+              "fact": {
+                "value": "gas_or_dense_fluid",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "met"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 273,
+                "maximum": 315,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0.4,
+                "maximum": 1.5,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 50000,
+                "maximum": 200000,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3814123.2124235723,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "oxygen_partial_pressure_pa",
+              "requirement": {
+                "key": "oxygen_partial_pressure_pa",
+                "minimum": 15000,
+                "maximum": 35000,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "gas composition unresolved"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "water_activity",
+              "requirement": {
+                "key": "water_activity",
+                "minimum": 0.8,
+                "maximum": 1,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "water chemical availability unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_water_rate",
+                "unit": "kg/s",
+                "per_individual": 2e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "food_rate",
+                "unit": "kg/s",
+                "per_individual": 1e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "aquatic_trial": {
+          "profile": "aquatic_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "water_stock"
+                ]
+              },
+              "fact": {
+                "value": "gas_or_dense_fluid",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "fluid_phase",
+              "requirement": {
+                "key": "fluid_phase",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "liquid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "phase equilibrium unresolved"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 270,
+                "maximum": 320,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 10000,
+                "maximum": 100000000.0,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3814123.2124235723,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "met"
+            },
+            {
+              "key": "dissolved_oxygen_kg_m3",
+              "requirement": {
+                "key": "dissolved_oxygen_kg_m3",
+                "minimum": 0.001,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "food_rate",
+                "unit": "kg/s",
+                "per_individual": 1e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "dense_atmosphere_trial": {
+          "profile": "dense_atmosphere_trial",
+          "suitability": "met_in_scenario",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid"
+                ]
+              },
+              "fact": {
+                "value": "gas_or_dense_fluid",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gas_density_kg_m3",
+              "requirement": {
+                "key": "gas_density_kg_m3",
+                "minimum": 20,
+                "maximum": 1300,
+                "allowed": []
+              },
+              "fact": {
+                "value": 47.094386066311806,
+                "source": "v25 conditional gas EOS"
+              },
+              "status": "met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 1000000.0,
+                "maximum": 2000000000.0,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3814123.2124235723,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 10,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 180,
+                "maximum": 450,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_gas_rate",
+                "unit": "kg/s",
+                "per_individual": 0.002
+              },
+              "budget": {
+                "resource": "accessible_gas_rate",
+                "unit": "kg/s",
+                "available": 0.02,
+                "source": "explicit hypothetical replenishment"
+              },
+              "individual_upper_bound": 10
+            },
+            {
+              "demand": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "per_individual": 100
+              },
+              "budget": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "available": 600,
+                "source": "explicit hypothetical power"
+              },
+              "individual_upper_bound": 6
+            }
+          ],
+          "known_resource_upper_bound": 6,
+          "joint_capacity_upper_bound": 6,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "mineral_trial": {
+          "profile": "mineral_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "solid"
+                ]
+              },
+              "fact": {
+                "value": "gas_or_dense_fluid",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 100,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "planar:structural_reinforcement",
+              "requirement": {
+                "key": "planar:structural_reinforcement",
+                "minimum": 0.1,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": 0.0,
+                "source": "v23 active scenario descriptor; not material or energy flux"
+              },
+              "status": "not_met"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_mineral_rate",
+                "unit": "kg/s",
+                "per_individual": 0.0001
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "per_individual": 50
+              },
+              "budget": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "available": 600,
+                "source": "explicit hypothetical power"
+              },
+              "individual_upper_bound": 12
+            }
+          ],
+          "known_resource_upper_bound": 12,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "ether_trial": {
+          "profile": "ether_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "ether_density",
+              "requirement": {
+                "key": "ether_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "actual ether stock unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "ether_supply_rate",
+                "unit": "trial_ether_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "vital_pseudomatter_trial": {
+          "profile": "vital_pseudomatter_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "vital_energy_density",
+              "requirement": {
+                "key": "vital_energy_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "vital_supply_rate",
+                "unit": "trial_vital_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "necrotic_pseudomatter_trial": {
+          "profile": "necrotic_pseudomatter_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "necros_density",
+              "requirement": {
+                "key": "necros_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "necros_supply_rate",
+                "unit": "trial_necros_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "dream_planar_trial": {
+          "profile": "dream_planar_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "planar:dream_connection_potential",
+              "requirement": {
+                "key": "planar:dream_connection_potential",
+                "minimum": 0.1,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": 0.0,
+                "source": "v23 active scenario descriptor; not material or energy flux"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "dream_access",
+              "requirement": {
+                "key": "dream_access",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "available"
+                ]
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "planar_support_rate",
+                "unit": "trial_support_unit/s",
+                "per_individual": 0.1
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "mixed_trial": {
+          "profile": "mixed_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid",
+                  "solid"
+                ]
+              },
+              "fact": {
+                "value": "gas_or_dense_fluid",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 10,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "ether_density",
+              "requirement": {
+                "key": "ether_density",
+                "minimum": 0.2,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "actual ether stock unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_mineral_rate",
+                "unit": "kg/s",
+                "per_individual": 0.0001
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "ether_supply_rate",
+                "unit": "trial_ether_unit/s",
+                "per_individual": 0.1
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        }
+      }
+    },
+    "wet": {
+      "facts": {
+        "gravity_g": {
+          "value": 3.880128986244815,
+          "source": "explicit column vector"
+        },
+        "medium": {
+          "value": "water_stock",
+          "source": "v25 stock geometry, phase not verified"
+        },
+        "temperature_k": {
+          "value": 288.15,
+          "source": "explicit isothermal column scenario"
+        },
+        "pressure_pa": {
+          "value": 41870476.799081385,
+          "source": "v25 conditional hydrostatics"
+        },
+        "fluid_phase": {
+          "value": null,
+          "source": "phase equilibrium unresolved"
+        },
+        "water_activity": {
+          "value": null,
+          "source": "water chemical availability unresolved"
+        },
+        "oxygen_partial_pressure_pa": {
+          "value": null,
+          "source": "gas composition unresolved"
+        },
+        "ether_density": {
+          "value": null,
+          "source": "actual ether stock unresolved"
+        },
+        "land_host_candidate": {
+          "value": "3",
+          "source": "v14/v15 geological prior"
+        },
+        "surface_temperature_mean_k_prior": {
+          "value": 290.6326185323118,
+          "source": "v10 climate scenario, not local temperature"
+        },
+        "precipitation_mm_v10_prior": {
+          "value": 1043.879220271111,
+          "source": "v10 climate scenario"
+        },
+        "precipitation_mm_v11_prior": {
+          "value": 28.821658084274723,
+          "source": "v11 climate scenario"
+        },
+        "planar:thermal_exchange": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:combustion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:water_source_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:water_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:gas_source_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:gas_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:airflow_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:mineral_transformation_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:structural_reinforcement": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:cooling_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:phase_conversion": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:electrical_conductivity_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:electromagnetic_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:ionization_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:life_support": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:vital_supply_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:vegetation_support_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:necros": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:life_suppression_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:light_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:light_absorption_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:shadow_connection_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:mirror_connection_potential": {
+          "value": 7.124856209058653e-07,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:space_distortion_potential": {
+          "value": 0.08856640015184844,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:dream_connection_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:memory_interaction_potential": {
+          "value": 0.28612439848085747,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:emotion_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:crystallization": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:material_decay_potential": {
+          "value": 0.10037443742869588,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:soul_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:will_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:ontological_influence_potential": {
+          "value": 8.489233503940693e-05,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:fate_interaction_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:explosion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:time_distortion_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "planar:heat_sink_potential": {
+          "value": 0.0,
+          "source": "v23 active scenario descriptor; not material or energy flux"
+        },
+        "water_stock_kg": {
+          "value": 1000000,
+          "source": "explicit local column stock; not accessible resource budget"
+        },
+        "gas_stock_kg": {
+          "value": 100000,
+          "source": "explicit local column stock; not accessible resource budget"
+        },
+        "gas_density_kg_m3": {
+          "value": null,
+          "source": "v25 conditional gas EOS"
+        }
+      },
+      "assessments": {
+        "terrestrial_trial": {
+          "profile": "terrestrial_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid"
+                ]
+              },
+              "fact": {
+                "value": "water_stock",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 273,
+                "maximum": 315,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0.4,
+                "maximum": 1.5,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 50000,
+                "maximum": 200000,
+                "allowed": []
+              },
+              "fact": {
+                "value": 41870476.799081385,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "oxygen_partial_pressure_pa",
+              "requirement": {
+                "key": "oxygen_partial_pressure_pa",
+                "minimum": 15000,
+                "maximum": 35000,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "gas composition unresolved"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "water_activity",
+              "requirement": {
+                "key": "water_activity",
+                "minimum": 0.8,
+                "maximum": 1,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "water chemical availability unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_water_rate",
+                "unit": "kg/s",
+                "per_individual": 2e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "food_rate",
+                "unit": "kg/s",
+                "per_individual": 1e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "aquatic_trial": {
+          "profile": "aquatic_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "water_stock"
+                ]
+              },
+              "fact": {
+                "value": "water_stock",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "met"
+            },
+            {
+              "key": "fluid_phase",
+              "requirement": {
+                "key": "fluid_phase",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "liquid"
+                ]
+              },
+              "fact": {
+                "value": null,
+                "source": "phase equilibrium unresolved"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 270,
+                "maximum": 320,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 10000,
+                "maximum": 100000000.0,
+                "allowed": []
+              },
+              "fact": {
+                "value": 41870476.799081385,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "met"
+            },
+            {
+              "key": "dissolved_oxygen_kg_m3",
+              "requirement": {
+                "key": "dissolved_oxygen_kg_m3",
+                "minimum": 0.001,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "food_rate",
+                "unit": "kg/s",
+                "per_individual": 1e-05
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "dense_atmosphere_trial": {
+          "profile": "dense_atmosphere_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid"
+                ]
+              },
+              "fact": {
+                "value": "water_stock",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "gas_density_kg_m3",
+              "requirement": {
+                "key": "gas_density_kg_m3",
+                "minimum": 20,
+                "maximum": 1300,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "v25 conditional gas EOS"
+              },
+              "status": "unknown"
+            },
+            {
+              "key": "pressure_pa",
+              "requirement": {
+                "key": "pressure_pa",
+                "minimum": 1000000.0,
+                "maximum": 2000000000.0,
+                "allowed": []
+              },
+              "fact": {
+                "value": 41870476.799081385,
+                "source": "v25 conditional hydrostatics"
+              },
+              "status": "met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 10,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "temperature_k",
+              "requirement": {
+                "key": "temperature_k",
+                "minimum": 180,
+                "maximum": 450,
+                "allowed": []
+              },
+              "fact": {
+                "value": 288.15,
+                "source": "explicit isothermal column scenario"
+              },
+              "status": "met"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_gas_rate",
+                "unit": "kg/s",
+                "per_individual": 0.002
+              },
+              "budget": {
+                "resource": "accessible_gas_rate",
+                "unit": "kg/s",
+                "available": 0.02,
+                "source": "explicit hypothetical replenishment"
+              },
+              "individual_upper_bound": 10
+            },
+            {
+              "demand": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "per_individual": 100
+              },
+              "budget": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "available": 600,
+                "source": "explicit hypothetical power"
+              },
+              "individual_upper_bound": 6
+            }
+          ],
+          "known_resource_upper_bound": 6,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "mineral_trial": {
+          "profile": "mineral_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "solid"
+                ]
+              },
+              "fact": {
+                "value": "water_stock",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 100,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "planar:structural_reinforcement",
+              "requirement": {
+                "key": "planar:structural_reinforcement",
+                "minimum": 0.1,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": 0.0,
+                "source": "v23 active scenario descriptor; not material or energy flux"
+              },
+              "status": "not_met"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_mineral_rate",
+                "unit": "kg/s",
+                "per_individual": 0.0001
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "per_individual": 50
+              },
+              "budget": {
+                "resource": "usable_energy_rate",
+                "unit": "J/s",
+                "available": 600,
+                "source": "explicit hypothetical power"
+              },
+              "individual_upper_bound": 12
+            }
+          ],
+          "known_resource_upper_bound": 12,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "ether_trial": {
+          "profile": "ether_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "ether_density",
+              "requirement": {
+                "key": "ether_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "actual ether stock unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "ether_supply_rate",
+                "unit": "trial_ether_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "vital_pseudomatter_trial": {
+          "profile": "vital_pseudomatter_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "vital_energy_density",
+              "requirement": {
+                "key": "vital_energy_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "vital_supply_rate",
+                "unit": "trial_vital_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "necrotic_pseudomatter_trial": {
+          "profile": "necrotic_pseudomatter_trial",
+          "suitability": "unknown",
+          "checks": [
+            {
+              "key": "necros_density",
+              "requirement": {
+                "key": "necros_density",
+                "minimum": 0.5,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "necros_supply_rate",
+                "unit": "trial_necros_unit/s",
+                "per_individual": 0.2
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": null,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "dream_planar_trial": {
+          "profile": "dream_planar_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "planar:dream_connection_potential",
+              "requirement": {
+                "key": "planar:dream_connection_potential",
+                "minimum": 0.1,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": 0.0,
+                "source": "v23 active scenario descriptor; not material or energy flux"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "dream_access",
+              "requirement": {
+                "key": "dream_access",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "available"
+                ]
+              },
+              "fact": null,
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "planar_support_rate",
+                "unit": "trial_support_unit/s",
+                "per_individual": 0.1
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        },
+        "mixed_trial": {
+          "profile": "mixed_trial",
+          "suitability": "not_met",
+          "checks": [
+            {
+              "key": "medium",
+              "requirement": {
+                "key": "medium",
+                "minimum": null,
+                "maximum": null,
+                "allowed": [
+                  "gas_or_dense_fluid",
+                  "solid"
+                ]
+              },
+              "fact": {
+                "value": "water_stock",
+                "source": "v25 stock geometry, phase not verified"
+              },
+              "status": "not_met"
+            },
+            {
+              "key": "gravity_g",
+              "requirement": {
+                "key": "gravity_g",
+                "minimum": 0,
+                "maximum": 10,
+                "allowed": []
+              },
+              "fact": {
+                "value": 3.880128986244815,
+                "source": "explicit column vector"
+              },
+              "status": "met"
+            },
+            {
+              "key": "ether_density",
+              "requirement": {
+                "key": "ether_density",
+                "minimum": 0.2,
+                "maximum": null,
+                "allowed": []
+              },
+              "fact": {
+                "value": null,
+                "source": "actual ether stock unresolved"
+              },
+              "status": "unknown"
+            }
+          ],
+          "resource_limits": [
+            {
+              "demand": {
+                "resource": "accessible_mineral_rate",
+                "unit": "kg/s",
+                "per_individual": 0.0001
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            },
+            {
+              "demand": {
+                "resource": "ether_supply_rate",
+                "unit": "trial_ether_unit/s",
+                "per_individual": 0.1
+              },
+              "budget": null,
+              "individual_upper_bound": null
+            }
+          ],
+          "known_resource_upper_bound": null,
+          "joint_capacity_upper_bound": 0,
+          "population": null,
+          "status": "conditional_profile_assessment_not_population"
+        }
+      }
+    }
+  },
+  "mineral_site": {
+    "map_xy_z_km": [
+      732.422221431694,
+      106.04618580012834,
+      -12.248219254910797
+    ],
+    "assessment": {
+      "profile": "mineral_trial",
+      "suitability": "met_in_scenario",
+      "checks": [
+        {
+          "key": "medium",
+          "requirement": {
+            "key": "medium",
+            "minimum": null,
+            "maximum": null,
+            "allowed": [
+              "solid"
+            ]
+          },
+          "fact": {
+            "value": "solid",
+            "source": "v24 medium prior; archipelagos and fluids unresolved"
+          },
+          "status": "met"
+        },
+        {
+          "key": "gravity_g",
+          "requirement": {
+            "key": "gravity_g",
+            "minimum": 0,
+            "maximum": 100,
+            "allowed": []
+          },
+          "fact": {
+            "value": 1.1150074183840732,
+            "source": "v24 vector scenario"
+          },
+          "status": "met"
+        },
+        {
+          "key": "planar:structural_reinforcement",
+          "requirement": {
+            "key": "planar:structural_reinforcement",
+            "minimum": 0.1,
+            "maximum": null,
+            "allowed": []
+          },
+          "fact": {
+            "value": 1.4733412153197643,
+            "source": "v23 active scenario descriptor; not material or energy flux"
+          },
+          "status": "met"
+        }
+      ],
+      "resource_limits": [
+        {
+          "demand": {
+            "resource": "accessible_mineral_rate",
+            "unit": "kg/s",
+            "per_individual": 0.0001
+          },
+          "budget": {
+            "resource": "accessible_mineral_rate",
+            "unit": "kg/s",
+            "available": 0.002,
+            "source": "explicit hypothetical feed"
+          },
+          "individual_upper_bound": 20
+        },
+        {
+          "demand": {
+            "resource": "usable_energy_rate",
+            "unit": "J/s",
+            "per_individual": 50
+          },
+          "budget": {
+            "resource": "usable_energy_rate",
+            "unit": "J/s",
+            "available": 600,
+            "source": "explicit hypothetical power"
+          },
+          "individual_upper_bound": 12
+        }
+      ],
+      "known_resource_upper_bound": 12,
+      "joint_capacity_upper_bound": 12,
+      "population": null,
+      "status": "conditional_profile_assessment_not_population"
+    }
+  },
+  "shared_budget_trial": {
+    "status": "not_met",
+    "checks": [
+      {
+        "resource": "accessible_gas_rate",
+        "unit": "kg/s",
+        "required": 0.012,
+        "available": 0.02,
+        "status": "met"
+      },
+      {
+        "resource": "accessible_mineral_rate",
+        "unit": "kg/s",
+        "required": 0.00030000000000000003,
+        "available": 0.002,
+        "status": "met"
+      },
+      {
+        "resource": "usable_energy_rate",
+        "unit": "J/s",
+        "required": 750.0,
+        "available": 600,
+        "status": "not_met"
+      }
+    ],
+    "population_created": false
+  },
+  "note": "shared budget check is hypothetical co-location, not assertion the two generated sites share resources; phase, chemistry, ether densities and actual access unresolved"
+}

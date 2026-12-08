@@ -1,0 +1,206 @@
+test_all_gravity_levels (test_v16.TestV16.test_all_gravity_levels) ... ok
+test_anomalous_material (test_v16.TestV16.test_anomalous_material) ... ok
+test_coupled_basin (test_v16.TestV16.test_coupled_basin) ... ok
+test_extreme (test_v16.TestV16.test_extreme) ... ok
+test_generation (test_v16.TestV16.test_generation) ... ok
+test_hydrostatic_derivative (test_v16.TestV16.test_hydrostatic_derivative) ... ok
+test_ideal_limit (test_v16.TestV16.test_ideal_limit) ... ok
+test_overlap (test_v16.TestV16.test_overlap) ... ok
+test_reference (test_v16.TestV16.test_reference) ... ok
+test_reverse (test_v16.TestV16.test_reverse) ... ok
+test_scope (test_v16.TestV16.test_scope) ... ok
+test_affiliated_without_heaven (test_v17.TestV17.test_affiliated_without_heaven) ... ok
+test_budget_and_conditions (test_v17.TestV17.test_budget_and_conditions) ... ok
+test_conversion (test_v17.TestV17.test_conversion) ... ok
+test_independent_and_other_origin (test_v17.TestV17.test_independent_and_other_origin) ... ok
+test_no_affiliation_cascade (test_v17.TestV17.test_no_affiliation_cascade) ... ok
+test_overlap_with_existing (test_v17.TestV17.test_overlap_with_existing) ... ok
+test_periodic (test_v17.TestV17.test_periodic) ... ok
+test_rare_direct (test_v17.TestV17.test_rare_direct) ... ok
+test_registry (test_v17.TestV17.test_registry) ... ok
+test_space_unknown_and_boundary (test_v17.TestV17.test_space_unknown_and_boundary) ... ok
+test_validation (test_v17.TestV17.test_validation) ... ok
+test_add_from_data (test_v18.TestV18.test_add_from_data) ... ok
+test_catalog_not_placement (test_v18.TestV18.test_catalog_not_placement) ... ok
+test_descriptor_only_not_physics (test_v18.TestV18.test_descriptor_only_not_physics) ... ok
+test_distinct_phenomena (test_v18.TestV18.test_distinct_phenomena) ... ok
+test_local_geometry (test_v18.TestV18.test_local_geometry) ... ok
+test_repeatable (test_v18.TestV18.test_repeatable) ... ok
+test_structures_and_heavens (test_v18.TestV18.test_structures_and_heavens) ... ok
+test_subplane_no_inheritance (test_v18.TestV18.test_subplane_no_inheritance) ... ok
+test_temporal_and_overlap (test_v18.TestV18.test_temporal_and_overlap) ... ok
+test_validation (test_v18.TestV18.test_validation) ... ok
+test_determinism (test_v19.TestV19.test_determinism) ... ok
+test_direction_preserved_and_custom_mode (test_v19.TestV19.test_direction_preserved_and_custom_mode) ... ok
+test_independent_links (test_v19.TestV19.test_independent_links) ... ok
+test_intensity_changes_nature (test_v19.TestV19.test_intensity_changes_nature) ... ok
+test_legacy_base_and_profile_base (test_v19.TestV19.test_legacy_base_and_profile_base) ... ok
+test_material_gate (test_v19.TestV19.test_material_gate) ... ok
+test_monotonic_smooth_activation (test_v19.TestV19.test_monotonic_smooth_activation) ... ok
+test_no_physics_fabrication (test_v19.TestV19.test_no_physics_fabrication) ... ok
+test_overlapping_active_channels_sum (test_v19.TestV19.test_overlapping_active_channels_sum) ... ok
+test_period_and_end (test_v19.TestV19.test_period_and_end) ... ok
+test_proximity_permeability (test_v19.TestV19.test_proximity_permeability) ... ok
+test_unknown_channel_and_invalid_profile (test_v19.TestV19.test_unknown_channel_and_invalid_profile) ... ok
+test_weight_applied_once (test_v19.TestV19.test_weight_applied_once) ... ok
+test_absent_planar_no_conversion (test_v20.TestV20.test_absent_planar_no_conversion) ... ok
+test_boundary_and_empty (test_v20.TestV20.test_boundary_and_empty) ... ok
+test_empty_no_creation (test_v20.TestV20.test_empty_no_creation) ... ok
+test_explicit_replenishment (test_v20.TestV20.test_explicit_replenishment) ... ok
+test_mass_and_energy_conservation (test_v20.TestV20.test_mass_and_energy_conservation) ... ok
+test_mass_pressure_and_area (test_v20.TestV20.test_mass_pressure_and_area) ... ok
+test_not_compatible_geometry (test_v20.TestV20.test_not_compatible_geometry) ... ok
+test_pressure_relief_bounded (test_v20.TestV20.test_pressure_relief_bounded) ... ok
+test_reference_mass_round_trip (test_v20.TestV20.test_reference_mass_round_trip) ... ok
+test_repeatable (test_v20.TestV20.test_repeatable) ... ok
+test_scope_and_invalid (test_v20.TestV20.test_scope_and_invalid) ... ok
+test_strong_vs_fixed (test_v20.TestV20.test_strong_vs_fixed) ... ok
+test_after_manifestation (test_v21.TestV21.test_after_manifestation) ... ok
+test_balances (test_v21.TestV21.test_balances) ... ok
+test_initial_and_inclusive (test_v21.TestV21.test_initial_and_inclusive) ... ok
+test_long_interval (test_v21.TestV21.test_long_interval) ... ok
+test_read_only (test_v21.TestV21.test_read_only) ... ok
+test_repeatable (test_v21.TestV21.test_repeatable) ... ok
+test_replenishment (test_v21.TestV21.test_replenishment) ... ok
+test_unresolved_rejected (test_v21.TestV21.test_unresolved_rejected) ... ok
+test_validation (test_v21.TestV21.test_validation) ... ok
+test_all_fields (test_v22.TestGeneration.test_all_fields) ... ok
+test_anchor_values (test_v22.TestGeneration.test_anchor_values) ... ok
+test_bound_and_disable (test_v22.TestGeneration.test_bound_and_disable) ... ok
+test_bounds (test_v22.TestGeneration.test_bounds) ... ok
+test_continuity (test_v22.TestGeneration.test_continuity) ... ok
+test_deep_address (test_v22.TestGeneration.test_deep_address) ... ok
+test_neighbours (test_v22.TestGeneration.test_neighbours) ... ok
+test_nested_vertices (test_v22.TestGeneration.test_nested_vertices) ... ok
+test_provenance (test_v22.TestGeneration.test_provenance) ... ok
+test_seal (test_v22.TestGeneration.test_seal) ... ok
+test_seed (test_v22.TestGeneration.test_seed) ... ok
+test_unresolved (test_v22.TestGeneration.test_unresolved) ... ok
+test_world_entry (test_v22.TestGeneration.test_world_entry) ... ok
+test_base_preserved_even_seal (test_v23.TestBramfatura.test_base_preserved_even_seal) ... ok
+test_bounded_work (test_v23.TestBramfatura.test_bounded_work) ... ok
+test_bounds (test_v23.TestBramfatura.test_bounds) ... ok
+test_candidate_center_and_boundary (test_v23.TestBramfatura.test_candidate_center_and_boundary) ... ok
+test_config_validation_and_disable (test_v23.TestBramfatura.test_config_validation_and_disable) ... ok
+test_continuity_at_lattice_edges (test_v23.TestBramfatura.test_continuity_at_lattice_edges) ... ok
+test_neighbor_and_nested_tiles (test_v23.TestBramfatura.test_neighbor_and_nested_tiles) ... ok
+test_no_direct_heaven_or_inheritance (test_v23.TestBramfatura.test_no_direct_heaven_or_inheritance) ... ok
+test_not_placement_or_flux (test_v23.TestBramfatura.test_not_placement_or_flux) ... ok
+test_seed_and_order (test_v23.TestBramfatura.test_seed_and_order) ... ok
+test_shared_activation_and_exact_sum (test_v23.TestBramfatura.test_shared_activation_and_exact_sum) ... ok
+test_vertical_and_time (test_v23.TestBramfatura.test_vertical_and_time) ... ok
+test_air_crystal_conditions_not_mass (test_v24.TestAnomalyGeneration.test_air_crystal_conditions_not_mass) ... ok
+test_bounded_and_unique (test_v24.TestAnomalyGeneration.test_bounded_and_unique) ... ok
+test_duplicate_link_not_multiplied (test_v24.TestAnomalyGeneration.test_duplicate_link_not_multiplied) ... ok
+test_high_gravity_basin_and_unknown_water (test_v24.TestAnomalyGeneration.test_high_gravity_basin_and_unknown_water) ... ok
+test_invalid_queries_and_profiles (test_v24.TestAnomalyGeneration.test_invalid_queries_and_profiles) ... ok
+test_neighbor_and_child (test_v24.TestAnomalyGeneration.test_neighbor_and_child) ... ok
+test_neighborhood_complete (test_v24.TestAnomalyGeneration.test_neighborhood_complete) ... ok
+test_no_planar_no_features (test_v24.TestAnomalyGeneration.test_no_planar_no_features) ... ok
+test_persistent_geometry_vs_current_field (test_v24.TestAnomalyGeneration.test_persistent_geometry_vs_current_field) ... ok
+test_requires_individual_link (test_v24.TestAnomalyGeneration.test_requires_individual_link) ... ok
+test_seal_not_modified (test_v24.TestAnomalyGeneration.test_seal_not_modified) ... ok
+test_seed_and_order (test_v24.TestAnomalyGeneration.test_seed_and_order) ... ok
+test_vector_and_compact_support (test_v24.TestAnomalyGeneration.test_vector_and_compact_support) ... ok
+test_actual_generated_water_link (test_v25.TestHydrometeor.test_actual_generated_water_link) ... ok
+test_climate_explicit_and_unknown (test_v25.TestHydrometeor.test_climate_explicit_and_unknown) ... ok
+test_extreme_g_not_excluded (test_v25.TestHydrometeor.test_extreme_g_not_excluded) ... ok
+test_generated_basin (test_v25.TestHydrometeor.test_generated_basin) ... ok
+test_gravity_unresolved_not_reclassified (test_v25.TestHydrometeor.test_gravity_unresolved_not_reclassified) ... ok
+test_inflow_finite_no_overshoot (test_v25.TestHydrometeor.test_inflow_finite_no_overshoot) ... ok
+test_material_uses_gas_interface_not_floor (test_v25.TestHydrometeor.test_material_uses_gas_interface_not_floor) ... ok
+test_outflow (test_v25.TestHydrometeor.test_outflow) ... ok
+test_planar_gas_and_duplicate_pool (test_v25.TestHydrometeor.test_planar_gas_and_duplicate_pool) ... ok
+test_planar_mode_gate (test_v25.TestHydrometeor.test_planar_mode_gate) ... ok
+test_planar_sink_does_not_consume_dry_air (test_v25.TestHydrometeor.test_planar_sink_does_not_consume_dry_air) ... ok
+test_rain_evap_conservative_and_limited (test_v25.TestHydrometeor.test_rain_evap_conservative_and_limited) ... ok
+test_spill_and_gas_displacement (test_v25.TestHydrometeor.test_spill_and_gas_displacement) ... ok
+test_unknown_not_empty (test_v25.TestHydrometeor.test_unknown_not_empty) ... ok
+test_validations (test_v25.TestHydrometeor.test_validations) ... ok
+test_water_displaces_gas_height (test_v25.TestHydrometeor.test_water_displaces_gas_height) ... ok
+test_weight_identity (test_v25.TestHydrometeor.test_weight_identity) ... ok
+test_conditional_reversal (test_v26.TestResources.test_conditional_reversal) ... ok
+test_formation_finite_energy (test_v26.TestResources.test_formation_finite_energy) ... ok
+test_formation_finite_mass (test_v26.TestResources.test_formation_finite_mass) ... ok
+test_gas_pressure_limited (test_v26.TestResources.test_gas_pressure_limited) ... ok
+test_invalid_profiles (test_v26.TestResources.test_invalid_profiles) ... ok
+test_no_candidate_no_formation (test_v26.TestResources.test_no_candidate_no_formation) ... ok
+test_no_material_before_formation (test_v26.TestResources.test_no_material_before_formation) ... ok
+test_persistent_moved (test_v26.TestResources.test_persistent_moved) ... ok
+test_profiles_cover_existing_materials (test_v26.TestResources.test_profiles_cover_existing_materials) ... ok
+test_rock_context_not_deposit (test_v26.TestResources.test_rock_context_not_deposit) ... ok
+test_unknown_feed (test_v26.TestResources.test_unknown_feed) ... ok
+test_unknown_or_absent_gas (test_v26.TestResources.test_unknown_or_absent_gas) ... ok
+test_unknown_stability_no_loss (test_v26.TestResources.test_unknown_stability_no_loss) ... ok
+test_water_not_gas_pressure (test_v26.TestResources.test_water_not_gas_pressure) ... ok
+test_budget_units_and_duplicates (test_v27.EcologyTests.test_budget_units_and_duplicates) ... ok
+test_budget_zero_dominates_unknown (test_v27.EcologyTests.test_budget_zero_dominates_unknown) ... ok
+test_custom_requirement (test_v27.EcologyTests.test_custom_requirement) ... ok
+test_deposit_location (test_v27.EcologyTests.test_deposit_location) ... ok
+test_dry_profile (test_v27.EcologyTests.test_dry_profile) ... ok
+test_finite_reserve (test_v27.EcologyTests.test_finite_reserve) ... ok
+test_missing_phase_and_chemistry (test_v27.EcologyTests.test_missing_phase_and_chemistry) ... ok
+test_planar_not_actual_energy (test_v27.EcologyTests.test_planar_not_actual_energy) ... ok
+test_profiles (test_v27.EcologyTests.test_profiles) ... ok
+test_seal_not_skipped (test_v27.EcologyTests.test_seal_not_skipped) ... ok
+test_shared_budget (test_v27.EcologyTests.test_shared_budget) ... ok
+test_unknown_is_not_zero (test_v27.EcologyTests.test_unknown_is_not_zero) ... ok
+test_unknown_stock (test_v27.EcologyTests.test_unknown_stock) ... ok
+test_wet_interface_not_floor_pressure (test_v27.EcologyTests.test_wet_interface_not_floor_pressure) ... ok
+test_zero_and_reverse_gravity (test_v27.EcologyTests.test_zero_and_reverse_gravity) ... ok
+test_all_layers (test_v28.AtlasTests.test_all_layers) ... ok
+test_http (test_v28.AtlasTests.test_http) ... 127.0.0.1 - - [07/Dec/2026 23:29:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /api/meta HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /source.webp HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /api/point?x=100&y=100&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /api/sample?id=planar_count&x=0&y=0&X=1&Y=1&n=8 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /api/point?x=-1 HTTP/1.1" 400 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /api/layer?id=bad HTTP/1.1" 400 -
+127.0.0.1 - - [07/Dec/2026 23:29:42] "GET /data/manifest.json HTTP/1.1" 404 -
+ok
+test_invalid_queries (test_v28.AtlasTests.test_invalid_queries) ... ok
+test_raw_matches_npy (test_v28.AtlasTests.test_raw_matches_npy) ... ok
+test_rendered_shape (test_v28.AtlasTests.test_rendered_shape) ... ok
+test_sample_repeat_and_bounds (test_v28.AtlasTests.test_sample_repeat_and_bounds) ... ok
+test_seal (test_v28.AtlasTests.test_seal) ... ok
+test_unknown_not_zero (test_v28.AtlasTests.test_unknown_not_zero) ... ok
+test_unknown_stocks (test_v28.AtlasTests.test_unknown_stocks) ... ok
+test_vertical_matches_point (test_v28.AtlasTests.test_vertical_matches_point) ... ok
+test_all_land (test_world.TestWorld.test_all_land) ... ok
+test_all_water (test_world.TestWorld.test_all_water) ... ok
+test_archipelago (test_world.TestWorld.test_archipelago) ... ok
+test_basin (test_world.TestWorld.test_basin) ... ok
+test_bounds (test_world.TestWorld.test_bounds) ... ok
+test_floating (test_world.TestWorld.test_floating) ... ok
+test_g_zero (test_world.TestWorld.test_g_zero) ... ok
+test_integral (test_world.TestWorld.test_integral) ... ok
+test_no_generated_images (test_world.TestWorld.test_no_generated_images) ... ok
+test_repeat (test_world.TestWorld.test_repeat) ... ok
+test_seal (test_world.TestWorld.test_seal) ... ok
+test_source (test_world.TestWorld.test_source) ... ok
+test_unresolved_water (test_world.TestWorld.test_unresolved_water) ... ok
+test_vector_time_boundary (test_world.TestWorld.test_vector_time_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 174 tests in 3.697s
+
+OK
+All 20 numeric layer renders: PASS (5.99s total)
+planar_count (0, 0, 2048, 1065) (48, 48) 1.915 s
+detail_relief (0, 0, 2048, 1065) (48, 48) 11.561 s
+detail_relief (100, 100, 101, 101) (48, 48) 0.608 s
+Direct browser navigation: not verified (Chromium ERR_BLOCKED_BY_ADMINISTRATOR for localhost in this environment).
+127.0.0.1 - - [07/Dec/2026 23:30:46] "GET /api/meta? HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:46] "GET /source.webp HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:46] "GET /source.webp HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:47] "GET /api/layer?id=gravity_g HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:48] "GET /api/point?x=709.6187204345558&y=426.722008923939&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:48] "GET /api/point?x=100.5&y=100.5&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:48] "GET /api/vertical?x=100.5&y=100.5&z=0&year=0&z0=-30&z1=30 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:50] "GET /api/sample?id=planar_count&x=0&y=0&X=2048&Y=1065&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:52] "GET /api/sample?id=planar_count&x=512&y=266.25&X=1536&Y=798.75&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:30:54] "GET /api/sample?id=planar_count&x=0&y=0&X=1024&Y=532.5&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:31:05] "GET /api/sample?id=detail_relief&x=0&y=0&X=1024&Y=532.5&z=0&year=0 HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 23:31:05] "GET /api/point?x=-1&y=100.5&z=0&year=0 HTTP/1.1" 400 -
+Browser smoke: PASS (test transport; no browser HTTP navigation; layers, zoom, map click, coordinate query, exports, vertical profile, procedural layers, invalid query)
+All 20 NPY arrays and source.webp SHA-256 equal v0.27.

@@ -1,0 +1,279 @@
+{
+  "status": "experimental_requirement_examples_not_species_or_canon",
+  "budget_note": "rates are explicit accessible sustained resources; no conversion between metaphysical units and SI; thresholds uncalibrated",
+  "profiles": [
+    {
+      "id": "terrestrial_trial",
+      "description": "Водозависимая наземная форма, условный профиль, не вид",
+      "requirements": [
+        {
+          "key": "medium",
+          "allowed": [
+            "gas_or_dense_fluid"
+          ]
+        },
+        {
+          "key": "temperature_k",
+          "minimum": 273,
+          "maximum": 315
+        },
+        {
+          "key": "gravity_g",
+          "minimum": 0.4,
+          "maximum": 1.5
+        },
+        {
+          "key": "pressure_pa",
+          "minimum": 50000,
+          "maximum": 200000
+        },
+        {
+          "key": "oxygen_partial_pressure_pa",
+          "minimum": 15000,
+          "maximum": 35000
+        },
+        {
+          "key": "water_activity",
+          "minimum": 0.8,
+          "maximum": 1
+        }
+      ],
+      "demands": [
+        {
+          "resource": "accessible_water_rate",
+          "unit": "kg/s",
+          "per_individual": 2e-05
+        },
+        {
+          "resource": "food_rate",
+          "unit": "kg/s",
+          "per_individual": 1e-05
+        }
+      ]
+    },
+    {
+      "id": "aquatic_trial",
+      "description": "Водозависимая водная форма",
+      "requirements": [
+        {
+          "key": "medium",
+          "allowed": [
+            "water_stock"
+          ]
+        },
+        {
+          "key": "fluid_phase",
+          "allowed": [
+            "liquid"
+          ]
+        },
+        {
+          "key": "temperature_k",
+          "minimum": 270,
+          "maximum": 320
+        },
+        {
+          "key": "pressure_pa",
+          "minimum": 10000,
+          "maximum": 100000000.0
+        },
+        {
+          "key": "dissolved_oxygen_kg_m3",
+          "minimum": 0.001
+        }
+      ],
+      "demands": [
+        {
+          "resource": "food_rate",
+          "unit": "kg/s",
+          "per_individual": 1e-05
+        }
+      ]
+    },
+    {
+      "id": "dense_atmosphere_trial",
+      "description": "Обитатель плотной атмосферной среды, вода не обязательна",
+      "requirements": [
+        {
+          "key": "medium",
+          "allowed": [
+            "gas_or_dense_fluid"
+          ]
+        },
+        {
+          "key": "gas_density_kg_m3",
+          "minimum": 20,
+          "maximum": 1300
+        },
+        {
+          "key": "pressure_pa",
+          "minimum": 1000000.0,
+          "maximum": 2000000000.0
+        },
+        {
+          "key": "gravity_g",
+          "minimum": 0,
+          "maximum": 10
+        },
+        {
+          "key": "temperature_k",
+          "minimum": 180,
+          "maximum": 450
+        }
+      ],
+      "demands": [
+        {
+          "resource": "accessible_gas_rate",
+          "unit": "kg/s",
+          "per_individual": 0.002
+        },
+        {
+          "resource": "usable_energy_rate",
+          "unit": "J/s",
+          "per_individual": 100
+        }
+      ]
+    },
+    {
+      "id": "mineral_trial",
+      "description": "Минеральная безводная форма",
+      "requirements": [
+        {
+          "key": "medium",
+          "allowed": [
+            "solid"
+          ]
+        },
+        {
+          "key": "gravity_g",
+          "minimum": 0,
+          "maximum": 100
+        },
+        {
+          "key": "planar:structural_reinforcement",
+          "minimum": 0.1
+        }
+      ],
+      "demands": [
+        {
+          "resource": "accessible_mineral_rate",
+          "unit": "kg/s",
+          "per_individual": 0.0001
+        },
+        {
+          "resource": "usable_energy_rate",
+          "unit": "J/s",
+          "per_individual": 50
+        }
+      ]
+    },
+    {
+      "id": "ether_trial",
+      "description": "Эфирная форма, не требуется вода или обычная атмосфера",
+      "requirements": [
+        {
+          "key": "ether_density",
+          "minimum": 0.5
+        }
+      ],
+      "demands": [
+        {
+          "resource": "ether_supply_rate",
+          "unit": "trial_ether_unit/s",
+          "per_individual": 0.2
+        }
+      ]
+    },
+    {
+      "id": "vital_pseudomatter_trial",
+      "description": "Витаплазменная форма, без утверждения о требованиях конкретного спектра",
+      "requirements": [
+        {
+          "key": "vital_energy_density",
+          "minimum": 0.5
+        }
+      ],
+      "demands": [
+        {
+          "resource": "vital_supply_rate",
+          "unit": "trial_vital_unit/s",
+          "per_individual": 0.2
+        }
+      ]
+    },
+    {
+      "id": "necrotic_pseudomatter_trial",
+      "description": "Эктоплазменная форма, без утверждения о требованиях конкретного призрака",
+      "requirements": [
+        {
+          "key": "necros_density",
+          "minimum": 0.5
+        }
+      ],
+      "demands": [
+        {
+          "resource": "necros_supply_rate",
+          "unit": "trial_necros_unit/s",
+          "per_individual": 0.2
+        }
+      ]
+    },
+    {
+      "id": "dream_planar_trial",
+      "description": "Условная форма, зависимая от связи со средой сна",
+      "requirements": [
+        {
+          "key": "planar:dream_connection_potential",
+          "minimum": 0.1
+        },
+        {
+          "key": "dream_access",
+          "allowed": [
+            "available"
+          ]
+        }
+      ],
+      "demands": [
+        {
+          "resource": "planar_support_rate",
+          "unit": "trial_support_unit/s",
+          "per_individual": 0.1
+        }
+      ]
+    },
+    {
+      "id": "mixed_trial",
+      "description": "Комбинированная форма с материальными и эфирными потребностями",
+      "requirements": [
+        {
+          "key": "medium",
+          "allowed": [
+            "gas_or_dense_fluid",
+            "solid"
+          ]
+        },
+        {
+          "key": "gravity_g",
+          "minimum": 0,
+          "maximum": 10
+        },
+        {
+          "key": "ether_density",
+          "minimum": 0.2
+        }
+      ],
+      "demands": [
+        {
+          "resource": "accessible_mineral_rate",
+          "unit": "kg/s",
+          "per_individual": 0.0001
+        },
+        {
+          "resource": "ether_supply_rate",
+          "unit": "trial_ether_unit/s",
+          "per_individual": 0.1
+        }
+      ]
+    }
+  ]
+}

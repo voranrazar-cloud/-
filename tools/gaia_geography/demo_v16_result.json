@@ -1,0 +1,838 @@
+{
+  "status": "all examples are trials, not placed canon",
+  "columns": [
+    {
+      "temperature_c": -50,
+      "gravity_g": 3,
+      "depth_km": 12,
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 33193638.892844353,
+        "density_kg_m3": 510.2085138807098,
+        "compressibility_z": 1.0156629733323885,
+        "phase_candidate": "supercritical_fluid_candidate",
+        "status": "approximate_fluid_reference",
+        "gravitational_work_j_kg": 353039.4,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "ideal_pressure_pa_legacy_diagnostic": 24750900.57816315
+    },
+    {
+      "temperature_c": -50,
+      "gravity_g": 10,
+      "depth_km": 20,
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 1835617233.7639565,
+        "density_kg_m3": 1227.2201251915355,
+        "compressibility_z": 23.350818832425343,
+        "phase_candidate": "supercritical_fluid_candidate",
+        "status": "high_pressure_extrapolation",
+        "gravitational_work_j_kg": 1961330.0,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "ideal_pressure_pa_legacy_diagnostic": 1.9848505372460383e+18
+    },
+    {
+      "temperature_c": 150,
+      "gravity_g": 3,
+      "depth_km": 12,
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 1825135.2738533004,
+        "density_kg_m3": 14.9878018379078,
+        "compressibility_z": 1.0025409451088803,
+        "phase_candidate": "gas_candidate",
+        "status": "approximate_fluid_reference",
+        "gravitational_work_j_kg": 353039.4,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "ideal_pressure_pa_legacy_diagnostic": 1829239.906793775
+    },
+    {
+      "temperature_c": 150,
+      "gravity_g": 10,
+      "depth_km": 20,
+      "fluid_reference": {
+        "model": "Peng-Robinson_pseudopure_isothermal",
+        "fluid_id": "dry_air_pseudopure",
+        "pressure_pa": 1130080993.033053,
+        "density_kg_m3": 1130.2982604972854,
+        "compressibility_z": 8.231168910549341,
+        "phase_candidate": "supercritical_fluid_candidate",
+        "status": "high_pressure_extrapolation",
+        "gravitational_work_j_kg": 1961330.0,
+        "solid_phase_solved": false,
+        "global_mass_balance_solved": false
+      },
+      "ideal_pressure_pa_legacy_diagnostic": 1029472663513.6582
+    }
+  ],
+  "basins": [
+    {
+      "temperature_c": -50,
+      "gas_sample": {
+        "environment": {
+          "active": [
+            {
+              "id": "crystal_trial",
+              "source": "procedural_trial",
+              "weight": 1.0
+            },
+            {
+              "id": "hot_trial",
+              "source": "procedural_trial",
+              "weight": 1.0
+            }
+          ],
+          "channels_trial_dimensionless": {
+            "crystallization": 1.0,
+            "ether_binding": 0.6,
+            "phase_conversion": 1.0,
+            "chemical_activity": 0.6
+          },
+          "material_candidates": [
+            {
+              "id": "air_crystal",
+              "status": "candidate_requirements_met",
+              "matter_created": false
+            },
+            {
+              "id": "hot_fluid_precipitate",
+              "status": "requirements_not_met",
+              "matter_created": false
+            }
+          ],
+          "mass_transfer_solved": false,
+          "status": "local_trial_effects_not_canon"
+        },
+        "xyz_km": [
+          0,
+          0,
+          -19
+        ],
+        "surface_km": -20.0,
+        "gravity_vector_g": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "medium": "gas",
+        "rock_candidate": null,
+        "procedural_layer_index": null,
+        "floating_body": null,
+        "atmosphere": {
+          "log_pressure_pa": 40.60111779789292,
+          "ideal_pressure_pa": 4.2937961151467654e+17,
+          "ideal_pressure_status": "legacy_diagnostic_only",
+          "fluid_reference": {
+            "model": "Peng-Robinson_pseudopure_isothermal",
+            "fluid_id": "dry_air_pseudopure",
+            "pressure_pa": 1715426818.2922173,
+            "density_kg_m3": 1223.9154332847263,
+            "compressibility_z": 21.8808022320204,
+            "phase_candidate": "supercritical_fluid_candidate",
+            "status": "high_pressure_extrapolation",
+            "gravitational_work_j_kg": 1863263.4999999998,
+            "solid_phase_solved": false,
+            "global_mass_balance_solved": false
+          },
+          "temperature_k": 223.14999999999998,
+          "molar_mass_kg": 0.028965,
+          "regime": "high_pressure_EOS_required",
+          "scale_height_km": 0.6531860000972066,
+          "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+        },
+        "water_state": "confirmed_dry_scenario"
+      },
+      "rock_sample": {
+        "environment": {
+          "active": [
+            {
+              "id": "rock_trial",
+              "source": "procedural_trial",
+              "weight": 1.0
+            }
+          ],
+          "channels_trial_dimensionless": {
+            "structural_reinforcement": 1.0,
+            "ether_binding": 1.0
+          },
+          "material_candidates": [
+            {
+              "id": "ether_binding_rock",
+              "status": "candidate_requirements_met",
+              "matter_created": false
+            },
+            {
+              "id": "reinforced_lattice",
+              "status": "candidate_requirements_met",
+              "matter_created": false
+            }
+          ],
+          "mass_transfer_solved": false,
+          "status": "local_trial_effects_not_canon"
+        },
+        "xyz_km": [
+          0,
+          0,
+          -21
+        ],
+        "surface_km": -20.0,
+        "gravity_vector_g": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "medium": "solid",
+        "rock_candidate": 11,
+        "procedural_layer_index": 1,
+        "floating_body": null,
+        "atmosphere": null,
+        "water_state": "confirmed_dry_scenario"
+      },
+      "rim_sample": {
+        "environment": {
+          "active": [],
+          "channels_trial_dimensionless": {},
+          "material_candidates": [],
+          "mass_transfer_solved": false,
+          "status": "local_trial_effects_not_canon"
+        },
+        "xyz_km": [
+          34,
+          0,
+          0.01
+        ],
+        "surface_km": 0.0,
+        "gravity_vector_g": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "medium": "gas",
+        "rock_candidate": null,
+        "procedural_layer_index": null,
+        "floating_body": null,
+        "atmosphere": {
+          "log_pressure_pa": 11.497615890058164,
+          "ideal_pressure_pa": 98480.70208610178,
+          "ideal_pressure_status": "legacy_diagnostic_only",
+          "fluid_reference": {
+            "model": "Peng-Robinson_pseudopure_isothermal",
+            "fluid_id": "dry_air_pseudopure",
+            "pressure_pa": 98477.66994148164,
+            "density_kg_m3": 1.5404446779599787,
+            "compressibility_z": 0.9980082118953333,
+            "phase_candidate": "gas_candidate",
+            "status": "approximate_fluid_reference",
+            "gravitational_work_j_kg": -980.6649999999998,
+            "solid_phase_solved": false,
+            "global_mass_balance_solved": false
+          },
+          "temperature_k": 223.14999999999998,
+          "molar_mass_kg": 0.028965,
+          "regime": "ideal_reference_only",
+          "scale_height_km": 0.6531860000972066,
+          "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+        },
+        "water_state": "confirmed_dry_scenario"
+      }
+    },
+    {
+      "temperature_c": 150,
+      "gas_sample": {
+        "environment": {
+          "active": [
+            {
+              "id": "crystal_trial",
+              "source": "procedural_trial",
+              "weight": 1.0
+            },
+            {
+              "id": "hot_trial",
+              "source": "procedural_trial",
+              "weight": 1.0
+            }
+          ],
+          "channels_trial_dimensionless": {
+            "crystallization": 1.0,
+            "ether_binding": 0.6,
+            "phase_conversion": 1.0,
+            "chemical_activity": 0.6
+          },
+          "material_candidates": [
+            {
+              "id": "air_crystal",
+              "status": "requirements_not_met",
+              "matter_created": false
+            },
+            {
+              "id": "hot_fluid_precipitate",
+              "status": "candidate_requirements_met",
+              "matter_created": false
+            }
+          ],
+          "mass_transfer_solved": false,
+          "status": "local_trial_effects_not_canon"
+        },
+        "xyz_km": [
+          0,
+          0,
+          -19
+        ],
+        "surface_km": -20.0,
+        "gravity_vector_g": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "medium": "gas",
+        "rock_candidate": null,
+        "procedural_layer_index": null,
+        "floating_body": null,
+        "atmosphere": {
+          "log_pressure_pa": 26.85271069264764,
+          "ideal_pressure_pa": 459181178097.2958,
+          "ideal_pressure_status": "legacy_diagnostic_only",
+          "fluid_reference": {
+            "model": "Peng-Robinson_pseudopure_isothermal",
+            "fluid_id": "dry_air_pseudopure",
+            "pressure_pa": 1019882415.7271875,
+            "density_kg_m3": 1116.757948234329,
+            "compressibility_z": 7.5185839696064525,
+            "phase_candidate": "supercritical_fluid_candidate",
+            "status": "high_pressure_extrapolation",
+            "gravitational_work_j_kg": 1863263.4999999998,
+            "solid_phase_solved": false,
+            "global_mass_balance_solved": false
+          },
+          "temperature_k": 423.15,
+          "molar_mass_kg": 0.028965,
+          "regime": "high_pressure_EOS_required",
+          "scale_height_km": 1.2386092580826034,
+          "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+        },
+        "water_state": "confirmed_dry_scenario"
+      },
+      "rock_sample": {
+        "environment": {
+          "active": [
+            {
+              "id": "rock_trial",
+              "source": "procedural_trial",
+              "weight": 1.0
+            }
+          ],
+          "channels_trial_dimensionless": {
+            "structural_reinforcement": 1.0,
+            "ether_binding": 1.0
+          },
+          "material_candidates": [
+            {
+              "id": "ether_binding_rock",
+              "status": "candidate_requirements_met",
+              "matter_created": false
+            },
+            {
+              "id": "reinforced_lattice",
+              "status": "candidate_requirements_met",
+              "matter_created": false
+            }
+          ],
+          "mass_transfer_solved": false,
+          "status": "local_trial_effects_not_canon"
+        },
+        "xyz_km": [
+          0,
+          0,
+          -21
+        ],
+        "surface_km": -20.0,
+        "gravity_vector_g": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "medium": "solid",
+        "rock_candidate": 11,
+        "procedural_layer_index": 1,
+        "floating_body": null,
+        "atmosphere": null,
+        "water_state": "confirmed_dry_scenario"
+      },
+      "rim_sample": {
+        "environment": {
+          "active": [],
+          "channels_trial_dimensionless": {},
+          "material_candidates": [],
+          "mass_transfer_solved": false,
+          "status": "local_trial_effects_not_canon"
+        },
+        "xyz_km": [
+          34,
+          0,
+          0.01
+        ],
+        "surface_km": 0.0,
+        "gravity_vector_g": [
+          0.0,
+          0.0,
+          -10.0
+        ],
+        "medium": "gas",
+        "rock_candidate": null,
+        "procedural_layer_index": null,
+        "floating_body": null,
+        "atmosphere": {
+          "log_pressure_pa": 11.504851893797767,
+          "ideal_pressure_pa": 99195.89325706952,
+          "ideal_pressure_status": "legacy_diagnostic_only",
+          "fluid_reference": {
+            "model": "Peng-Robinson_pseudopure_isothermal",
+            "fluid_id": "dry_air_pseudopure",
+            "pressure_pa": 99195.98983268595,
+            "density_kg_m3": 0.8165578469010392,
+            "compressibility_z": 1.0001201131931783,
+            "phase_candidate": "gas_candidate",
+            "status": "approximate_fluid_reference",
+            "gravitational_work_j_kg": -980.6649999999998,
+            "solid_phase_solved": false,
+            "global_mass_balance_solved": false
+          },
+          "temperature_k": 423.15,
+          "molar_mass_kg": 0.028965,
+          "regime": "ideal_reference_only",
+          "scale_height_km": 1.2386092580826034,
+          "hydrostatic_path": "vertical_reference_column; horizontal equilibrium not solved"
+        },
+        "water_state": "confirmed_dry_scenario"
+      }
+    }
+  ],
+  "trial_patch": {
+    "anchor_xy": [
+      1259,
+      49
+    ],
+    "seed": 16062026,
+    "geometry": [
+      {
+        "id": "trial:1259:49:7:deep_basin",
+        "center_km": [
+          37.07221681021993,
+          -60.91638618107737,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          2,
+          2,
+          21
+        ],
+        "delta_g": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "surface_delta_km": -14.767495779636224,
+        "start_year": null,
+        "end_year": null,
+        "source": "scenario"
+      }
+    ],
+    "bodies": [],
+    "environment": [
+      {
+        "id": "trial:1259:49:0:air_crystallization",
+        "center_km": [
+          -67.84635938064497,
+          -52.68108848209374,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          1,
+          1,
+          1
+        ],
+        "channels": [
+          [
+            "crystallization",
+            1.0
+          ],
+          [
+            "ether_binding",
+            0.6
+          ]
+        ],
+        "material_candidates": [
+          "air_crystal"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:1:necrotic_field",
+        "center_km": [
+          25.5342516187074,
+          -46.651470051451085,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          21,
+          21,
+          10.5
+        ],
+        "channels": [
+          [
+            "necros",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "necrotic_mineral"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:2:thermal_exchange",
+        "center_km": [
+          -10.943643173837756,
+          -61.804692700721695,
+          -1.6342962384223938
+        ],
+        "radii_km": [
+          3,
+          3,
+          1.5
+        ],
+        "channels": [
+          [
+            "thermal_exchange",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "thermal_exchange_mineral"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:3:ether_binding",
+        "center_km": [
+          34.69754932757482,
+          -36.301709616319485,
+          2.365703761577606
+        ],
+        "radii_km": [
+          1,
+          1,
+          1
+        ],
+        "channels": [
+          [
+            "ether_binding",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "ether_binding_rock"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:4:ether_binding",
+        "center_km": [
+          -50.795834630384014,
+          -31.58037008219153,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          5,
+          5,
+          2.5
+        ],
+        "channels": [
+          [
+            "ether_binding",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "ether_binding_rock"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:5:ether_binding",
+        "center_km": [
+          -28.047417022542277,
+          36.36036847900637,
+          -7.634296238422394
+        ],
+        "radii_km": [
+          21,
+          21,
+          10.5
+        ],
+        "channels": [
+          [
+            "ether_binding",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "ether_binding_rock"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:6:vital_field",
+        "center_km": [
+          56.62479924473715,
+          49.521434044974995,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          21,
+          21,
+          10.5
+        ],
+        "channels": [
+          [
+            "life_support",
+            1.0
+          ],
+          [
+            "ether_binding",
+            0.3
+          ]
+        ],
+        "material_candidates": [
+          "vital_mineral"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:8:water_source",
+        "center_km": [
+          -59.789661034054284,
+          -52.382888693920435,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          21,
+          21,
+          10.5
+        ],
+        "channels": [
+          [
+            "water_source_potential",
+            1.0
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:9:vital_field",
+        "center_km": [
+          14.285931879208732,
+          46.12619057033616,
+          8.365703761577606
+        ],
+        "radii_km": [
+          3,
+          3,
+          1.5
+        ],
+        "channels": [
+          [
+            "life_support",
+            1.0
+          ],
+          [
+            "ether_binding",
+            0.3
+          ]
+        ],
+        "material_candidates": [
+          "vital_mineral"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:10:necrotic_field",
+        "center_km": [
+          -27.86471079949323,
+          -53.7742146520354,
+          0.3657037615776062
+        ],
+        "radii_km": [
+          21,
+          21,
+          10.5
+        ],
+        "channels": [
+          [
+            "necros",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "necrotic_mineral"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:11:thermal_exchange",
+        "center_km": [
+          12.2542130550041,
+          -33.20917561052929,
+          -7.634296238422394
+        ],
+        "radii_km": [
+          34,
+          34,
+          17.0
+        ],
+        "channels": [
+          [
+            "thermal_exchange",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "thermal_exchange_mineral"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:12:water_source",
+        "center_km": [
+          43.83061050170903,
+          30.607436208983586,
+          8.365703761577606
+        ],
+        "radii_km": [
+          3,
+          3,
+          1.5
+        ],
+        "channels": [
+          [
+            "water_source_potential",
+            1.0
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:13:air_crystallization",
+        "center_km": [
+          28.48925185707425,
+          19.772256383245463,
+          -7.634296238422394
+        ],
+        "radii_km": [
+          3,
+          3,
+          1.5
+        ],
+        "channels": [
+          [
+            "crystallization",
+            1.0
+          ],
+          [
+            "ether_binding",
+            0.6
+          ]
+        ],
+        "material_candidates": [
+          "air_crystal"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:14:reactive_sediment",
+        "center_km": [
+          16.428034835227024,
+          66.34337218897394,
+          -7.634296238422394
+        ],
+        "radii_km": [
+          34,
+          34,
+          17.0
+        ],
+        "channels": [
+          [
+            "chemical_activity",
+            1.0
+          ]
+        ],
+        "material_candidates": [
+          "reactive_sediment"
+        ],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      },
+      {
+        "id": "trial:1259:49:15:water_sink",
+        "center_km": [
+          -32.43466144735845,
+          62.041569174943135,
+          2.365703761577606
+        ],
+        "radii_km": [
+          2,
+          2,
+          1
+        ],
+        "channels": [
+          [
+            "water_sink_potential",
+            1.0
+          ]
+        ],
+        "material_candidates": [],
+        "source": "procedural_trial",
+        "start_year": null,
+        "end_year": null
+      }
+    ]
+  }
+}

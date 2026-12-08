@@ -1,0 +1,7 @@
+{
+  "status": "synthetic_scenario_not_canon",
+  "column": {"depth_km": 20, "gravity_g": 3, "area_m2": 1, "temperature_k": 288.15},
+  "placements": [{"id":"trial_crystal_field","source_id":"crystal","center_km":[0,0,-20],"radii_km":[5,5,4],"channels":[],"material_candidates":["air_crystal"],"exchange":{"strength":4,"proximity":1,"permeability":1,"modes":[{"id":"crystal_conversion","nature":"material_change","direction":"into_gaia","onset":0.5,"full_at":1,"channels":[["crystallization",1]]}]}}],
+  "coupling":{"candidate_id":"air_crystal","channel":"crystallization","floor_pa":1000000,"half_strength":0.5},
+  "transformation":{"id":"air_crystal_trial","input_material":"atmospheric_fluid","output_material":"air_crystal","candidate_id":"air_crystal","energy_j_per_kg":2000}
+}

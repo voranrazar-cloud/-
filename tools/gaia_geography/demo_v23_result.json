@@ -1,0 +1,339 @@
+{
+  "status": "trial_regular_map_space_sample_not_area_or_canon",
+  "profile_seed": 23062026,
+  "profile_sha256": "a0edbe1f6e05ee643b4551a1eda433ab4d0415a1b812a5b755ee2397fc63e1c1",
+  "source_profiles": 31,
+  "scales": 3,
+  "points_z0_year0": 2112,
+  "active_count_histogram": {
+    "0": 192,
+    "1": 539,
+    "2": 616,
+    "3": 450,
+    "4": 213,
+    "5": 76,
+    "6": 20,
+    "7": 5,
+    "8": 1
+  },
+  "source_occurrences": {
+    "air": 145,
+    "bright_fire": 174,
+    "crystal": 131,
+    "darkness": 139,
+    "death": 139,
+    "decay": 161,
+    "distortion": 171,
+    "dream": 134,
+    "earth": 157,
+    "electricity": 147,
+    "emotion": 169,
+    "fate": 152,
+    "fire": 142,
+    "green": 130,
+    "ice": 123,
+    "life": 149,
+    "light": 164,
+    "memory": 131,
+    "metal": 139,
+    "mineral": 139,
+    "mirror": 136,
+    "necros_domain": 135,
+    "ontology": 136,
+    "red_fire": 132,
+    "shadow": 164,
+    "soul": 149,
+    "space_depth": 127,
+    "time_ocean": 152,
+    "violet_fire": 140,
+    "water": 146,
+    "will": 163
+  },
+  "mode_occurrences": {
+    "biological_exchange": 24,
+    "energetic_exchange": 3,
+    "energy_transfer": 12,
+    "environmental_influence": 4380,
+    "extended_environmental_influence": 300,
+    "information_exchange": 143,
+    "material_transformation": 8,
+    "matter_transfer": 60,
+    "narrative_interaction": 11,
+    "soul_interaction": 8,
+    "spatial_influence": 28,
+    "temporal_coupling": 8,
+    "topological_connection": 31
+  },
+  "depth_sample": {
+    "-100.0": {
+      "sample_points": 544,
+      "active_points": 499,
+      "distinct_sources": 31
+    },
+    "-20.0": {
+      "sample_points": 544,
+      "active_points": 509,
+      "distinct_sources": 31
+    },
+    "0.0": {
+      "sample_points": 544,
+      "active_points": 499,
+      "distinct_sources": 31
+    },
+    "20.0": {
+      "sample_points": 544,
+      "active_points": 503,
+      "distinct_sources": 31
+    },
+    "100.0": {
+      "sample_points": 544,
+      "active_points": 512,
+      "distinct_sources": 31
+    }
+  },
+  "example": {
+    "map_xy": [
+      170.375,
+      10.625
+    ],
+    "anchor_xy": [
+      170,
+      10
+    ],
+    "fields": {
+      "substrate_km": -3.25448876619339,
+      "gravity_g": 0.9259999990463257,
+      "temperature_mean_c_v10": 25.893116682767868,
+      "temperature_amplitude_c_v10": 3.0453407615423203,
+      "precipitation_v10": 1661.0875453948975,
+      "precipitation_v11": 1662.84077835083,
+      "pet_v11": 0.0,
+      "wind_x_m_s_v11": 1.0447172988206148,
+      "wind_y_m_s_v11": -0.03930240939371288,
+      "surface_class": 0,
+      "seal_class": 0,
+      "land_lithotype_trial": 0,
+      "marine_lithotype_trial": 5,
+      "lithotype_provenance": 2,
+      "geological_process_flags_v14": 0,
+      "anomalous_material_trial_v14": 0,
+      "drainage_basin_id": 0,
+      "flow_direction_d8": 255,
+      "flow_accumulation_pixels": 0,
+      "water_pressure_gpa": 0.0296801645308733
+    },
+    "scenario_surface_km": -3.25448876619339,
+    "relief_detail_km": 0.0,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -0.9259999990463257
+    ],
+    "geometry_status": "water_or_unresolved",
+    "local_water_state": "unknown",
+    "climate_validated": false,
+    "planar_placement": "procedural_prior_not_canon",
+    "projection": null,
+    "detail_status": "opt_in_scenario_not_canon",
+    "profile_seed": 22062026,
+    "bramfatura": {
+      "map_xy_z_km": [
+        170.375,
+        10.625,
+        0.0
+      ],
+      "year": 0.0,
+      "seed": 23062026,
+      "profile_sha256": "a0edbe1f6e05ee643b4551a1eda433ab4d0415a1b812a5b755ee2397fc63e1c1",
+      "manifestations": [
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:macro:5:-1:0",
+          "source_id": "electricity",
+          "scale": "macro",
+          "center_map_xy_z_km": [
+            172.7684251579525,
+            -3.196258059162261,
+            81.0222381143302
+          ],
+          "radii_map_xy_z_km": [
+            16.185716067560506,
+            25.690863176497768,
+            121.02854648494741
+          ],
+          "weight": 0.05786323944592911,
+          "exchange": {
+            "intensity": 0.056653757121037894,
+            "strength": 1.0463602746524354,
+            "proximity": 0.9593308533580125,
+            "permeability": 0.9753855496720721,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.1307877688495887,
+                "channels": {
+                  "electromagnetic_potential": 0.003704809245403522
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "electromagnetic_potential": 0.0037048092454035225
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:regional:43:2:0",
+          "source_id": "will",
+          "scale": "regional",
+          "center_map_xy_z_km": [
+            172.07279267590908,
+            10.501769535299069,
+            10.780414626789987
+          ],
+          "radii_map_xy_z_km": [
+            2.6811262412422363,
+            1.8198280409141998,
+            22.62690353634118
+          ],
+          "weight": 0.1350019962434078,
+          "exchange": {
+            "intensity": 0.07512488568182887,
+            "strength": 1.0336172817553035,
+            "proximity": 0.8215232375544819,
+            "permeability": 0.6553359901064806,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.21662972303862651,
+                "channels": {
+                  "will_interaction_potential": 0.008137141589281534
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "will_interaction_potential": 0.008137141589281534
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:subcell:681:42:-1",
+          "source_id": "earth",
+          "scale": "subcell",
+          "center_map_xy_z_km": [
+            170.32587998284947,
+            10.714021309829011,
+            -0.37170683878950594
+          ],
+          "radii_map_xy_z_km": [
+            0.15437485263084383,
+            0.18591893030705037,
+            4.8112673890310145
+          ],
+          "weight": 0.4402613810085168,
+          "exchange": {
+            "intensity": 0.4309961249528962,
+            "strength": 1.335220864743449,
+            "proximity": 0.7748311212728325,
+            "permeability": 0.9462428432245987,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 1.0,
+                "channels": {
+                  "mineral_transformation_potential": 0.2154980624764481
+                }
+              },
+              {
+                "id": "extended_influence",
+                "nature": "extended_environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.017083625863178215,
+                "channels": {
+                  "structural_reinforcement": 0.00589038123773991
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "mineral_transformation_potential": 0.2154980624764481,
+            "structural_reinforcement": 0.0058903812377399094
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        },
+        {
+          "id": "proc:a0edbe1f6e05ee64:23062026:subcell:681:42:0",
+          "source_id": "space_depth",
+          "scale": "subcell",
+          "center_map_xy_z_km": [
+            170.3726952614326,
+            10.637562222237024,
+            3.069455849852095
+          ],
+          "radii_map_xy_z_km": [
+            0.19203900320225817,
+            0.20385900931088152,
+            4.098171091615897
+          ],
+          "weight": 0.18929881750795838,
+          "exchange": {
+            "intensity": 0.24321013313328674,
+            "strength": 1.6272064733113631,
+            "proximity": 0.9873520533501478,
+            "permeability": 0.7996852164838131,
+            "active_modes": [
+              {
+                "id": "weak_influence",
+                "nature": "environmental_influence",
+                "direction": "into_gaia",
+                "activation": 0.9978271576192007,
+                "channels": {
+                  "space_distortion_potential": 0.12134083792428745
+                }
+              }
+            ],
+            "flux_solved": false,
+            "status": "trial_capabilities_not_transfer"
+          },
+          "channels": {
+            "space_distortion_potential": 0.12134083792428746
+          },
+          "temporal_mode": "persistent",
+          "affiliations": null,
+          "source_connection_status": "unknown"
+        }
+      ],
+      "channels_trial_dimensionless": {
+        "electromagnetic_potential": 0.0037048092454035225,
+        "will_interaction_potential": 0.008137141589281534,
+        "mineral_transformation_potential": 0.2154980624764481,
+        "structural_reinforcement": 0.0058903812377399094,
+        "space_distortion_potential": 0.12134083792428746
+      },
+      "candidates_checked": 81,
+      "direct_heaven_active": false,
+      "direct_heaven_scheduling": "not_evaluated",
+      "physical_flux_solved": false,
+      "projection": null,
+      "status": "procedural_prior_not_canon"
+    }
+  }
+}

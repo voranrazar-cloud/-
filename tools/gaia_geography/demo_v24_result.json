@@ -1,0 +1,305 @@
+{
+  "status": "trial_lattice_counts_not_area; no canonical placements",
+  "candidate_cells_sampled": 12000,
+  "accepted": 331,
+  "counts_by_family": {
+    "air_crystal": 12,
+    "deep_basin": 16,
+    "dream_environment": 13,
+    "electrical_environment": 11,
+    "floating_mass": 17,
+    "gas_basin_supply": 12,
+    "gravity_distortion": 28,
+    "light_environment": 30,
+    "mineral_reaction": 39,
+    "mirror_shadow": 23,
+    "necrotic_environment": 20,
+    "thermal_environment": 71,
+    "time_environment": 11,
+    "vital_environment": 19,
+    "water_exchange": 9
+  },
+  "family_count": 15,
+  "high_gravity_basin": {
+    "map_xy_z_km": [
+      1895.989240130748,
+      329.0435650714443,
+      -1.698357665203349
+    ],
+    "base_surface_km": 0.12194770491047506,
+    "base_gravity_g": 3.880128986244815,
+    "base_surface_class": 1,
+    "base_vector_g": [
+      0.0,
+      0.0,
+      -3.880128986244815
+    ],
+    "features": [
+      {
+        "id": "anomaly:81fa09ad19158adf3d0e:regional:7583:1316",
+        "family": "deep_basin",
+        "effect": "relief",
+        "center_map_xy_z_km": [
+          1895.989240130748,
+          329.0435650714443,
+          -1.698357665203349
+        ],
+        "radii_map_xy_z_km": [
+          0.17741392108245224,
+          0.08647291585315918,
+          17.72220322764538
+        ],
+        "formation_year": 0,
+        "formation_sources": [
+          "mirror"
+        ],
+        "formation_links": [
+          "proc:a0edbe1f6e05ee64:23062026:regional:474:82:0"
+        ],
+        "formation_channel": 0.2223313367103513,
+        "weight": 1.0,
+        "current_link_active": true,
+        "current_channel": 0.2223313367103513,
+        "scenario_effect_applied": true,
+        "status": "persistent_relief_trial"
+      }
+    ],
+    "candidates_checked": 18,
+    "profile_sha256": "81fa09ad19158adf3d0e97cf7cf26605b941dc807f72325dab3d59ff45e3cd2f",
+    "relief_delta_km": -13.094861028153037,
+    "scenario_surface_with_anomalies_km": -12.972913323242562,
+    "scenario_gravity_vector_g": [
+      0.0,
+      0.0,
+      -3.880128986244815
+    ],
+    "material_mass_created_kg": 0.0,
+    "medium_prior": "unknown",
+    "water_state": "unknown",
+    "projection": null,
+    "status": "opt_in_conditioned_scenario_not_canon"
+  },
+  "vector_distortion": {
+    "map_xy_z_km": [
+      626.414483075459,
+      1002.5797885621765,
+      6.506499080754198
+    ],
+    "base_surface_km": -2.780262934722207,
+    "base_gravity_g": 1.427476778824614,
+    "base_surface_class": 0,
+    "base_vector_g": [
+      0.0,
+      0.0,
+      -1.427476778824614
+    ],
+    "features": [
+      {
+        "id": "anomaly:81fa09ad19158adf3d0e:local:20045:32082",
+        "family": "gravity_distortion",
+        "effect": "gravity_trial",
+        "center_map_xy_z_km": [
+          626.414483075459,
+          1002.5797885621765,
+          6.506499080754198
+        ],
+        "radii_map_xy_z_km": [
+          0.024975525306897034,
+          0.01258525331178103,
+          6.137990519153653
+        ],
+        "formation_year": 0,
+        "formation_sources": [
+          "space_depth"
+        ],
+        "formation_links": [
+          "proc:a0edbe1f6e05ee64:23062026:macro:19:31:0"
+        ],
+        "formation_channel": 0.3551180587447347,
+        "weight": 1.0,
+        "current_link_active": true,
+        "current_channel": 0.3551180587447347,
+        "scenario_effect_applied": true,
+        "status": "active_potential"
+      }
+    ],
+    "candidates_checked": 18,
+    "profile_sha256": "81fa09ad19158adf3d0e97cf7cf26605b941dc807f72325dab3d59ff45e3cd2f",
+    "relief_delta_km": 0.0,
+    "scenario_surface_with_anomalies_km": -2.780262934722207,
+    "scenario_gravity_vector_g": [
+      -0.6694090538128838,
+      -0.544054406891131,
+      1.1655344724272574
+    ],
+    "material_mass_created_kg": 0.0,
+    "medium_prior": "unknown",
+    "water_state": "unknown",
+    "projection": null,
+    "status": "opt_in_conditioned_scenario_not_canon"
+  },
+  "crystal_feature": {
+    "map_xy_z_km": [
+      1386.604470476914,
+      461.6481429933761,
+      -5.401267197384079
+    ],
+    "base_surface_km": -6.526306704546805,
+    "base_gravity_g": 0.9449452548402661,
+    "base_surface_class": 0,
+    "base_vector_g": [
+      0.0,
+      0.0,
+      -0.9449452548402661
+    ],
+    "features": [
+      {
+        "id": "anomaly:81fa09ad19158adf3d0e:local:44371:14772",
+        "family": "air_crystal",
+        "effect": "material_candidate",
+        "center_map_xy_z_km": [
+          1386.604470476914,
+          461.6481429933761,
+          -5.401267197384079
+        ],
+        "radii_map_xy_z_km": [
+          0.018713672758427544,
+          0.009856282687538943,
+          7.75126888318074
+        ],
+        "formation_year": 0,
+        "formation_sources": [
+          "crystal"
+        ],
+        "formation_links": [
+          "proc:a0edbe1f6e05ee64:23062026:macro:43:14:-1"
+        ],
+        "formation_channel": 0.7190125114846396,
+        "weight": 1.0,
+        "current_link_active": true,
+        "current_channel": 0.7190125114846396,
+        "scenario_effect_applied": false,
+        "status": "active_potential"
+      }
+    ],
+    "candidates_checked": 18,
+    "profile_sha256": "81fa09ad19158adf3d0e97cf7cf26605b941dc807f72325dab3d59ff45e3cd2f",
+    "relief_delta_km": 0.0,
+    "scenario_surface_with_anomalies_km": -6.526306704546805,
+    "scenario_gravity_vector_g": [
+      0.0,
+      0.0,
+      -0.9449452548402661
+    ],
+    "material_mass_created_kg": 0.0,
+    "medium_prior": "unknown",
+    "water_state": "unknown",
+    "projection": null,
+    "status": "opt_in_conditioned_scenario_not_canon"
+  },
+  "crystal_without_confirmed_medium": {
+    "active": [
+      {
+        "id": "proc:a0edbe1f6e05ee64:23062026:macro:43:14:-1",
+        "source": "procedural_trial",
+        "weight": 1.0
+      }
+    ],
+    "channels_trial_dimensionless": {
+      "crystallization": 0.7190125114846396,
+      "structural_reinforcement": 1.1504200183754236
+    },
+    "material_candidates": [
+      {
+        "id": "air_crystal",
+        "status": "requirements_unresolved",
+        "matter_created": false
+      }
+    ],
+    "mass_transfer_solved": false,
+    "status": "local_trial_effects_not_canon",
+    "medium": "unknown",
+    "pressure_threshold_overrides_pa": {},
+    "mass_created_kg": 0.0
+  },
+  "external_column_trial_not_local_pressure_prediction": {
+    "empty": {
+      "explicit_column": {
+        "mass_kg": 0,
+        "bottom_pressure_pa": 0.0,
+        "rim_pressure_pa": 0.0,
+        "bottom_density_kg_m3": 0.0,
+        "boundary": "outside_inflow_possible",
+        "status": "empty",
+        "solid_phase_solved": false
+      },
+      "assessment": {
+        "active": [
+          {
+            "id": "proc:a0edbe1f6e05ee64:23062026:macro:43:14:-1",
+            "source": "procedural_trial",
+            "weight": 1.0
+          }
+        ],
+        "channels_trial_dimensionless": {
+          "crystallization": 0.7190125114846396,
+          "structural_reinforcement": 1.1504200183754236
+        },
+        "material_candidates": [
+          {
+            "id": "air_crystal",
+            "status": "requirements_not_met",
+            "matter_created": false
+          }
+        ],
+        "mass_transfer_solved": false,
+        "status": "local_trial_effects_not_canon",
+        "medium": "gas",
+        "pressure_threshold_overrides_pa": {
+          "air_crystal": 4691512.562508021
+        },
+        "mass_created_kg": 0.0
+      }
+    },
+    "supplied_gas": {
+      "explicit_column": {
+        "mass_kg": 1000000.0,
+        "bottom_pressure_pa": 29442465.14496427,
+        "rim_pressure_pa": 22515.14496427199,
+        "bottom_density_kg_m3": 339.4709858858684,
+        "boundary": "outside_inflow_possible",
+        "status": "approximate_fluid_reference",
+        "solid_phase_solved": false,
+        "hydrostatic_residual_pa": 0.0
+      },
+      "assessment": {
+        "active": [
+          {
+            "id": "proc:a0edbe1f6e05ee64:23062026:macro:43:14:-1",
+            "source": "procedural_trial",
+            "weight": 1.0
+          }
+        ],
+        "channels_trial_dimensionless": {
+          "crystallization": 0.7190125114846396,
+          "structural_reinforcement": 1.1504200183754236
+        },
+        "material_candidates": [
+          {
+            "id": "air_crystal",
+            "status": "candidate_requirements_met",
+            "matter_created": false
+          }
+        ],
+        "mass_transfer_solved": false,
+        "status": "local_trial_effects_not_canon",
+        "medium": "gas",
+        "pressure_threshold_overrides_pa": {
+          "air_crystal": 4691512.562508021
+        },
+        "mass_created_kg": 0.0
+      }
+    }
+  },
+  "candidate_cache_max": 4096
+}

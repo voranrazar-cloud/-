@@ -1,0 +1,329 @@
+{
+  "epochs": [
+    {
+      "atmosphere": {
+        "bottom_density_kg_m3": 36.212419631955285,
+        "bottom_pressure_pa": 2944347.491053779,
+        "boundary": "outside_inflow_possible",
+        "hydrostatic_residual_pa": 0.0,
+        "mass_kg": 100000,
+        "rim_pressure_pa": 2352.4910537790743,
+        "solid_phase_solved": false,
+        "status": "approximate_fluid_reference"
+      },
+      "energy_used_j": 0.0,
+      "events": [],
+      "incoming_gas_kg": 0.0,
+      "mass_balance_kg": 0.0,
+      "state": {
+        "deposit_kg": 0.0,
+        "gas_kg": 100000
+      },
+      "status": "explicit_events_not_continuous_kinetics",
+      "year": 0
+    },
+    {
+      "atmosphere": {
+        "bottom_density_kg_m3": 24.478719325101466,
+        "bottom_pressure_pa": 1999999.9999999998,
+        "boundary": "outside_inflow_possible",
+        "hydrostatic_residual_pa": 0.0,
+        "mass_kg": 67926.45963572255,
+        "rim_pressure_pa": 1606.953840024096,
+        "solid_phase_solved": false,
+        "status": "approximate_fluid_reference"
+      },
+      "energy_used_j": 64147080.7285549,
+      "events": [
+        {
+          "converted_kg": 32073.540364277447,
+          "event": {
+            "energy_j": 100000000,
+            "id": "first_crystallization",
+            "incoming_gas_kg": 0.0,
+            "requested_kg": 50000,
+            "source": "trial_planar_influence",
+            "year": 10
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 32073.540364277447,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        }
+      ],
+      "incoming_gas_kg": 0.0,
+      "mass_balance_kg": 0.0,
+      "state": {
+        "deposit_kg": 32073.540364277447,
+        "gas_kg": 67926.45963572255
+      },
+      "status": "explicit_events_not_continuous_kinetics",
+      "year": 10
+    },
+    {
+      "atmosphere": {
+        "bottom_density_kg_m3": 24.478719325101466,
+        "bottom_pressure_pa": 1999999.9999999998,
+        "boundary": "outside_inflow_possible",
+        "hydrostatic_residual_pa": 0.0,
+        "mass_kg": 67926.45963572255,
+        "rim_pressure_pa": 1606.953840024096,
+        "solid_phase_solved": false,
+        "status": "approximate_fluid_reference"
+      },
+      "energy_used_j": 164147080.7285549,
+      "events": [
+        {
+          "converted_kg": 32073.540364277447,
+          "event": {
+            "energy_j": 100000000,
+            "id": "first_crystallization",
+            "incoming_gas_kg": 0.0,
+            "requested_kg": 50000,
+            "source": "trial_planar_influence",
+            "year": 10
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 32073.540364277447,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        },
+        {
+          "converted_kg": 50000,
+          "event": {
+            "energy_j": 100000000,
+            "id": "replenishment",
+            "incoming_gas_kg": 50000,
+            "requested_kg": 50000,
+            "source": "explicit_atmospheric_supply",
+            "year": 50
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 82073.54036427745,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        }
+      ],
+      "incoming_gas_kg": 50000.0,
+      "mass_balance_kg": 0.0,
+      "state": {
+        "deposit_kg": 82073.54036427745,
+        "gas_kg": 67926.45963572255
+      },
+      "status": "explicit_events_not_continuous_kinetics",
+      "year": 50
+    },
+    {
+      "atmosphere": {
+        "bottom_density_kg_m3": 24.478719325101466,
+        "bottom_pressure_pa": 1999999.9999999998,
+        "boundary": "outside_inflow_possible",
+        "hydrostatic_residual_pa": 0.0,
+        "mass_kg": 67926.45963572255,
+        "rim_pressure_pa": 1606.953840024096,
+        "solid_phase_solved": false,
+        "status": "approximate_fluid_reference"
+      },
+      "energy_used_j": 164147080.7285549,
+      "events": [
+        {
+          "converted_kg": 32073.540364277447,
+          "event": {
+            "energy_j": 100000000,
+            "id": "first_crystallization",
+            "incoming_gas_kg": 0.0,
+            "requested_kg": 50000,
+            "source": "trial_planar_influence",
+            "year": 10
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 32073.540364277447,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        },
+        {
+          "converted_kg": 50000,
+          "event": {
+            "energy_j": 100000000,
+            "id": "replenishment",
+            "incoming_gas_kg": 50000,
+            "requested_kg": 50000,
+            "source": "explicit_atmospheric_supply",
+            "year": 50
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 82073.54036427745,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        }
+      ],
+      "incoming_gas_kg": 50000.0,
+      "mass_balance_kg": 0.0,
+      "state": {
+        "deposit_kg": 82073.54036427745,
+        "gas_kg": 67926.45963572255
+      },
+      "status": "explicit_events_not_continuous_kinetics",
+      "year": 100
+    },
+    {
+      "atmosphere": {
+        "bottom_density_kg_m3": 24.843079412270068,
+        "bottom_pressure_pa": 2029443.314312122,
+        "boundary": "outside_inflow_possible",
+        "hydrostatic_residual_pa": 0.0,
+        "mass_kg": 68926.45963572255,
+        "rim_pressure_pa": 1630.3181521465046,
+        "solid_phase_solved": false,
+        "status": "approximate_fluid_reference"
+      },
+      "energy_used_j": 164147080.7285549,
+      "events": [
+        {
+          "converted_kg": 32073.540364277447,
+          "event": {
+            "energy_j": 100000000,
+            "id": "first_crystallization",
+            "incoming_gas_kg": 0.0,
+            "requested_kg": 50000,
+            "source": "trial_planar_influence",
+            "year": 10
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 32073.540364277447,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        },
+        {
+          "converted_kg": 50000,
+          "event": {
+            "energy_j": 100000000,
+            "id": "replenishment",
+            "incoming_gas_kg": 50000,
+            "requested_kg": 50000,
+            "source": "explicit_atmospheric_supply",
+            "year": 50
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 82073.54036427745,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        },
+        {
+          "converted_kg": 0.0,
+          "event": {
+            "energy_j": 2000000,
+            "id": "after_manifestation",
+            "incoming_gas_kg": 1000,
+            "requested_kg": 1000,
+            "source": "explicit_atmospheric_supply",
+            "year": 150
+          },
+          "pressure_pa": 2029443.314312122,
+          "state": {
+            "deposit_kg": 82073.54036427745,
+            "gas_kg": 68926.45963572255
+          },
+          "threshold_pa": 10000000.0
+        }
+      ],
+      "incoming_gas_kg": 51000.0,
+      "mass_balance_kg": 0.0,
+      "state": {
+        "deposit_kg": 82073.54036427745,
+        "gas_kg": 68926.45963572255
+      },
+      "status": "explicit_events_not_continuous_kinetics",
+      "year": 150
+    },
+    {
+      "atmosphere": {
+        "bottom_density_kg_m3": 24.843079412270068,
+        "bottom_pressure_pa": 2029443.314312122,
+        "boundary": "outside_inflow_possible",
+        "hydrostatic_residual_pa": 0.0,
+        "mass_kg": 68926.45963572255,
+        "rim_pressure_pa": 1630.3181521465046,
+        "solid_phase_solved": false,
+        "status": "approximate_fluid_reference"
+      },
+      "energy_used_j": 164147080.7285549,
+      "events": [
+        {
+          "converted_kg": 32073.540364277447,
+          "event": {
+            "energy_j": 100000000,
+            "id": "first_crystallization",
+            "incoming_gas_kg": 0.0,
+            "requested_kg": 50000,
+            "source": "trial_planar_influence",
+            "year": 10
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 32073.540364277447,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        },
+        {
+          "converted_kg": 50000,
+          "event": {
+            "energy_j": 100000000,
+            "id": "replenishment",
+            "incoming_gas_kg": 50000,
+            "requested_kg": 50000,
+            "source": "explicit_atmospheric_supply",
+            "year": 50
+          },
+          "pressure_pa": 1999999.9999999998,
+          "state": {
+            "deposit_kg": 82073.54036427745,
+            "gas_kg": 67926.45963572255
+          },
+          "threshold_pa": 2000000.0
+        },
+        {
+          "converted_kg": 0.0,
+          "event": {
+            "energy_j": 2000000,
+            "id": "after_manifestation",
+            "incoming_gas_kg": 1000,
+            "requested_kg": 1000,
+            "source": "explicit_atmospheric_supply",
+            "year": 150
+          },
+          "pressure_pa": 2029443.314312122,
+          "state": {
+            "deposit_kg": 82073.54036427745,
+            "gas_kg": 68926.45963572255
+          },
+          "threshold_pa": 10000000.0
+        }
+      ],
+      "incoming_gas_kg": 51000.0,
+      "mass_balance_kg": 0.0,
+      "state": {
+        "deposit_kg": 82073.54036427745,
+        "gas_kg": 68926.45963572255
+      },
+      "status": "explicit_events_not_continuous_kinetics",
+      "year": 20000
+    }
+  ],
+  "status": "synthetic_history_not_canon"
+}

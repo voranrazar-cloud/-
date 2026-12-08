@@ -1,0 +1,71 @@
+{
+  "status": "trial_map_space_not_physical_projection",
+  "tiles": [
+    [
+      0,
+      256,
+      0
+    ],
+    [
+      0,
+      257,
+      0
+    ]
+  ],
+  "shared_boundary_identical": true,
+  "parent_child_identical": true,
+  "sample": {
+    "map_xy": [
+      256.23,
+      0.72
+    ],
+    "anchor_xy": [
+      256,
+      0
+    ],
+    "fields": {
+      "substrate_km": 0.19454908158799078,
+      "gravity_g": 0.9259999990463257,
+      "temperature_mean_c_v10": 25.763072366861866,
+      "temperature_amplitude_c_v10": 7.817861290258308,
+      "precipitation_v10": 1295.5123819564303,
+      "precipitation_v11": 819.3699235048714,
+      "pet_v11": 1526.7031088868425,
+      "wind_x_m_s_v11": 1.0723380530548,
+      "wind_y_m_s_v11": 0.002777250910271956,
+      "surface_class": 1,
+      "seal_class": 0,
+      "land_lithotype_trial": 6,
+      "marine_lithotype_trial": 0,
+      "lithotype_provenance": 1,
+      "geological_process_flags_v14": 16,
+      "anomalous_material_trial_v14": 0,
+      "drainage_basin_id": 257,
+      "flow_direction_d8": 0,
+      "flow_accumulation_pixels": 1,
+      "water_pressure_gpa": null
+    },
+    "scenario_surface_km": 0.17483766258086134,
+    "relief_detail_km": -0.019711419007129433,
+    "gravity_vector_g": [
+      0.0,
+      0.0,
+      -0.9259999990463257
+    ],
+    "geometry_status": "visible_land_macro_prior",
+    "local_water_state": "unknown",
+    "climate_validated": false,
+    "planar_placement": "not_generated",
+    "projection": null,
+    "detail_status": "opt_in_scenario_not_canon",
+    "profile_seed": 22062026
+  },
+  "source_shape": [
+    1065,
+    2048
+  ],
+  "source_cells": 2181120,
+  "visible_land_cells": 555095,
+  "archipelago_unresolved_cells": 576688,
+  "water_or_unresolved_cells": 1049337
+}

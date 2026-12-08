@@ -1,0 +1,46 @@
+{
+  "version": "0.28",
+  "source_sha256": "b04752578049959851cfd7407cddbf99d137fb145336cc834fc79560b6d930aa",
+  "parent_archive": "Gaia_Global_v14_Geodiversity_working_layers.zip",
+  "shape_yx": [
+    1065,
+    2048
+  ],
+  "projection": null,
+  "mean_cell_area_km2_illustrative": 8365426.936619719,
+  "surface_classes": {
+    "0": "water or unresolved",
+    "1": "visible land",
+    "2": "unresolved archipelago"
+  },
+  "seal_classes": {
+    "0": "ordinary",
+    "1": "ring/antigravity support; vector unresolved",
+    "2": "island 10g vertical",
+    "3": "core 100g vertical"
+  },
+  "status": {
+    "geology": "v14 scenario extended by nearest same-domain known candidate; not physical inference",
+    "atmosphere": "isothermal local pseudo-pure Peng-Robinson reference; no global mass or solid phase solver",
+    "hydrology": "legacy routing only; no new coupled solver",
+    "substrate_km": "signed relative to provisional water datum; negative land relief supported in local objects",
+    "time": "relative epoch; no absolute calendar anchor",
+    "archipelago": "land and marine candidates, geometry unresolved",
+    "anomalies": "opt-in local trial generation; no canon placement or mass transfer",
+    "planar": "explicit sparse local scenario manifestations, affiliations independent of activation, no canon placement or global coupling",
+    "material_exchange": "explicit local trial inventory conversion, mass and supplied energy budget accounted; no kinetics or thermodynamic equilibrium",
+    "planar_catalog": "editable working catalog; separate known sources, domains, hierarchy, affiliations, placement and channel implementation; no inferred activation or new physical solver",
+    "planar_exchange": "optional per-link intensity and smooth data-defined exchange modes; capabilities and channels only, no physical flux or topology solver",
+    "finite_column": "local opt-in constant cross-section isothermal positive vertical gravity; mass-dependent pressure and boundary mismatch; explicit batch transformation with optional pressure coupling; no circulation, phase equilibrium or energy balance",
+    "history": "explicit local time-ordered basin events; mass and supplied energy accounting; no spontaneous kinetics or persistence physics",
+    "generation_source": "lazy source-image coordinate sampling, dyadic tiles, shared sample identity, scenario relief detail; projection and physical placement unresolved",
+    "bramfatura": "lazy volume planar priors, source-map coordinates, no automatic direct heavens",
+    "conditioned_anomalies": "opt-in sparse scenario features, individual formative links, persistent relief and current vector effects, explicit material eligibility only",
+    "hydrometeor": "local finite-stock gas/water coupling, prescribed geometry, climate scenario and explicit budgets; no global circulation or phase equilibrium",
+    "resources": "explicit finite-stock candidate material conversion, provenance and configurable retention/reversal; host and process priors not confirmed deposits",
+    "ecology": "opt-in scenario profiles, tri-state local conditions, explicit accessible resource budgets and joint demand checks; no assigned species, abundance or population",
+    "atlas": "local read-only browser atlas; 20 stored fields, author map, viewport sampled scenario layers, point and vertical inspection; no physical projection or automatic stock inference"
+  },
+  "legacy_archive_retained_separately": true,
+  "previous_data_archive": "Gaia_v27_data_world.zip"
+}

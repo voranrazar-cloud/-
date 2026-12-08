@@ -1,0 +1,930 @@
+{
+  "status": "opt_in_scenario_not_canon",
+  "seed": 23062026,
+  "scales": [
+    {
+      "id": "macro",
+      "xy": 32,
+      "z_km": 160,
+      "occupancy": 0.75,
+      "strength": [
+        0.5,
+        2.2
+      ]
+    },
+    {
+      "id": "regional",
+      "xy": 4,
+      "z_km": 40,
+      "occupancy": 0.65,
+      "strength": [
+        0.4,
+        2.8
+      ]
+    },
+    {
+      "id": "subcell",
+      "xy": 0.25,
+      "z_km": 8,
+      "occupancy": 0.45,
+      "strength": [
+        0.3,
+        3.2
+      ]
+    }
+  ],
+  "profiles": {
+    "water": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.2,
+          "channels": []
+        },
+        {
+          "id": "water_input",
+          "nature": "matter_transfer",
+          "direction": "into_gaia",
+          "onset": 0.25,
+          "full_at": 0.5,
+          "channels": [
+            [
+              "water_source_potential",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "water_return",
+          "nature": "matter_transfer",
+          "direction": "out_of_gaia",
+          "onset": 0.65,
+          "full_at": 0.85,
+          "channels": [
+            [
+              "water_sink_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "mirror": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "reflection",
+          "nature": "information_exchange",
+          "direction": "bidirectional",
+          "onset": 0,
+          "full_at": 0.15,
+          "channels": [
+            [
+              "mirror_connection_potential",
+              0.6
+            ]
+          ]
+        },
+        {
+          "id": "distortion",
+          "nature": "spatial_influence",
+          "direction": "into_gaia",
+          "onset": 0.35,
+          "full_at": 0.55,
+          "channels": [
+            [
+              "space_distortion_potential",
+              0.6
+            ]
+          ]
+        },
+        {
+          "id": "passage",
+          "nature": "topological_connection",
+          "direction": "bidirectional",
+          "onset": 0.75,
+          "full_at": 0.95,
+          "channels": []
+        }
+      ]
+    },
+    "fire": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "thermal_exchange",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "combustion_potential",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "energy_transfer",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "violet_fire": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "combustion_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "red_fire": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "combustion_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "bright_fire": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "combustion_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "air": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "gas_source_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "gas_sink_potential",
+              0.8
+            ],
+            [
+              "airflow_potential",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "matter_transfer",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "earth": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "mineral_transformation_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "structural_reinforcement",
+              0.8
+            ]
+          ]
+        }
+      ]
+    },
+    "ice": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "cooling_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "phase_conversion",
+              0.8
+            ]
+          ]
+        }
+      ]
+    },
+    "metal": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "mineral_transformation_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "electrical_conductivity_potential",
+              0.8
+            ]
+          ]
+        }
+      ]
+    },
+    "electricity": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "electromagnetic_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "ionization_potential",
+              0.8
+            ]
+          ]
+        }
+      ]
+    },
+    "life": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "life_support",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "vital_supply_potential",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "biological_exchange",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "green": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "life_support",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "vegetation_support_potential",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "biological_exchange",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "death": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "necros",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "life_suppression_potential",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "energetic_exchange",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "light": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "light_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "darkness": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "light_absorption_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "shadow": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "shadow_connection_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "topological_connection",
+          "direction": "bidirectional",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "dream": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "dream_connection_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "information_exchange",
+          "direction": "bidirectional",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "crystal": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "crystallization",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "extended_influence",
+          "nature": "extended_environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0.4,
+          "full_at": 0.8,
+          "channels": [
+            [
+              "structural_reinforcement",
+              0.8
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "material_transformation",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "mineral": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "mineral_transformation_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "decay": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "material_decay_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "soul": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "soul_interaction_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "soul_interaction",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "will": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "will_interaction_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "ontology": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "ontological_influence_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "fate": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "fate_interaction_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "narrative_interaction",
+          "direction": "into_gaia",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "time_ocean": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "time_distortion_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "temporal_coupling",
+          "direction": "bidirectional",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "space_depth": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "space_distortion_potential",
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "strong_coupling",
+          "nature": "topological_connection",
+          "direction": "bidirectional",
+          "onset": 0.8,
+          "full_at": 1.3,
+          "channels": []
+        }
+      ]
+    },
+    "memory": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "memory_interaction_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "emotion": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "emotion_interaction_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "distortion": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "space_distortion_potential",
+              0.5
+            ]
+          ]
+        }
+      ]
+    },
+    "necros_domain": {
+      "strength": 1,
+      "proximity": 1,
+      "permeability": 1,
+      "modes": [
+        {
+          "id": "weak_influence",
+          "nature": "environmental_influence",
+          "direction": "into_gaia",
+          "onset": 0,
+          "full_at": 0.25,
+          "channels": [
+            [
+              "necros",
+              0.5
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,643 @@
+{
+  "version": 1,
+  "status": "working_catalog_not_placement",
+  "entries": [
+    {
+      "id": "fire",
+      "name_ru": "План Огня",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "established_plan",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "thermal_exchange",
+        "combustion_potential"
+      ],
+      "note": "Подпланы различаются плотностью и законами; суперпозиция. Связь с Гайей не уточнена."
+    },
+    {
+      "id": "violet_fire",
+      "name_ru": "Фиолетовый огонь",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "established_subplane_example",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": "fire",
+      "example_channels": [
+        "combustion_potential"
+      ],
+      "note": "Пример подплана; собственные законы и проявления пока не заданы."
+    },
+    {
+      "id": "red_fire",
+      "name_ru": "Красный огонь",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "established_subplane_example",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": "fire",
+      "example_channels": [
+        "combustion_potential"
+      ],
+      "note": "Пример подплана; собственные законы и проявления пока не заданы."
+    },
+    {
+      "id": "bright_fire",
+      "name_ru": "Яркий огонь",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "established_subplane_example",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": "fire",
+      "example_channels": [
+        "combustion_potential"
+      ],
+      "note": "Пример подплана; собственные законы и проявления пока не заданы."
+    },
+    {
+      "id": "water",
+      "name_ru": "Вода",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "water_source_potential",
+        "water_sink_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "air",
+      "name_ru": "Воздух",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "gas_source_potential",
+        "gas_sink_potential",
+        "airflow_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "earth",
+      "name_ru": "Земля",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "mineral_transformation_potential",
+        "structural_reinforcement"
+      ],
+      "note": ""
+    },
+    {
+      "id": "ice",
+      "name_ru": "Лёд",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "cooling_potential",
+        "phase_conversion"
+      ],
+      "note": ""
+    },
+    {
+      "id": "metal",
+      "name_ru": "Металл",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "mineral_transformation_potential",
+        "electrical_conductivity_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "electricity",
+      "name_ru": "Электричество / молния",
+      "group": "elemental",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "electromagnetic_potential",
+        "ionization_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "life",
+      "name_ru": "Жизнь",
+      "group": "vital",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "life_support",
+        "vital_supply_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "green",
+      "name_ru": "План Зелени",
+      "group": "vital",
+      "kind": "plane",
+      "status": "established_plan",
+      "gaia_connection": "qualitative_regional",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "life_support",
+        "vegetation_support_potential"
+      ],
+      "note": "Связан с зелёными драконами и экосистемами Диких земель; точная геопривязка не установлена."
+    },
+    {
+      "id": "death",
+      "name_ru": "Смерть",
+      "group": "vital",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "necros",
+        "life_suppression_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "necros_domain",
+      "name_ru": "Некрос",
+      "group": "vital",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "necros"
+      ],
+      "note": "Некрос — известная энергия; самостоятельный План Некроса не утверждён."
+    },
+    {
+      "id": "light",
+      "name_ru": "Свет",
+      "group": "radiance",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "light_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "darkness",
+      "name_ru": "Тьма",
+      "group": "radiance",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "light_absorption_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "shadow",
+      "name_ru": "Тени",
+      "group": "radiance",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "shadow_connection_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "mirror",
+      "name_ru": "Зеркаль / зеркала",
+      "group": "spatial",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "mirror_connection_potential"
+      ],
+      "note": "Зеркаль и искажение упомянуты вместе; точное отношение между ними требует уточнения."
+    },
+    {
+      "id": "distortion",
+      "name_ru": "Искажение",
+      "group": "spatial",
+      "kind": "other",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "space_distortion_potential"
+      ],
+      "note": "Направление влияния; отдельный План не утверждён."
+    },
+    {
+      "id": "dream",
+      "name_ru": "Сны",
+      "group": "psychic",
+      "kind": "plane",
+      "status": "author_mentioned_domain",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "dream_connection_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "memory",
+      "name_ru": "Память",
+      "group": "psychic",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "memory_interaction_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "emotion",
+      "name_ru": "Эмоции",
+      "group": "psychic",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "emotion_interaction_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "crystal",
+      "name_ru": "Кристаллы",
+      "group": "material",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "crystallization",
+        "structural_reinforcement"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "mineral",
+      "name_ru": "Минеральные преобразования",
+      "group": "material",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "mineral_transformation_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "decay",
+      "name_ru": "Распад",
+      "group": "material",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "material_decay_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "soul",
+      "name_ru": "Душа",
+      "group": "metaphysical",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "soul_interaction_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "will",
+      "name_ru": "Воля",
+      "group": "metaphysical",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "will_interaction_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "ontology",
+      "name_ru": "Онтологические преобразования",
+      "group": "metaphysical",
+      "kind": "other",
+      "status": "proposal",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "ontological_influence_potential"
+      ],
+      "note": "Направление-кандидат; наличие отдельного Плана не утверждено."
+    },
+    {
+      "id": "fate",
+      "name_ru": "План Судьбы",
+      "group": "metaphysical",
+      "kind": "other",
+      "status": "established_structure",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "fate_interaction_potential"
+      ],
+      "note": "Космологическая структура; не назначать обычным Планом без уточнения."
+    },
+    {
+      "id": "infinite_explosion",
+      "name_ru": "План Бесконечного Взрыва",
+      "group": "special",
+      "kind": "plane",
+      "status": "established_plan",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "explosion_potential"
+      ],
+      "note": "Возник из существа после катастрофы возвышения. Связь с Гайей не установлена."
+    },
+    {
+      "id": "time_ocean",
+      "name_ru": "Океан Времён",
+      "group": "cosmological",
+      "kind": "other",
+      "status": "established_structure",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "time_distortion_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "space_depth",
+      "name_ru": "Толща Пространств",
+      "group": "cosmological",
+      "kind": "other",
+      "status": "established_structure",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "space_distortion_potential"
+      ],
+      "note": ""
+    },
+    {
+      "id": "empyrean",
+      "name_ru": "Эмпирей",
+      "group": "heaven",
+      "kind": "heaven",
+      "status": "established_background",
+      "gaia_connection": "background",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "light_potential",
+        "thermal_exchange"
+      ],
+      "note": "Фоновая роль сохранена; этот каталог не моделирует освещение и не назначает редких событий."
+    },
+    {
+      "id": "umbra",
+      "name_ru": "Умбра",
+      "group": "heaven",
+      "kind": "heaven",
+      "status": "established_background",
+      "gaia_connection": "background",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "light_absorption_potential",
+        "heat_sink_potential"
+      ],
+      "note": "Фоновая роль сохранена; не приравнивать к Плану Тьмы."
+    },
+    {
+      "id": "electromagnetic_heaven",
+      "name_ru": "Небесная сфера электромагнетизма",
+      "group": "heaven",
+      "kind": "heaven",
+      "status": "established_heaven",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "electromagnetic_potential"
+      ],
+      "note": "Связь с лазурными драконами известна; принадлежность Плана электричества не установлена."
+    },
+    {
+      "id": "time_heaven",
+      "name_ru": "Небесная сфера времени",
+      "group": "heaven",
+      "kind": "heaven",
+      "status": "established_heaven",
+      "gaia_connection": "unknown",
+      "affiliations": null,
+      "parent_plane": null,
+      "example_channels": [
+        "time_distortion_potential"
+      ],
+      "note": "Связь с серебряноглазыми известна; связь с Океаном Времён не установлена здесь."
+    }
+  ],
+  "channel_registry": {
+    "thermal_exchange": {
+      "implementation": "candidate_gate_only"
+    },
+    "combustion_potential": {
+      "implementation": "descriptor_only"
+    },
+    "water_source_potential": {
+      "implementation": "descriptor_only"
+    },
+    "water_sink_potential": {
+      "implementation": "descriptor_only"
+    },
+    "gas_source_potential": {
+      "implementation": "descriptor_only"
+    },
+    "gas_sink_potential": {
+      "implementation": "descriptor_only"
+    },
+    "airflow_potential": {
+      "implementation": "descriptor_only"
+    },
+    "mineral_transformation_potential": {
+      "implementation": "descriptor_only"
+    },
+    "structural_reinforcement": {
+      "implementation": "candidate_gate_only"
+    },
+    "cooling_potential": {
+      "implementation": "descriptor_only"
+    },
+    "phase_conversion": {
+      "implementation": "candidate_gate_only"
+    },
+    "electrical_conductivity_potential": {
+      "implementation": "descriptor_only"
+    },
+    "electromagnetic_potential": {
+      "implementation": "descriptor_only"
+    },
+    "ionization_potential": {
+      "implementation": "descriptor_only"
+    },
+    "life_support": {
+      "implementation": "candidate_gate_only"
+    },
+    "vital_supply_potential": {
+      "implementation": "descriptor_only"
+    },
+    "vegetation_support_potential": {
+      "implementation": "descriptor_only"
+    },
+    "necros": {
+      "implementation": "candidate_gate_only"
+    },
+    "life_suppression_potential": {
+      "implementation": "descriptor_only"
+    },
+    "light_potential": {
+      "implementation": "descriptor_only"
+    },
+    "light_absorption_potential": {
+      "implementation": "descriptor_only"
+    },
+    "shadow_connection_potential": {
+      "implementation": "descriptor_only"
+    },
+    "mirror_connection_potential": {
+      "implementation": "descriptor_only"
+    },
+    "space_distortion_potential": {
+      "implementation": "descriptor_only"
+    },
+    "dream_connection_potential": {
+      "implementation": "descriptor_only"
+    },
+    "memory_interaction_potential": {
+      "implementation": "descriptor_only"
+    },
+    "emotion_interaction_potential": {
+      "implementation": "descriptor_only"
+    },
+    "crystallization": {
+      "implementation": "candidate_gate_only"
+    },
+    "material_decay_potential": {
+      "implementation": "descriptor_only"
+    },
+    "soul_interaction_potential": {
+      "implementation": "descriptor_only"
+    },
+    "will_interaction_potential": {
+      "implementation": "descriptor_only"
+    },
+    "ontological_influence_potential": {
+      "implementation": "descriptor_only"
+    },
+    "fate_interaction_potential": {
+      "implementation": "descriptor_only"
+    },
+    "explosion_potential": {
+      "implementation": "descriptor_only"
+    },
+    "time_distortion_potential": {
+      "implementation": "descriptor_only"
+    },
+    "heat_sink_potential": {
+      "implementation": "descriptor_only"
+    }
+  },
+  "rules": {
+    "affiliations_null": "unknown, not independent",
+    "affiliations_empty": "explicitly no registered affiliations",
+    "parent_plane": "taxonomy only, no effect inheritance",
+    "example_channels": "proposed descriptors, explicit scenario activation required",
+    "background": "documented role, not simulated by catalog",
+    "living_planes": "origin/property, not a single plane entry",
+    "direct_heaven": "explicit event only; no automatic scheduling"
+  }
+}

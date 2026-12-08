@@ -1,0 +1,453 @@
+{
+  "source_commit": "4fd82575eae3370748dd8caeb2594b03f6398a18",
+  "files": {
+    ".gdignore": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ACCESS.md": {
+      "size": 1089,
+      "sha256": "e44deeedf4dad14e27c66bcfab7ae7984163e74b8d53d609628ad52308cfc0e1"
+    },
+    "GAIA_QA_01.md": {
+      "size": 3684,
+      "sha256": "e530da45a4c1b3029d3096b5991e5833fa4447bbedb3ede92de5afe2a5917769"
+    },
+    "GAIA_QA_02.md": {
+      "size": 9207,
+      "sha256": "bdfb3727c06b115d664193eec963b4b7c2b91a3c27875ad0c7663b1c8698b898"
+    },
+    "GAIA_QA_03.md": {
+      "size": 14352,
+      "sha256": "9e9a5178d7f703233e45389776f0dad12a4b6140752e87bd046249c448378fb1"
+    },
+    "IMPORT_QA.txt": {
+      "size": 14640,
+      "sha256": "8a21ef1232b94b4bae87857b61e0f893a2f240c408eaeb939b720168383a504e"
+    },
+    "IMPORT_STATUS.md": {
+      "size": 285,
+      "sha256": "e9850bf73500bc5e33ad11f9b3e0d261f09fff9a7093f597bcd50e35b53ea787"
+    },
+    "README.md": {
+      "size": 88090,
+      "sha256": "e8b3c61f1c5084ab161f9163ab5bf276933a437524274bdcfa48285357a2ad32"
+    },
+    "RECOVERY_STATUS.md": {
+      "size": 169,
+      "sha256": "940d59535303df00e1110b6ecbee930857ea9535281eb0568beb985628a69c6d"
+    },
+    "anomalies.py": {
+      "size": 4035,
+      "sha256": "8aef7dd1f7c9863c0cf54c095c1429ab430c9c791698826b28f0bd5628924d49"
+    },
+    "anomaly_generation.py": {
+      "size": 12822,
+      "sha256": "c01713d3f57ce3ba032331d1b13672ca8cce97712c5176db8358af2d6ebffb48"
+    },
+    "atlas.html": {
+      "size": 17676,
+      "sha256": "bc5e76ce735f1e319f55a99940b16110e5c9160ea75a20a94f82baa49d8c5617"
+    },
+    "atlas.py": {
+      "size": 10204,
+      "sha256": "aafa9302574b57227d33fb49bb9e33f11ba0e80ddf97e613b4daed3c212d6e87"
+    },
+    "basin.py": {
+      "size": 7781,
+      "sha256": "6cfdb7e2906ee07b793f54c11c69564a1be2ed850d986db5a6de23e9c509b004"
+    },
+    "bramfatura.py": {
+      "size": 6978,
+      "sha256": "6fc734387c304f92e72eede4bd3307d82670e23e33d021d30f58eb7df694cb8f"
+    },
+    "browser_smoke.py": {
+      "size": 4892,
+      "sha256": "0448d2f1851c9b41c8211cf5e227e4bc6b2a6508f34b1a651206b08be006d8e6"
+    },
+    "data/anomalous_material_trial_v14.npy": {
+      "size": 2181248,
+      "sha256": "50de8c7c2036ac8b1b729697f2ceddde8352791a0de7e59585b554e51bbb1309"
+    },
+    "data/anomaly_rules_v24.json": {
+      "size": 3567,
+      "sha256": "5e567fec498f9439c60470fc4e44f86e5aa1edf2b3291efd57893610fe8ad756"
+    },
+    "data/basin_trial_v20.json": {
+      "size": 780,
+      "sha256": "9cb25bd4a927a71c453243d76fa9303f5bda226b305457e7d8327767a06bf34c"
+    },
+    "data/bramfatura_trial_v23.json": {
+      "size": 20594,
+      "sha256": "b123734d28da4685dcc86c47bed4417ab15e5af08872a31582ebbfaa05d287b8"
+    },
+    "data/drainage_basin_id.npy": {
+      "size": 8724608,
+      "sha256": "aec20d68ac6acab4fcd6ccfa1b7ec060fb898b9eecbe7f88770ddd16d60f13a8"
+    },
+    "data/ecology_profiles_v27.json": {
+      "size": 6779,
+      "sha256": "6a14daca752097d2a9566216abf167aaa75b8a0ed129f3ae72499b9e59abaf42"
+    },
+    "data/flow_accumulation_pixels.npy": {
+      "size": 8724608,
+      "sha256": "50d21276b8e96498b70fdf2c6b14bda70f1dd4983493bd95e12f905ef228c56e"
+    },
+    "data/flow_direction_d8.npy": {
+      "size": 2181248,
+      "sha256": "1c986384c417f9d5eaa5b15a017f185bd8c97f82e35e0b18c960f24a47eea1ea"
+    },
+    "data/geography_scale_registry_v10.json": {
+      "size": 1371,
+      "sha256": "56c7526ec6ba84e8683cdc270c1bcd7f397e30bccee8e4797df74e7b08722e67"
+    },
+    "data/geological_process_flags_v14.npy": {
+      "size": 2181248,
+      "sha256": "0c1afb0d09f739d9a565afa35bbc489db20b97f3805852cc4553c57435e1c1f5"
+    },
+    "data/geology_environment_registry_v13.json": {
+      "size": 4228,
+      "sha256": "4c2658a62319f8fabe7c2df585be3c04558857ef6bee48968274aca8e5480049"
+    },
+    "data/geology_registry_v14.json": {
+      "size": 6606,
+      "sha256": "1a4f224666150ae129c53659dbeb3a10dc36270decf202fc71e8ff558d22e76c"
+    },
+    "data/gravity_g.npy": {
+      "size": 8724608,
+      "sha256": "13558927e5152e449081615d4127a82b68aeb4ee5ab475a0c6a8707a334d2f2b"
+    },
+    "data/history_trial_v21.json": {
+      "size": 604,
+      "sha256": "03e4da5ddb3e3482226d57cda012c3f9fd16eeeb7e11cc85ab5afd975e7be744"
+    },
+    "data/land_lithotype_trial.npy": {
+      "size": 2181248,
+      "sha256": "3d76d82c2874276b868caede4724c98ca028bd5c48cb33870aa7ebcd4b9240ba"
+    },
+    "data/lithotype_provenance.npy": {
+      "size": 2181248,
+      "sha256": "3afd4f110593c7cf5ec571c07a88220e96222ec79446ad4a4bf63c2834a9412c"
+    },
+    "data/manifest.json": {
+      "size": 3519,
+      "sha256": "ef21e51420e991528e78d2538b1f9a0aa0d0b2309ae45e78d0438c9b04e2176f"
+    },
+    "data/marine_lithotype_trial.npy": {
+      "size": 2181248,
+      "sha256": "9a3f557e877cb76bcdd3eca671804704c192a9e831142eb06606873ae81bf76a"
+    },
+    "data/pet_v11.npy": {
+      "size": 8724608,
+      "sha256": "e57df32bf2284e31b88c11a136c9cf89a7d885be20528f9d28295ee88d84b74a"
+    },
+    "data/planar_catalog_v18.json": {
+      "size": 19260,
+      "sha256": "f9bb39342f5799ff32e07e4a03ed75a7cfa6c116e250214f257ca438480b9504"
+    },
+    "data/planar_example_v18.json": {
+      "size": 895,
+      "sha256": "55452129e28c028f162398fdbcab58cc2ba845d171dfea24d0f82ae2dc423c61"
+    },
+    "data/planar_exchange_examples_v19.json": {
+      "size": 2544,
+      "sha256": "faaf79600109f8e5397d0944aca061fc76d1a94c64c435aac23f7db359e72ac4"
+    },
+    "data/planar_trial_registry.json": {
+      "size": 10715,
+      "sha256": "926d920b9c234586584c5f9a71ef6433eac0f24136e5f93b005d46a9661fec34"
+    },
+    "data/precipitation_v10.npy": {
+      "size": 8724608,
+      "sha256": "f18f125ff1ca935aed1054d585783fc09512711ab79674bf034632f111082f71"
+    },
+    "data/precipitation_v11.npy": {
+      "size": 8724608,
+      "sha256": "1c0be0492c25bde87f09bef6658dda07a30778ac2a0a1d7a1504162738e35137"
+    },
+    "data/resource_profiles_v26.json": {
+      "size": 1877,
+      "sha256": "c5e71bd855b0b6836c679cf69d674d994427f5517413b50523394db880f0ef70"
+    },
+    "data/seal_class.npy": {
+      "size": 2181248,
+      "sha256": "1c3833c5f4b3a296ba4f72f90b8174e4bda58d0ca4f4d729a5216b9de8263eab"
+    },
+    "data/substrate_km.npy": {
+      "size": 8724608,
+      "sha256": "639c59efef20db0ef40a64a1b7b195c01656ebea87271d4c29c4a91539e1135e"
+    },
+    "data/surface_class.npy": {
+      "size": 2181248,
+      "sha256": "0537c23c2c52fa34aff1b633a279d463afcb767d69260128c6bee2ff464966e8"
+    },
+    "data/temperature_amplitude_c_v10.npy": {
+      "size": 8724608,
+      "sha256": "cb58abdee78138a46bce82e6b6cf84b9ce881423ba81eb93ca34828748d068d5"
+    },
+    "data/temperature_mean_c_v10.npy": {
+      "size": 8724608,
+      "sha256": "0d877025fb63d47c4b74b3dfa521e291412d6751e84e8fd1bbe547d077bbeb14"
+    },
+    "data/water_pressure_gpa.npy": {
+      "size": 8724608,
+      "sha256": "cdb29e4dec25805e9ac653781b08c22474ad41c7a745f41dc8189ab87548b327"
+    },
+    "data/wind_x_m_s_v11.npy": {
+      "size": 8724608,
+      "sha256": "04475da93ff7cf766e42b515faed12d40054a26550ae95517f92ffb407a29a05"
+    },
+    "data/wind_y_m_s_v11.npy": {
+      "size": 8724608,
+      "sha256": "12fa87e515e7aded46322a2588bac0bfaf4c454e9d4b35057af43d4908669e91"
+    },
+    "demo.py": {
+      "size": 667,
+      "sha256": "4140746d847aba5d72d067f5cd76b3b13575aff83f4a885251289fabfd2e8997"
+    },
+    "demo_result.json": {
+      "size": 4938,
+      "sha256": "035bcad9cfe89b486a556aa487c3b68cb3a29d956096a49a7d49cf3a303ed8ff"
+    },
+    "demo_v16.py": {
+      "size": 1267,
+      "sha256": "ad3049efc1f0846b4ec566883b7ebc4c2b2c82a0d0034a65a367a0ba337ca2f4"
+    },
+    "demo_v16_result.json": {
+      "size": 22089,
+      "sha256": "3bd0915151f5038c9ab75a29722b2a0de3d8b6226462ebf4d3557e9c52841ca3"
+    },
+    "demo_v17.py": {
+      "size": 1361,
+      "sha256": "63f0bb8513ddfb39b0989726e76758129135ef4db69af73025588d8e00ebdfd4"
+    },
+    "demo_v17_result.json": {
+      "size": 11197,
+      "sha256": "68ccac8ff6c9c4d1cd328142d2b6a03c6028edd83bca51e5017d87bccf955613"
+    },
+    "demo_v18.py": {
+      "size": 961,
+      "sha256": "f065e30443512826c9720ab3ee4588c1e28a2a839dbabbcf1704d89387c13c91"
+    },
+    "demo_v18_result.json": {
+      "size": 1637,
+      "sha256": "0b589ab660248415fb182b7495d8be169f30f74d8a5cd5ddb11de15a9d048331"
+    },
+    "demo_v19.py": {
+      "size": 725,
+      "sha256": "46dbe7d8170dc8e2cfb5132b5ce7b1b73b5fe38991072f42c75841280cec7bd2"
+    },
+    "demo_v19_result.json": {
+      "size": 10009,
+      "sha256": "c8b9d3518d3a5d12088caa2f61bb10fbddb2ba00fdffa402030db0e75b63d30a"
+    },
+    "demo_v20.py": {
+      "size": 1372,
+      "sha256": "9254f266e9d00445f9a86e980accb814f17375a31014d0528bfaf3b010b4d2f3"
+    },
+    "demo_v20_result.json": {
+      "size": 7086,
+      "sha256": "9bd75948b7187a56f563067f54ad9a4843f5b5a51c208c38336d15749b963726"
+    },
+    "demo_v21.py": {
+      "size": 835,
+      "sha256": "1e47b3a7c31e0bf6f7c21cc9c0119fce15f6ab2d817bf39646d9b02e9e1940c9"
+    },
+    "demo_v21_result.json": {
+      "size": 9936,
+      "sha256": "1b4f8eafe6a87893e46fdc4cba4e16c429c23a1e64996ed445f403152b3d9b2f"
+    },
+    "demo_v22.py": {
+      "size": 1194,
+      "sha256": "6ec7dc1a247a655a334335194a0691c5a24ec1e8219ede80cc3706e1ccc12f89"
+    },
+    "demo_v22_result.json": {
+      "size": 1759,
+      "sha256": "89d6c7aa65019860eec8fe93e78b569841920de85aae040234197aa842f2d828"
+    },
+    "demo_v23.py": {
+      "size": 1669,
+      "sha256": "e80e17c7a6e7f2908fc090fbbcfe4f7924e5dcda8e305ee262dda13950a02d26"
+    },
+    "demo_v23_result.json": {
+      "size": 10170,
+      "sha256": "6c02ed09431f410be536e51cb7b1c2bad19b4178c66e07045ffba56300621fb2"
+    },
+    "demo_v24.py": {
+      "size": 2150,
+      "sha256": "409c90982b2cf30e669bf7eec91d1cfa3ae8d12c74fd5fa8d7968bc16fb05651"
+    },
+    "demo_v24_result.json": {
+      "size": 8739,
+      "sha256": "7ad7373d3e153710e4056ab3e17d5cf33e88871eac61fe1e51078a7a45a9e5f9"
+    },
+    "demo_v25.py": {
+      "size": 2225,
+      "sha256": "aaa22d01a2650145416be30b3c85f8c371379b99dfbaec461243f3747b4c5a4b"
+    },
+    "demo_v25_result.json": {
+      "size": 29957,
+      "sha256": "2a25464e907f8b95015f62d31a85d510c213930ade911c6780ba368edfbb100d"
+    },
+    "demo_v26.py": {
+      "size": 1993,
+      "sha256": "9959722b1da7f3592ae4205b86b02c63f132057a4bd9a4511f9a49b60f879e75"
+    },
+    "demo_v26_result.json": {
+      "size": 6827,
+      "sha256": "ff04d0348cbebfc5710dfd23d988efe783c3d5596a92dcdd88c3e1cf7de580f7"
+    },
+    "demo_v27.py": {
+      "size": 2597,
+      "sha256": "84f2decaa37cd418747a2e5358c5e265b7ef64dbcdfaba16cd9066a322b24b8c"
+    },
+    "demo_v27_result.json": {
+      "size": 84747,
+      "sha256": "271913660037ce07aa70d4573f68bf350e76d8eaae466ff92338170dfbd21c84"
+    },
+    "ecology.py": {
+      "size": 11173,
+      "sha256": "d67635613a9b4c87099c247d1e1c5bc0ae8cad3ecc1e76692f8de22c5da3d2e8"
+    },
+    "generation.py": {
+      "size": 7386,
+      "sha256": "e0b5f1abad5a7e9ceea4b56f812e5017188233ed2a5a4d4e6e6a9741b5bdb097"
+    },
+    "history.py": {
+      "size": 3204,
+      "sha256": "6c691b5c2289f5eb6f3198df087901c1ef8a0c066bcf313037028a29fdf167b9"
+    },
+    "hydrometeor.py": {
+      "size": 13129,
+      "sha256": "4febe3f874603a7bad0f05fa99c309efd49b8d5ca6f80d53e57c8404f4361ad6"
+    },
+    "material_exchange.py": {
+      "size": 2310,
+      "sha256": "b58b984252572d8435466e9342a7f39ddfaa818bd642c8e6b8a780d39fe90394"
+    },
+    "migrate.py": {
+      "size": 4505,
+      "sha256": "39d45e9b72530c8fc997a15f3b7559bfa75314359cefaaa45ba3b51e3e57e9c2"
+    },
+    "planar.py": {
+      "size": 5147,
+      "sha256": "d700d66156b4e8a864dab4f7628e650c5aafd1ae561711751d419a40b96c2d6b"
+    },
+    "planar_catalog.py": {
+      "size": 4277,
+      "sha256": "764d39f4bf870ae77b14ee36ca5c74ff62cbc907ca4cffcf720b7e6a348917b7"
+    },
+    "planar_exchange.py": {
+      "size": 3172,
+      "sha256": "5db547d5658ea8f47ac4855f5dcd01abc3a5c6d25669d0839fac4b79de7e0e49"
+    },
+    "qa.txt": {
+      "size": 16122,
+      "sha256": "2c28336150ec2bd2d9584af88647ba801949b3a3a1e3d13b28690ca9b35e1ab7"
+    },
+    "qa_atmosphere_baseline.py": {
+      "size": 1101,
+      "sha256": "befdab32dbae001983d2c2a598ac15f4ff0f143bed27fb8ef0ce049b45554206"
+    },
+    "qa_geometry.py": {
+      "size": 6272,
+      "sha256": "5f6fd591081492f9b845510f735968c62728a47410ec132c23ce4a5c2894fb98"
+    },
+    "requirements_atlas.txt": {
+      "size": 13,
+      "sha256": "21aa828e3ee8b30490bd0ed1456dfb5cd8ab0531e453179fa1c3f3f8616bccdc"
+    },
+    "resources.py": {
+      "size": 8553,
+      "sha256": "fd71909baa259c5ba48aeb713f21ef4276c6d8380df7feb8ee5451a4bf6fecd8"
+    },
+    "source.webp": {
+      "size": 149774,
+      "sha256": "b04752578049959851cfd7407cddbf99d137fb145336cc834fc79560b6d930aa"
+    },
+    "start_atlas.cmd": {
+      "size": 139,
+      "sha256": "b28d113aecd29f19f174b6d83d7010785f390669c2012dfd682cea7799857485"
+    },
+    "stock_math.py": {
+      "size": 2033,
+      "sha256": "5ad1475a2ed6a5ad89fba1253787040c566b4e69a5949ade99d8f8163f791ad9"
+    },
+    "test_qa03.py": {
+      "size": 4813,
+      "sha256": "b9f157314060a220bff1419e9e0e741cf008953642024f2b075a63e185660ce7"
+    },
+    "test_qa03_stock.py": {
+      "size": 3266,
+      "sha256": "a08a7a756d57d3b17d6328cd4e812469fbbe9ad54f3d16d6ea7ce030125c4b09"
+    },
+    "test_v16.py": {
+      "size": 4752,
+      "sha256": "68adbb1e33c72750b89d7c32ec4e267a47e502cc04c16481aa0db8425853e772"
+    },
+    "test_v17.py": {
+      "size": 3926,
+      "sha256": "5b033d4fc8bcfe013f26cb3433fa936f7faa0397704d7fb9eecc56db2998ea13"
+    },
+    "test_v18.py": {
+      "size": 4266,
+      "sha256": "48297a63dc30e35c768dc281f351d487ef499f242665ca8fe1f78fb42a47e978"
+    },
+    "test_v19.py": {
+      "size": 5872,
+      "sha256": "7542b05a4b32fa80b21ea60ada3716fdeb21b10756d04af368a0960b2c712658"
+    },
+    "test_v20.py": {
+      "size": 3787,
+      "sha256": "86b9b20f5272e8801ddb2991b4fb9d206a38e60fe65f349c1419aaeac23a1997"
+    },
+    "test_v21.py": {
+      "size": 2409,
+      "sha256": "4c8bf307bd361be9f91e3cf94d895c9263abc4226c4e23c1459c34529bcea48e"
+    },
+    "test_v22.py": {
+      "size": 4236,
+      "sha256": "909ffc67e04102b7186b45ddb4ce73188a8b53905611c9c87cd5f4d3775c026f"
+    },
+    "test_v23.py": {
+      "size": 6535,
+      "sha256": "5222d88ff56a4609014969b11d29fc4f23f24a80ac03222f832b40bda8adbcd3"
+    },
+    "test_v24.py": {
+      "size": 7531,
+      "sha256": "cbf609279ddfe507d4bf1104c527b7a283d3e5486c9f78602a9754a57a9c9b30"
+    },
+    "test_v25.py": {
+      "size": 7990,
+      "sha256": "74008c176cec8cbda6b6b119b200e2eb01c288e1ca0b8acd308a11576e5bd6a0"
+    },
+    "test_v26.py": {
+      "size": 4918,
+      "sha256": "68aad25b73f40c000b460f876f341de08f5c98cd0a201a054e2150fda36724fc"
+    },
+    "test_v27.py": {
+      "size": 5713,
+      "sha256": "9bee46b2edca2974fd627a3dbc6a8d87262e5b9929980d7b03c2e3266485bedb"
+    },
+    "test_v28.py": {
+      "size": 4245,
+      "sha256": "744e88230b39b7888493d46fa6fe3e2fee3571174031c90fbfa842c2a6c3103b"
+    },
+    "test_world.py": {
+      "size": 3519,
+      "sha256": "953d63e4a771d92c12482e5e08d1892fdf7beed6c8aeceeed24e62530b0f2dcc"
+    },
+    "thermodynamics.py": {
+      "size": 3578,
+      "sha256": "4c39ebf55d8dc33f890bf0b71eddc50dc628bd3a528d203b00d50ee34031fbba"
+    },
+    "trial_generation.py": {
+      "size": 4135,
+      "sha256": "ad30d55027bf94cc24e5dc8b8bb38b13f0422eae7b700a10e2d706f556aa422b"
+    },
+    "world.py": {
+      "size": 11049,
+      "sha256": "c07bce8668286d09617c5fc7194bbd753fc23403927333dd2afa52f9114c93cb"
+    }
+  }
+}

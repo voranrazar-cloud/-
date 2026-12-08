@@ -1,0 +1,53 @@
+{
+  "global_grid": {
+    "shape_xy": [
+      2048,
+      1065
+    ],
+    "projection": null,
+    "area_km2_preliminary": 18246000000000,
+    "mean_pixel_area_km2_illustrative": 8365426.936619719,
+    "resolution_note": "Mean only; not local scale."
+  },
+  "levels": [
+    "sphere",
+    "continental",
+    "regional",
+    "local"
+  ],
+  "regions": [
+    {
+      "id": "kaelio",
+      "parent": "gaia",
+      "level": "regional",
+      "global_anchor": "candidate A, exact coordinates unset"
+    },
+    {
+      "id": "trimorye",
+      "parent": "kaelio",
+      "level": "regional",
+      "geometry": "existing author map, not embedded in global raster"
+    }
+  ],
+  "known_water_objects": [
+    {
+      "id": "trimorye.sea1",
+      "level": "regional",
+      "geometry": "existing regional map",
+      "connection": "closed; no surface link to sea2/sea3"
+    },
+    {
+      "id": "trimorye.sea2",
+      "level": "regional",
+      "geometry": "existing regional map",
+      "connection": "ocean and sea3"
+    },
+    {
+      "id": "trimorye.sea3",
+      "level": "regional",
+      "geometry": "existing regional map",
+      "connection": "strait to sea2 plus rivers"
+    }
+  ],
+  "rule": "Preserve authoritative geometry; resolve subgrid water and detailed drainage on child maps, not by painting global cells. Cross-scale flow links require georeferencing; none invented."
+}
