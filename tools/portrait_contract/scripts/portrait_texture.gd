@@ -1,5 +1,15 @@
 extends RefCounted
 
+static func resolve_profile_id(actor:Dictionary, profiles:Dictionary, protagonist_id:String="", protagonist_uid:int=0, protagonist_kind:String="")->String:
+	var explicit:=str(actor.get("profile_id",""))
+	if not explicit.is_empty():
+		return explicit if profiles.has(explicit) else ""
+	# An object type is not an individual identity. Only the authoritative
+	# protagonist reference can supply a default profile.
+	if protagonist_uid<=0 or protagonist_kind.is_empty():return ""
+	if actor.get("uid",0)!=protagonist_uid or actor.get("kind","")!=protagonist_kind:return ""
+	return protagonist_id if not protagonist_id.is_empty() and profiles.has(protagonist_id) else ""
+
 static func checked_region(region:Variant, bounds:Vector2i)->Rect2i:
 	if not region is Array or region.size()!=4:return Rect2i()
 	var values:Array[int]=[]

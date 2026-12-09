@@ -21,6 +21,18 @@ func run()->void:
 		for x in range(8):
 			source.set_pixel(x,y,Color8(x*30,y*40,90,255 if x%2==0 else 128))
 	check(source.save_png(TEMP)==OK,"fixture PNG")
+	var profiles:Dictionary={"subject_a":{},"subject_b":{}}
+	var actor:Dictionary={"uid":12,"kind":"shared_species"}
+	var original:=actor.duplicate(true)
+	check(Core.resolve_profile_id(actor,profiles,"subject_a",12,"shared_species")=="subject_a","authoritative individual binding")
+	check(Core.resolve_profile_id({"uid":13,"kind":"shared_species"},profiles,"subject_a",12,"shared_species").is_empty(),"same species companion has no protagonist portrait")
+	check(Core.resolve_profile_id(actor,profiles,"subject_a",12,"other_species").is_empty(),"mismatched type rejected")
+	check(Core.resolve_profile_id({"uid":12,"kind":"subject_a"},profiles).is_empty(),"type is not identity")
+	check(Core.resolve_profile_id({"uid":13,"kind":"shared_species","profile_id":"subject_b"},profiles)=="subject_b","explicit individual binding")
+	check(Core.resolve_profile_id({"uid":12,"kind":"shared_species","profile_id":"unknown"},profiles,"subject_a",12,"shared_species").is_empty(),"unknown explicit binding fails closed")
+	check(Core.resolve_profile_id(actor,profiles,"unknown",12,"shared_species").is_empty(),"unknown protagonist rejected")
+	check(Core.resolve_profile_id(actor,profiles,"subject_a",0,"shared_species").is_empty(),"invalid UID rejected")
+	check(actor==original,"identity resolution is read only")
 	var region:=[2,1,3,4]
 	var result:=Core.crop_image(source,region)
 	check(result!=null and result.get_size()==Vector2i(3,4),"exact crop dimensions")

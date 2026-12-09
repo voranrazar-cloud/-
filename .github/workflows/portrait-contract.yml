@@ -31,3 +31,12 @@ jobs:
           "$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64" --headless --path tools/portrait_contract --script res://tests/portrait_contract.gd 2>&1 | tee "$RUNNER_TEMP/portrait-test.log"
           grep -Eq '^Portrait contract checks: [1-9][0-9]* failures: 0$' "$RUNNER_TEMP/portrait-test.log"
           if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$RUNNER_TEMP/portrait-test.log"; then exit 1; fi
+      - name: Test imported resource path
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64"
+          "$g" --headless --path tools/portrait_contract --script res://tests/imported_texture.gd -- prepare
+          "$g" --headless --path tools/portrait_contract --editor --import --quit 2>&1 | tee "$RUNNER_TEMP/portrait-import.log"
+          "$g" --headless --path tools/portrait_contract --script res://tests/imported_texture.gd -- verify 2>&1 | tee "$RUNNER_TEMP/portrait-import-test.log"
+          grep -Fxq 'Imported portrait texture: PASS' "$RUNNER_TEMP/portrait-import-test.log"
+          if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$RUNNER_TEMP/portrait-import.log" "$RUNNER_TEMP/portrait-import-test.log"; then exit 1; fi
