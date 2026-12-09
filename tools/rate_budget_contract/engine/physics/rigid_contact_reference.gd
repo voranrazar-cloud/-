@@ -54,3 +54,11 @@ static func normal_collision(m1:float,m2:float,v1:float,v2:float,restitution:flo
 	for x in [impulse,loss,u1,u2]:
 		if not is_finite(x):return {}
 	return {"impulse_ns":impulse,"v1_after_m_s":u1,"v2_after_m_s":u2,"dissipatable_j":loss}
+
+# Allocate a finite incident budget using an explicitly supplied contact
+# fraction. The fraction is a caller-owned approximation, not a contact law.
+# Allocated work includes unresolved channels; it is not measured fracture work.
+static func partition_energy(incident_j:float,fraction:float)->Dictionary:
+	if not is_finite(incident_j) or incident_j<0.0 or not is_finite(fraction) or fraction<0.0 or fraction>1.0:return {}
+	var allocated:=incident_j*fraction
+	return {"incident_j":incident_j,"allocated_j":allocated,"remaining_j":incident_j-allocated}

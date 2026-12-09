@@ -44,5 +44,20 @@ func _initialize()->void:
 		check(is_equal_approx(float(result.v2_after_m_s)-float(result.v1_after_m_s),e*(v1-v2)),"restitution "+str(k))
 		var budget:=R.bounded_motion(m1,m2,20.0,7.0,0.6,0.4,3.0)
 		check(budget.energy_j<=7.000001 and budget.speed_m_s<=3.000001 and budget.omega_rad_s<=20.0/m1*0.6+0.000001 and budget.energy_j<=8.000001,"all motion bounds "+str(k))
+	check(R.partition_energy(100.0,0.25)=={"incident_j":100.0,"allocated_j":25.0,"remaining_j":75.0},"explicit contact allocation")
+	check(R.partition_energy(100.0,0.0).remaining_j==100.0,"no allocated work")
+	check(R.partition_energy(100.0,1.0).remaining_j==0.0,"entire budget allocated")
+	check(R.partition_energy(100.0,1.1).is_empty(),"overdraw rejected")
+	check(R.partition_energy(-1.0,0.5).is_empty(),"negative energy rejected")
+	check(R.partition_energy(INF,0.5).is_empty(),"nonfinite energy rejected")
+	for scenario in range(64):
+		var initial:=float(scenario+1)*135.0
+		var remaining:=initial
+		var used:=0.0
+		for k in range(6):
+			var result:=R.partition_energy(remaining,float((scenario+k)%9)/8.0)
+			used+=float(result.allocated_j)
+			remaining=result.remaining_j
+		check(remaining>=0.0 and used<=initial+0.000001 and is_equal_approx(used+remaining,initial),"successive allocations conserve incident budget "+str(scenario))
 	print("Rigid contact reference checks: ",checks," failures: ",failures)
 	quit(1 if failures>0 else 0)
