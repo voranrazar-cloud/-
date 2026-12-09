@@ -1,0 +1,33 @@
+name: Portrait contract QA
+'on':
+  push:
+    branches:
+      - engineering/char-pres-01
+    paths:
+      - 'tools/portrait_contract/**'
+      - '.github/workflows/portrait-contract.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned Godot
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip -o "$RUNNER_TEMP/godot.zip"
+          echo "cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4  $RUNNER_TEMP/godot.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/godot.zip" -d "$RUNNER_TEMP"
+          chmod +x "$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64"
+          "$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64" --version
+      - name: Test portrait component
+        run: |
+          set -euo pipefail
+          "$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64" --headless --path tools/portrait_contract --script res://tests/portrait_contract.gd 2>&1 | tee "$RUNNER_TEMP/portrait-test.log"
+          grep -Eq '^Portrait contract checks: [1-9][0-9]* failures: 0$' "$RUNNER_TEMP/portrait-test.log"
+          if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$RUNNER_TEMP/portrait-test.log"; then exit 1; fi
