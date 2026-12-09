@@ -2,7 +2,7 @@ extends Control
 const PortraitTexture=preload("res://scripts/portrait_texture.gd")
 var portrait_texture:Texture2D
 
-func configure(row:Dictionary,compact:bool=false)->void:
+func configure_row(row:Dictionary,compact:bool=false)->void:
 	portrait_texture=PortraitTexture.texture_for(row)
 	custom_minimum_size=Vector2(112,132) if compact else Vector2(150,176)
 	mouse_filter=Control.MOUSE_FILTER_IGNORE
