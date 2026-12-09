@@ -15,7 +15,7 @@ static func elastic_plate_pad(incident_j:float,contact_area_m2:float,
     if incident_j<0.0 or contact_area_m2<=0.0 or plate_modulus_pa<=0.0:
         return {}
     if minf(plate_width_m,minf(plate_thickness_m,minf(plate_span_m,
-            minf(plate_yield_pa,minf(pad_modulus_pa,pad_thickness_m))))<=0.0:
+            minf(plate_yield_pa,minf(pad_modulus_pa,pad_thickness_m)))))<=0.0:
         return {}
     if pad_linear_strain_limit<=0.0 or pad_linear_strain_limit>1.0:return {}
     # Euler-Bernoulli simply-supported beam, central point load:
