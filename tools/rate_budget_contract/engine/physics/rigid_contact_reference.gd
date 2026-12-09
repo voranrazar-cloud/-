@@ -62,3 +62,46 @@ static func partition_energy(incident_j:float,fraction:float)->Dictionary:
 	if not is_finite(incident_j) or incident_j<0.0 or not is_finite(fraction) or fraction<0.0 or fraction>1.0:return {}
 	var allocated:=incident_j*fraction
 	return {"incident_j":incident_j,"allocated_j":allocated,"remaining_j":incident_j-allocated}
+
+# Isolated stationary recipient with a planar rotational degree of freedom.
+# Explicit normal-equivalent striker energy, perfectly inelastic normal
+# reference; no support reaction, actual pressure or layer work implied.
+static func stationary_contact(striker_kg:float,target_kg:float,target_inertia:float,lever_m:float,incident_j:float)->Dictionary:
+	for x in [striker_kg,target_kg,target_inertia,lever_m,incident_j]:
+		if not is_finite(x):return {}
+	if striker_kg<=0.0 or target_kg<=0.0 or target_inertia<=0.0 or incident_j<0.0:return {}
+	var inverse_mass:=1.0/target_kg+lever_m*lever_m/target_inertia
+	if not is_finite(inverse_mass) or inverse_mass<=0.0:return {}
+	var target_equivalent:=1.0/inverse_mass
+	var speed:=sqrt(2.0*incident_j/striker_kg)
+	var result:=normal_collision(striker_kg,target_equivalent,speed,0.0,0.0)
+	if result.is_empty():return {}
+	var impulse:=float(result.impulse_ns)
+	var translation:=impulse*impulse/(2.0*target_kg)
+	var angular_momentum:=impulse*lever_m
+	var rotation:=angular_momentum*angular_momentum/(2.0*target_inertia)
+	var remaining:=0.5*striker_kg*pow(float(result.v1_after_m_s),2.0)
+	var dissipatable:=float(result.dissipatable_j)
+	for x in [translation,rotation,remaining,dissipatable,angular_momentum]:
+		if not is_finite(x):return {}
+	return {"incident_j":incident_j,"allocated_j":maxf(0.0,incident_j-remaining),"remaining_j":remaining,
+		"impulse_ns":impulse,"angular_impulse_nms":angular_momentum,
+		"target_speed_m_s":impulse/target_kg,"target_omega_rad_s":angular_momentum/target_inertia,
+		"translation_j":translation,"rotation_j":rotation,"dissipatable_j":dissipatable}
+
+# Explicit generalized braking reference: one common speed scale for
+# translation and rotation. The caller supplies the braking acceleration
+# and radius of gyration. No independent full friction budgets per axis.
+static func passive_step(velocity:Vector2,omega:float,gyration_m:float,brake_m_s2:float,dt:float)->Dictionary:
+	if not velocity.is_finite():return {}
+	for x in [omega,gyration_m,brake_m_s2,dt]:
+		if not is_finite(x):return {}
+	if gyration_m<=0.0 or brake_m_s2<=0.0 or dt<0.0:return {}
+	var speed:=sqrt(float(velocity.length_squared())+pow(gyration_m*omega,2.0))
+	if not is_finite(speed):return {}
+	if speed<=0.0:return {"velocity_m_s":Vector2.ZERO,"omega_rad_s":0.0,"displacement_m":Vector2.ZERO,"turn_rad":0.0}
+	var elapsed:=minf(dt,speed/brake_m_s2)
+	var ratio:=maxf(0.0,1.0-brake_m_s2*elapsed/speed)
+	var integral:=elapsed*(1.0+ratio)*0.5
+	return {"velocity_m_s":velocity*ratio,"omega_rad_s":omega*ratio,
+		"displacement_m":velocity*integral,"turn_rad":omega*integral}
