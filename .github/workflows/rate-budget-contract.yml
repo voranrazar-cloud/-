@@ -25,3 +25,10 @@ jobs:
           "$g" --headless --path tools/rate_budget_contract --script res://tests/rate_budget_contract.gd 2>&1 | tee "$RUNNER_TEMP/qa.log"
           grep -Eq '^Shared rate budget checks: [1-9][0-9]* failures: 0$' "$RUNNER_TEMP/qa.log"
           if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$RUNNER_TEMP/qa.log"; then exit 1; fi
+      - name: Confirmed effect view contract
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64"
+          "$g" --headless --path tools/rate_budget_contract --script res://tests/ritual_material_visual_contract.gd 2>&1 | tee "$RUNNER_TEMP/view-qa.log"
+          grep -Eq '^Ritual material visual contract: [1-9][0-9]* checks, 0 failures$' "$RUNNER_TEMP/view-qa.log"
+          if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:|RITUAL VIEW FAIL:)' "$RUNNER_TEMP/view-qa.log"; then exit 1; fi
