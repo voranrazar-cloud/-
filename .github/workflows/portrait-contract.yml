@@ -39,6 +39,7 @@ jobs:
           "$g" --headless --path tools/portrait_contract --editor --import --quit 2>&1 | tee "$RUNNER_TEMP/portrait-import.log"
           "$g" --headless --path tools/portrait_contract --script res://tests/imported_texture.gd -- verify 2>&1 | tee "$RUNNER_TEMP/portrait-import-test.log"
           grep -Fxq 'Imported portrait texture: PASS' "$RUNNER_TEMP/portrait-import-test.log"
+          grep -Fxq 'Lossless PNG and WebP pixels: PASS (96 RGBA pixels)' "$RUNNER_TEMP/portrait-import-test.log"
           if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$RUNNER_TEMP/portrait-import.log" "$RUNNER_TEMP/portrait-import-test.log"; then exit 1; fi
       - name: Test exact PNG crop command
         run: |
@@ -67,3 +68,14 @@ jobs:
           timeout 90 xvfb-run -a "$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64" --path tools/portrait_contract --rendering-method gl_compatibility --audio-driver Dummy --script res://tests/portrait_render.gd 2>&1 | tee "$RUNNER_TEMP/portrait-render.log"
           grep -Fxq 'Portrait framebuffer: PASS (atlas, aspect fit, pending)' "$RUNNER_TEMP/portrait-render.log"
           if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$RUNNER_TEMP/portrait-render.log"; then exit 1; fi
+      - name: Test exported portrait resources
+        run: |
+          set -euo pipefail
+          g="$RUNNER_TEMP/Godot_v4.7.2-stable_linux.x86_64"
+          work="$(mktemp -d "$RUNNER_TEMP/portrait-pack.XXXXXX")"
+          "$g" --headless --path tools/portrait_contract --export-pack "Portrait Pack" "$work/portrait.pck" 2>&1 | tee "$work/export.log"
+          test -s "$work/portrait.pck"
+          cd "$work"
+          "$g" --headless --main-pack "$work/portrait.pck" --script res://tests/imported_texture.gd -- pack 2>&1 | tee "$work/pack-test.log"
+          grep -Fxq 'Exported portrait pack: PASS (manifest and imported textures)' "$work/pack-test.log"
+          if grep -Eq '^(SCRIPT ERROR:|ERROR:|FAIL:)' "$work/export.log" "$work/pack-test.log"; then exit 1; fi
